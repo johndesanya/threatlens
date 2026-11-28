@@ -1,14 +1,21 @@
-# ThreatLens IoC feed - generated 2026-11-28T11:38:33.564Z - source: public vendor reports. Verify before blocking.
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-28T18:25:05.235Z - source: public vendor reports. Verify before blocking.
 societegeneral-securedaccount.fr
-techora.ru
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vk.com
+itsourcecode.com
 vuldb.com
+www.vulncheck.com
+www.wordfence.com
+plugins.trac.wordpress.org
+techora.ru
 iphones.ru
 shyndyk.kz
-vk.com
 support.hcl-software.com
 firmadigitale.assistenza-mobile.it
+www.decor-rest.com
+decor-rest.com
+netprevencion.app
 remote.mcglynnandmcglynn.com
 mcglynnandmcglynn.com
 konicom.com.2.0001.arsmtp.com
@@ -21,6 +28,10 @@ spf.ymlp.com
 spf.thomasmore.be
 eur.pb-dynmktge.com
 customers.prezly.io
+mps.com
+mx01.imigrasi.go.id
+mail.imigrasi.go.id
+imigrasi.go.id
 spf.flexmail.eu
 websitewelcome.com
 inmotionhosting.com
@@ -32,7 +43,10 @@ dispatch-us.ppe-hosted.com
 edgepilot.com
 web.com
 networksolutionsprivateregistration.com
+us-smtp-inbound-2.mimecast.com
+us-smtp-inbound-1.mimecast.com
 sendgrid.net
+mimecast.com
 tucows.com
 publicdomainregistry.com
 privacyprotect.org
@@ -41,7 +55,6 @@ gitlab.gnome.org
 mozaws.net
 docs.ntfy.sh
 typebot.io
-www.vulncheck.com
 passqa1.pcloud.com
 www.dell.com
 codeberg.org
@@ -65,8 +78,6 @@ ubuntu.com
 access.redhat.com
 wakefield.co
 help.realvnc.com
-www.wordfence.com
-plugins.trac.wordpress.org
 www.hitachi.co.jp
 vul15.md
 code-projects.org
@@ -86,7 +97,6 @@ dygav.es
 www.sternklinik.net
 wolterskluwer.com
 2514384.spf01.hubspotemail.net
-mps.com
 technolutions.net
 gcd.com
 eu-smtp-inbound-1.mimecast.com
@@ -97,7 +107,6 @@ mx01.ionos.de
 mx00.ionos.de
 eu.ionos.com
 ionos.com
-mimecast.com
 www.suse.com
 www.solarwinds.com
 www.ibm.com
@@ -109,7 +118,6 @@ wordpress.org
 www.sourcecodester.com
 host.it
 patchstack.com
-itsourcecode.com
 zhglxt-stored-xss.md
 wpsec.com
 spotify.interview-experts.com
@@ -191,9 +199,6 @@ tacorp.com.vn
 www.ehc24.com
 aimconsulting.ch
 www.sweetdarling.com
-mx01.imigrasi.go.id
-mail.imigrasi.go.id
-imigrasi.go.id
 wedolawinlansing.com
 firebasemail.com
 weitai-leather.com
@@ -238,10 +243,10 @@ cheatsheetseries.owasp.org
 ysoserial.net
 xghfyxdvb7rz4exwnbj51fm2etkk8awz.oastify.com
 x0.at
+bun.sh
 a.stratfordhospital5050.com
 7nv0bfnhimpr5lrd9fuw8t0wvn1ep9dy.oastify.com
 oastify.com
-bun.sh
 ifconfig.me
 detail.md
 www.tenda.com.cn
@@ -326,8 +331,6 @@ eforward1.registrar-servers.com
 spfa.cpmails.com
 spf.mtasv.net
 aspmx2.googlemail.com
-us-smtp-inbound-2.mimecast.com
-us-smtp-inbound-1.mimecast.com
 09-mealie-accept-language-path-traversal.md
 07-uptime-kuma-apikey-idor.md
 surveyking.md
@@ -6416,12 +6419,12 @@ states.us
 24.arm24news.ru
 1in.tejlurer.online
 indiatoday.in
+rekor.sigstore.dev
 npm-cache.com
 go.getblock.io
+fulcio.sigstore.dev
 eth.llamarpc.com
 eth-mainnet.nodereal.io
-rekor.sigstore.dev
-fulcio.sigstore.dev
 opera.com
 giacoloredstones.com
 espn.com
@@ -7024,11 +7027,6 @@ digital-asset-mart.org
 debank.com
 consensus-protocol-v4.org
 bistro-reserve-now.net
-faturanova.xyz
-faturanova.duckdns.org
-facture-in.pages.dev
-facture-arsys.duckdns.org
-controlfacturas.site
 gapgroups.com
 addpasskey2fa.com
 yeplayer.store
