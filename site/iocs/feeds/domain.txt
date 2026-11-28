@@ -1,11 +1,11 @@
-# ThreatLens IoC feed - generated 2026-11-28T18:25:05.235Z - source: public vendor reports. Verify before blocking.
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-28T19:01:58.832Z - source: public vendor reports. Verify before blocking.
 boutique-dofus.fr
-vk.com
-itsourcecode.com
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 vuldb.com
 www.vulncheck.com
+vk.com
+itsourcecode.com
 www.wordfence.com
 plugins.trac.wordpress.org
 techora.ru
