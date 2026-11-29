@@ -1,11 +1,14 @@
-# ThreatLens IoC feed - generated 2026-11-29T09:21:14.319Z - source: public vendor reports. Verify before blocking.
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-29T10:41:35.998Z - source: public vendor reports. Verify before blocking.
 boutique-dofus.fr
-asp.net
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+techora.ru
 vuldb.com
+iphones.ru
+asp.net
 itsourcecode.com
 www.dlink.com
+vietnam.vn
 wiki.samba.org
 www.tenda.com.cn
 rcn42oazznuk.feishu.cn
@@ -14,8 +17,6 @@ plugins.trac.wordpress.org
 ixbt.com
 www.vulncheck.com
 vk.com
-techora.ru
-iphones.ru
 shyndyk.kz
 support.hcl-software.com
 firmadigitale.assistenza-mobile.it
@@ -652,7 +653,6 @@ microsoftonline.com
 steamcommunity.com
 javdb.com
 ni.sh
-vietnam.vn
 ucn9h68n9289.feishu.cn
 ucageneral.com
 mail.dynamiceducationservices.com
