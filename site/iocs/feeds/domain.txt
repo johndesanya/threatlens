@@ -1,7 +1,8 @@
-# ThreatLens IoC feed - generated 2026-11-29T10:41:35.998Z - source: public vendor reports. Verify before blocking.
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-29T11:47:49.713Z - source: public vendor reports. Verify before blocking.
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+m.group
 techora.ru
 vuldb.com
 iphones.ru
@@ -5774,7 +5775,6 @@ process.parent.user.name
 process.parent.user.id
 process.parent.group.id
 www.ilias.de
-m.group
 x-wolverine.servebbs.com
 gexwalltool.com
 85.182.62.50.host.secureserver.net

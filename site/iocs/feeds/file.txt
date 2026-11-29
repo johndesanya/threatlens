@@ -1,4 +1,8 @@
-# ThreatLens IoC feed - generated 2026-11-29T10:41:35.998Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-11-29T11:47:49.713Z - source: public vendor reports. Verify before blocking.
+payload_unpacked.exe
+Stub.exe
+payload.exe
+mscoree.dll
 recon.bat
 inventaire_d.bat
 Sync.apk
@@ -200,7 +204,6 @@ CyberLeek-GTAVI-GTA6-PreBuild.torrent.exe
 svhost.exe
 lock.exe
 sqlcmd.exe
-payload.exe
 out.bat
 google.exe
 go.vbs
@@ -467,7 +470,6 @@ install.ps1
 fsquirt.exe
 FunnyApp.exe
 printfilterpipelinesvc.exe
-mscoree.dll
 liblzma.dll
 jscript9.dll
 INISAFECrossWebEXSvc.exe
