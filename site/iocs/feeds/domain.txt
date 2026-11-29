@@ -1,8 +1,12 @@
-# ThreatLens IoC feed - generated 2026-11-29T01:58:31.607Z - source: public vendor reports. Verify before blocking.
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-29T09:21:14.319Z - source: public vendor reports. Verify before blocking.
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+asp.net
 vuldb.com
+itsourcecode.com
+www.dlink.com
+wiki.samba.org
 www.tenda.com.cn
 rcn42oazznuk.feishu.cn
 www.wordfence.com
@@ -10,7 +14,6 @@ plugins.trac.wordpress.org
 ixbt.com
 www.vulncheck.com
 vk.com
-itsourcecode.com
 techora.ru
 iphones.ru
 shyndyk.kz
@@ -232,7 +235,6 @@ genai.owasp.org
 blog.mithrilsecurity.io
 arxiv.org
 gitlab.eclipse.org
-asp.net
 legal.com
 vizprod.aihw.gov.au
 is.gd
@@ -476,7 +478,6 @@ amazonses.com
 register.it
 smtp.secureserver.net
 d-link-dir-600l-hedwig-xmldb-runtime-write.md
-www.dlink.com
 bestbuy-in.online
 walmartrollbackdeals.com
 ali-express.cam
