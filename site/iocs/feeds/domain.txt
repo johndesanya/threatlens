@@ -1,10 +1,10 @@
-# ThreatLens IoC feed - generated 2026-11-29T19:27:27.671Z - source: public vendor reports. Verify before blocking.
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-29T20:24:25.509Z - source: public vendor reports. Verify before blocking.
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+vuldb.com
 17.0.2.md
 15.0.12.md
-vuldb.com
 codeberg.org
 www.dlink.com
 vk.com
@@ -29,6 +29,10 @@ www.wrldcapitalholdings.com
 www.legacygroupholdings.com
 www.illinoistelephone.com
 spf.registeredsite.com
+www.laalaalkuwait.com
+mailflow.laalaalkuwait.com
+kuwaitnet.net
+kuwaitnet.com
 titan.cfm.com.mx
 mail.cfm.com.mx
 cfm.com.mx
@@ -39,6 +43,7 @@ networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
 sendgrid.net
 godaddy.com
+privacyprotect.org
 rcn42oazznuk.feishu.cn
 www.wordfence.com
 plugins.trac.wordpress.org
@@ -79,7 +84,6 @@ us-smtp-inbound-1.mimecast.com
 mimecast.com
 tucows.com
 publicdomainregistry.com
-privacyprotect.org
 bugzilla.redhat.com
 gitlab.gnome.org
 mozaws.net
@@ -2318,10 +2322,6 @@ zeofast.cn
 yecaoyun.com
 gov.cn
 edu.cn
-www.laalaalkuwait.com
-mailflow.laalaalkuwait.com
-kuwaitnet.net
-kuwaitnet.com
 heartlandhonda.com
 www.ornico.co
 ornico.co

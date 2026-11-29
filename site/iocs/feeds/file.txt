@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-11-29T19:27:27.671Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-11-29T20:24:25.509Z - source: public vendor reports. Verify before blocking.
 payload_unpacked.exe
 Stub.exe
 payload.exe
