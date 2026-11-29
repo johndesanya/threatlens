@@ -1,7 +1,7 @@
-# ThreatLens IoC feed - generated 2026-11-29T18:51:48.461Z - source: public vendor reports. Verify before blocking.
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-29T19:27:27.671Z - source: public vendor reports. Verify before blocking.
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 17.0.2.md
 15.0.12.md
 vuldb.com
@@ -21,6 +21,9 @@ itsourcecode.com
 cedarnews.net
 vietnam.vn
 wiki.samba.org
+serviciodecorreo.es
+dss.es
+docusign.net
 www.cansure.com
 www.wrldcapitalholdings.com
 www.legacygroupholdings.com
@@ -29,6 +32,8 @@ spf.registeredsite.com
 titan.cfm.com.mx
 mail.cfm.com.mx
 cfm.com.mx
+mx.serviciodecorreo.es
+markmonitor.com
 web.com
 networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
@@ -340,7 +345,6 @@ shops.shopify.com
 spf.mandrillapp.com
 service.aliyun.com
 aspmx.pardot.com
-markmonitor.com
 mailgun.org
 spf.efwd.registrar-servers.com
 namecheap.com
@@ -2687,7 +2691,6 @@ office.com-access-sharepoint.com
 goo.gle-access-eventregister.icu
 easydmarc.pro
 authsmtp.com
-mx.serviciodecorreo.es
 ydgjgdbhoa.shifts.icu
 register.rsvpconnect-events.com
 gazeteburdur.com.tr
