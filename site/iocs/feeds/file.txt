@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-11-28T19:55:47.414Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-11-29T00:49:40.556Z - source: public vendor reports. Verify before blocking.
 recon.bat
 inventaire_d.bat
 Sync.apk
