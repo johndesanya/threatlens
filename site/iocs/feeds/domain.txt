@@ -1,8 +1,11 @@
-# ThreatLens IoC feed - generated 2026-11-29T20:24:25.509Z - source: public vendor reports. Verify before blocking.
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-11-30T01:35:28.152Z - source: public vendor reports. Verify before blocking.
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 vuldb.com
+security.metacpan.org
+metacpan.org
+siyahi.top
 17.0.2.md
 15.0.12.md
 codeberg.org
@@ -2738,7 +2741,6 @@ vercel.app
 downloads.php.net
 docs.seppmail.com
 www.asus.com
-metacpan.org
 exabytes.co.id
 centratamagroup.com
 spf.ca.exclaimer.net
@@ -3376,10 +3378,10 @@ github.io
 getstockprice.com
 bybit-assessment.com
 tdtqy-oyaaa-aaaae-af2dq-cai.raw.icp0.io
+scan.aquasecurtiy.org
 plug-tab-protective-relay.trycloudflare.com
 models.litellm.cloud
 transaction.id
-scan.aquasecurtiy.org
 tasks.rs
 database.rs
 updatecheck.sh
@@ -7031,7 +7033,6 @@ azarestan.com
 optimumhealthcredit.com
 neumedicahealthcare.com
 healthful-hub.com
-aquasecurity.com
 gapgroups.com
 addpasskey2fa.com
 yeplayer.store
