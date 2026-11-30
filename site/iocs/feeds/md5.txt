@@ -1,6 +1,15 @@
-# ThreatLens IoC feed - generated 2026-11-30T13:23:16.068Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-11-30T23:38:37.771Z - source: public vendor reports. Verify before blocking.
 5b4cc45af31cd12fc10afd0a6fca4660
 a93cfdcfd1fd89d980a0fe907a49a5ce
+de095ae73f71e23bd3e4f7f95e9da728
+1ca5d7070fa94f92df40bf82ba2afe44
+a6a2bf9dbb64d18fcdb8355c388ed9d9
+e15163bb14cd2edb93b1ea662e99ca6b
+da99fb7e471e8e812595bd6a8c5e2875
+c7a401fd2ce4afdc4c9898caee92a999
+5322fc89fae740838eee535685a9fe46
+317d4e96c02745d9a69ecde3a1772bd2
+002ef26edc67c8bf6cdbc8076e5b62ef
 6a25640dfc634fe1949f2bebbb0987cb
 2be64030e1e6497fd503d22b63cb9fbd
 2ad27e3a206db3231bad817bd5a21f7a
