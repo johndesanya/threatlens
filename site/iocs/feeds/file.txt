@@ -1,4 +1,6 @@
-# ThreatLens IoC feed - generated 2026-11-30T23:38:37.771Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-01T04:49:03.617Z - source: public vendor reports. Verify before blocking.
+libcurl.dll
+UpdateUsers.bat
 node.shielded.dll
 node.dll
 SentinelMemoryScanner.exe
@@ -199,7 +201,6 @@ vcruntime140_1.dll
 python3.dll
 python.exe
 GUP.exe
-libcurl.dll
 gta6_installer_cyberleek.exe
 access.exe
 Leaks.exe

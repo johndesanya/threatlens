@@ -1,11 +1,48 @@
-# ThreatLens IoC feed - generated 2026-11-30T23:38:37.771Z - source: public vendor reports. Verify before blocking.
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-12-01T04:49:03.617Z - source: public vendor reports. Verify before blocking.
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+movabletype.org
+jvn.jp
+vuldb.com
 bugzilla.redhat.com
 access.redhat.com
+consumer.huawei.com
+socket.io
+vietnam.vn
+frontend-pagination-order-by-injection.md
+codegen-missing-auth-db-schema-disclosure.md
+lists.debian.org
+www.suse.com
+skills.sh
+spf.letsignit.com
+message-business.com
+baya-solution.com
+servers.outfunnel.com
+342728081.spf02.hubspotemail.net
+zb31016703.zmverify.zoho.com
+netorgft3722332.onmicrosoft.com
+mx1.socswireless.com
+familydaycare.com
+jettly.com
+knoch-raumausstattung.de
+thewoundpros.com
+socswireless.com
+joinautopilot.com
+proxy-ssl.webflow.com
+squarespace.com
+easydns.com
+trustpilotservice.com
+spf.sendinblue.com
+servers.mcsv.net
+spf.mailjet.com
+zohomail.com
+mx3.zoho.com
+mx2.zoho.com
+mx.zoho.com
+godaddy.com
+ovh.net
 itsourcecode.com
-vuldb.com
 changelog.md
 admin.baldur.dk
 scanning.top
@@ -187,8 +224,6 @@ domain-contact.org
 enom.com
 usb-smtp-inbound-2.mimecast.com
 usb-smtp-inbound-1.mimecast.com
-spf.sendinblue.com
-servers.mcsv.net
 relay.mailchannels.net
 aspmx3.googlemail.com
 mailgun.org
@@ -214,7 +249,6 @@ jnj.com
 alxswe.com
 mail.tm
 frontier.com
-godaddy.com
 westernunion.com
 cognizant.com
 bestbuy.com
@@ -235,7 +269,6 @@ rediff.com
 qq.com
 publix.com
 paypal.com
-ovh.net
 njoyn.com
 nike.com
 netpnb.com
@@ -272,7 +305,6 @@ m.group
 techora.ru
 iphones.ru
 cedarnews.net
-vietnam.vn
 wiki.samba.org
 serviciodecorreo.es
 dss.es
@@ -329,6 +361,7 @@ mozaws.net
 docs.ntfy.sh
 typebot.io
 passqa1.pcloud.com
+hosting.com
 www.dnsdist.org
 cwibc.co.id
 reg.ru
@@ -375,7 +408,6 @@ mx01.ionos.de
 mx00.ionos.de
 eu.ionos.com
 ionos.com
-www.suse.com
 www.solarwinds.com
 www.ibm.com
 nginx.org
@@ -436,7 +468,6 @@ avela.top
 4kwallpapers.top
 www.chronoengine.com
 www.twcert.org.tw
-jvn.jp
 ustosappaienvbados.com
 ustodos.com
 unbostudio.net
@@ -467,13 +498,11 @@ www.sweetdarling.com
 wedolawinlansing.com
 firebasemail.com
 weitai-leather.com
-proxy-ssl.webflow.com
 tdstech.com.vn
 security.netapp.com
 mail.zendesk.com
 www.veeam.com
 withheldforprivacy.com
-hosting.com
 odbc.postgresql.org
 publicnode.com
 eth.drpc.org
@@ -576,7 +605,6 @@ mxbiz2.qq.com
 mxbiz1.qq.com
 smart.ondmarc.com
 eu-smtp-inbound-2.mimecast.com
-trustpilotservice.com
 shops.shopify.com
 spf.mandrillapp.com
 service.aliyun.com
@@ -845,11 +873,9 @@ mx.jk.locaweb.com.br
 mx.b.locaweb.com.br
 mx.a.locaweb.com.br
 locaweb.com.br
-squarespace.com
 kundenserver.de
 e2ma.net
 us.ppe-hosted.com
-spf.mailjet.com
 spf.eu.exclaimer.net
 disney.com
 cbre.com
@@ -1130,7 +1156,6 @@ spf.constantcontact.com
 oskeysetup.com
 pages.dev
 makepasskey.com
-socket.io
 www.helx.io
 tajapps.com
 kpoint.com
@@ -2199,10 +2224,6 @@ spf.rpost.net
 qualtrics.com
 spf.uae.exclaimer.net
 spf.haihaimail.jp
-zohomail.com
-mx3.zoho.com
-mx2.zoho.com
-mx.zoho.com
 forums.ivanti.com
 issues.chromium.org
 digitaldownloads.com
@@ -2436,7 +2457,6 @@ usg1.ppe-hosted.com
 mx3-usg1.ppe-hosted.com
 mx2-usg1.ppe-hosted.com
 mx1-usg1.ppe-hosted.com
-easydns.com
 corehub.net
 spf.zixsmbhosted.com
 mx3.mail.ovh.net
@@ -3132,7 +3152,6 @@ netmansrvdns.com
 goodnfortunes.com
 gomescareerplans.com
 felixfuturenext.com
-consumer.huawei.com
 manageassessment2-stored-xss.md
 updatedetailsfromfaculty-stored-xss.md
 details-plaintext-disclosure.md
@@ -4971,7 +4990,6 @@ linkedinns.net
 ssl.com
 xmr.kryptex.network
 imagefiles-backup.oss-ap-southeast-7.aliyuncs.com
-skills.sh
 painel.seu-dominio.com
 painel.installscenter.com
 installscenter.com
