@@ -1,4 +1,5 @@
-# ThreatLens IoC feed - generated 2026-12-01T05:41:43.881Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-01T18:02:32.868Z - source: public vendor reports. Verify before blocking.
+dwm.exe
 libcurl.dll
 UpdateUsers.bat
 node.shielded.dll
@@ -216,7 +217,6 @@ go.bat
 down.exe
 Secs.exe
 360tray.exe
-dwm.exe
 avp.exe
 MsMpEng.exe
 MicrosoftEdgeUpdate.exe
