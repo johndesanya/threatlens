@@ -1,7 +1,7 @@
-# ThreatLens IoC feed - generated 2026-12-01T04:49:03.617Z - source: public vendor reports. Verify before blocking.
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
+# ThreatLens IoC feed - generated 2026-12-01T05:41:43.881Z - source: public vendor reports. Verify before blocking.
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 movabletype.org
 jvn.jp
 vuldb.com
@@ -11,7 +11,10 @@ consumer.huawei.com
 socket.io
 vietnam.vn
 frontend-pagination-order-by-injection.md
+backend-pagination-order-by-injection.md
 codegen-missing-auth-db-schema-disclosure.md
+rcn42oazznuk.feishu.cn
+haproxy.router.openshift.io
 lists.debian.org
 www.suse.com
 skills.sh
@@ -325,7 +328,6 @@ www.openwall.com
 mx.serviciodecorreo.es
 markmonitor.com
 privacyprotect.org
-rcn42oazznuk.feishu.cn
 www.wordfence.com
 plugins.trac.wordpress.org
 ixbt.com
