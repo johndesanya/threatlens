@@ -1,17 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-01T18:02:32.868Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-02T00:02:00.414Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+mndt-2026-0052.md
+www.vulncheck.com
+mndt-2026-0051.md
+vk.com
 bugzilla.redhat.com
 risedocs.fairsketch.com
 codecanyon.net
-www.vulncheck.com
 shutterstock.com
 workeredu.org
 dfhgdf.oss-accelerate.aliyuncs.com
-vk.com
 office-panel.com
 nip.io
 trycloudflare.com
@@ -29,6 +31,9 @@ cirg.org
 www.wsj.com
 readme.md
 ura.ru
+www.autodesk.com
+gitlab.gnome.org
+www.foxit.com
 movabletype.org
 jvn.jp
 vuldb.com
@@ -44,6 +49,7 @@ haproxy.router.openshift.io
 lists.debian.org
 www.suse.com
 skills.sh
+www.praxisemr.com
 zixmail.net
 smtpout.zixmail.net
 smtpout.zixmail.com
@@ -124,6 +130,7 @@ mx.zoho.com
 spf-us.emailsignatures365.com
 amazonses.com
 web.com
+networksolutionsprivateregistration.com
 sendgrid.net
 godaddy.com
 ovh.net
@@ -313,7 +320,6 @@ spf.has.pphosted.com
 wildwestdomains.com
 aspmx2.googlemail.com
 spf.ess.barracudanetworks.com
-networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 mimecast.com
@@ -428,7 +434,6 @@ websitewelcome.com
 inmotionhosting.com
 edgepilot.com
 publicdomainregistry.com
-gitlab.gnome.org
 mozaws.net
 docs.ntfy.sh
 typebot.io
@@ -494,6 +499,7 @@ nvidia.feedback-study.com
 google.webinar-cloud.com
 accenture.international-interviews.com
 themes.trac.wordpress.org
+booking.com
 watch.sh
 rp3.sh
 r95final.sh
@@ -748,7 +754,6 @@ status.optimizely.com
 sansec.io
 www.boschrexroth.com
 5926.md
-www.autodesk.com
 www.al443x.com
 x.org
 nvidia.custhelp.com
@@ -1583,7 +1588,6 @@ reallifeaccounting.com
 planetmaison.com
 newbooker.com
 moments-notice.com
-booking.com
 support.industry.siemens.com
 support.sw.siemens.com
 www.siemens.com
@@ -2732,7 +2736,6 @@ f.pylrk.cc
 niteshsurana.com
 docs.originlab.com
 www.libreoffice.org
-www.foxit.com
 rooms-home93914.space
 spf-inm.eqs-service.com
 mutares.com
