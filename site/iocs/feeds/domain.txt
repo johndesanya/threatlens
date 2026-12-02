@@ -1,9 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-02T00:02:00.414Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-02T02:02:52.934Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+accenture.com
+ntfy.sh
+internet-money.xyz
+db.inc
 mndt-2026-0052.md
 www.vulncheck.com
 mndt-2026-0051.md
@@ -173,6 +177,20 @@ redcap.atlantichealth.org
 redcap-sctx.seattlechildrens.org
 lababalbaba.com
 hunt.io
+needthese.com
+spf.brevo.com
+mspccpa.com
+jsmtp.net
+adrem.com
+vhost4.foxconn.com.cn
+relay8tw.foxconn.com
+relay46tw.foxconn.com
+relay45tw.foxconn.com
+relay23945tw.foxconn.com
+relay-la.foxconn.com
+mail4-la.foxconn.com
+foxconn.com
+service.aliyun.com
 security.metacpan.org
 metacpan.org
 spf-00a76402.pphosted.com
@@ -302,7 +320,6 @@ zsthost.com
 oraclecloud.com
 autozone.com
 spf.spamhero.com
-accenture.com
 att.com
 mx2-eu1.ppe-hosted.com
 mx1-eu1.ppe-hosted.com
@@ -686,7 +703,6 @@ smart.ondmarc.com
 eu-smtp-inbound-2.mimecast.com
 shops.shopify.com
 spf.mandrillapp.com
-service.aliyun.com
 aspmx.pardot.com
 spf.efwd.registrar-servers.com
 namecheap.com
@@ -824,7 +840,6 @@ cust-spf.cashnet.com
 scip.es
 icpbounce.com
 proymoda.com.mx
-spf.brevo.com
 intacct.com
 perfora.net
 spf.turbo-smtp.com
