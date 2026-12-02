@@ -1,4 +1,6 @@
-# ThreatLens IoC feed - generated 2026-12-02T02:02:52.934Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-02T15:46:28.464Z - source: public vendor reports. Verify before blocking.
+SystemHelper.exe
+NeuralOverride.exe
 screen_retriever_plugin.dll
 dwm.exe
 libcurl.dll
