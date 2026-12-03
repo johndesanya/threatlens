@@ -1,4 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-03T02:00:59.680Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-03T18:26:44.870Z - source: public vendor reports. Verify before blocking.
+shinysp1ders@tutanota.com
+shinysevy@tutamail.com
+shinyhunters1337@onionmail.com
+shinygroup@tuta.com
+shinygroup@onionmail.com
+shinycorps@tuta.io
+shinycorp@tutanota.com
+shinycorp@tuta.com
+shinycorp@onionmail.com
+shinyc0rpsss@xmpp.jp
+shinyc0rp@tuta.io
+shcorp@onionmail.org
 zv96p2sw5bx@networksolutionsprivateregistration.com
 afitz93@me.com
 interviews@hirevue.com
