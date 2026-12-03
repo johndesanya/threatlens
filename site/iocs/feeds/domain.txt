@@ -1,17 +1,35 @@
-# ThreatLens IoC feed - generated 2026-12-02T15:46:28.464Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-03T00:44:34.495Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
-bugzilla.samba.org
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 vuldb.com
+www.ibm.com
+discuss.hashicorp.com
+vk.com
+internet-money.xyz
+dnslog.cn
+oast.online
+promptreel.xo.je
+mopsteam.cc
+mopsikimilie.cc
+mops.to
+lavlavlavlavlavlav.duckdns.org
+late-sunset-0dea.0xwilliamortiz.workers.dev
+fancy-rain-e484.0xwilliamortiz.workers.dev
+skills.sh
+abuse.ch
+readme.md
+crates.io
+bugzilla.samba.org
 www.acymailing.com
 www.dell.com
 www.vulncheck.com
 mail.ru
 techora.ru
-vk.com
+key.accountby.name
+grantor.email
 mycompany.net
 mpany.net
 company.net
@@ -24,6 +42,16 @@ daem12138.com
 aibigdatausa.com
 pawns.app
 bf.st
+arxiv.org
+204-76-203-204.sslip.io
+rippecloud.com
+omlaw.com
+smtp-relay.lifestance.com
+mail.zohoanalytics.com
+lever.co
+ab.sendgrid.net
+smtp1-msp.securence.com
+smtp1-mke.securence.com
 spf.violin.co.th
 mail.contrologic.co.th
 isspmail.com
@@ -69,7 +97,9 @@ mail.zendesk.com
 support.aws.com
 enom.com
 psm.knowbe4.com
+mattermost.com
 c.spf.service-now.com
+inkyphishfence.com
 mailcontrol.com
 markmonitor.com
 docebosaas.com
@@ -81,12 +111,15 @@ spf.has.pphosted.com
 retarus.com
 web.com
 networksolutionsprivateregistration.com
+us-smtp-inbound-2.mimecast.com
+us-smtp-inbound-1.mimecast.com
 sendgrid.net
+mimecast.com
 register.it
+godaddy.com
 secureserver.net
 salesforce.com
 ntfy.sh
-internet-money.xyz
 db.inc
 mndt-2026-0052.md
 mndt-2026-0051.md
@@ -111,7 +144,6 @@ leanprover-community.github.io
 elonmuskarchive.org
 cirg.org
 www.wsj.com
-readme.md
 ura.ru
 www.autodesk.com
 gitlab.gnome.org
@@ -129,7 +161,6 @@ rcn42oazznuk.feishu.cn
 haproxy.router.openshift.io
 lists.debian.org
 www.suse.com
-skills.sh
 www.praxisemr.com
 zixmail.net
 smtpout.zixmail.net
@@ -209,7 +240,6 @@ mx2.zoho.com
 mx.zoho.com
 spf-us.emailsignatures365.com
 amazonses.com
-godaddy.com
 ovh.net
 tucows.com
 itsourcecode.com
@@ -217,6 +247,7 @@ changelog.md
 admin.baldur.dk
 scanning.top
 replacement.at
+420.in
 ts5025.cc
 s95.cn
 esou.bond
@@ -401,9 +432,6 @@ usb-smtp-inbound-1.mimecast.com
 wildwestdomains.com
 aspmx2.googlemail.com
 spf.ess.barracudanetworks.com
-us-smtp-inbound-2.mimecast.com
-us-smtp-inbound-1.mimecast.com
-mimecast.com
 wp.pl
 sts.net.pk
 santander.com.br
@@ -562,7 +590,6 @@ mx00.ionos.de
 eu.ionos.com
 ionos.com
 www.solarwinds.com
-www.ibm.com
 nginx.org
 wordpress.org
 www.sourcecodester.com
@@ -672,7 +699,6 @@ pytorch.org
 hiddenlayer.com
 genai.owasp.org
 blog.mithrilsecurity.io
-arxiv.org
 gitlab.eclipse.org
 legal.com
 vizprod.aihw.gov.au
@@ -1292,7 +1318,6 @@ spf.zohomail360.com
 maskeddetails.com
 1api.net
 registermymfa.com
-mattermost.com
 spf.constantcontact.com
 oskeysetup.com
 pages.dev
@@ -2008,7 +2033,6 @@ www.mongodb.com
 jpmorganchase.com
 ebizcharge.net
 s.com
-inkyphishfence.com
 spf.zoho.com
 spf.exclaimer.net
 zcsend.net
@@ -2083,7 +2107,6 @@ norforge.com
 www.team-cymru.com
 rust-lang.org
 docs.rs
-crates.io
 ttl.sh
 ollama.com
 jup.sh
@@ -2148,7 +2171,6 @@ t.com
 spf.messagelabs.com
 hover.com
 spf.hosting.americaneagle.com
-discuss.hashicorp.com
 www.kb.cert.org
 www.jdownloads.com
 jdownloads.com
@@ -3179,7 +3201,6 @@ zz.aiapi2025.top
 04-skill-routing.md
 03-protected-site.md
 00-identity.md
-dnslog.cn
 window.rs
 typo3.org
 ott.szbboys.com
@@ -5491,7 +5512,6 @@ transzimbra.linkpc.net
 tls.psk1zim.abrdns.com
 requestrepo.com
 psk1zim.abrdns.com
-oast.online
 dnslog.pp.ua
 de.sh
 bypass.eu.org
@@ -5711,7 +5731,6 @@ onlineview365.com
 megchartedbk7.com
 effectivecpmnetwork.com
 advancedfuturetechnology.com
-abuse.ch
 www.irregular.com
 transluce.org
 pi.dev
@@ -6098,6 +6117,8 @@ floridalicense.pages.dev
 docusig-document-sign6702.docusign-sign.workers.dev
 admin.rshiahub.com
 markyason.github.io
+henrypratt.com
+harley-davidson.com
 s3.xingjiabiapi.org
 stro7121.blob.core.windows.net
 skipraid.com
@@ -6738,6 +6759,7 @@ opera.com
 giacoloredstones.com
 espn.com
 decryptads.com
+zebra.com
 ecosyste.ms
 dropcatch.com
 xoilacz.com
@@ -6819,6 +6841,7 @@ avcheck.net
 doi.org
 registry.yarnpkg.com
 registry-1.docker.io
+nuvitia.com
 irco.com
 itkholding.hu
 thai2570.com

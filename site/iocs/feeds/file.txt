@@ -1,9 +1,31 @@
-# ThreatLens IoC feed - generated 2026-12-02T15:46:28.464Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-03T00:44:34.495Z - source: public vendor reports. Verify before blocking.
+w3wp.exe
+yoinks.exe
+webrtc_test.exe
+vibecodecalc.exe
+taste-ui.exe
+setup_tool.exe
+ratchetui.exe
+node_setup.exe
+leonida.exe
+humanizer.exe
+header_test.exe
+fastsetup.exe
+env_check.exe
+council-worker.exe
+config_setup.exe
+compile_check.exe
+cmake_config_tool.exe
+cargo_helper.exe
+build_helper.exe
+book-to-skill-ui.exe
+RightForm.exe
+GUP.exe
+libcurl.dll
 SystemHelper.exe
 NeuralOverride.exe
 screen_retriever_plugin.dll
 dwm.exe
-libcurl.dll
 UpdateUsers.bat
 tapisrv.dll
 node.shielded.dll
@@ -41,7 +63,6 @@ temp_auto_push.bat
 VID001.exe
 AAct.exe
 Idunno.AntiCsrf.dll
-w3wp.exe
 pythonw.exe
 WindowsUpdate.WindowsClient.exe
 Sync.bat
@@ -205,7 +226,6 @@ wsftprm.sys
 vcruntime140_1.dll
 python3.dll
 python.exe
-GUP.exe
 gta6_installer_cyberleek.exe
 access.exe
 Leaks.exe
