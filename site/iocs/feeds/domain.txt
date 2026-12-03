@@ -1,11 +1,15 @@
-# ThreatLens IoC feed - generated 2026-12-03T00:44:34.495Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-03T02:00:59.680Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
-societegeneral-securedaccount.fr
-vuldb.com
 www.ibm.com
+societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vuldb.com
+jamesrball.com
+smashingsecurity.com
+www.vulncheck.com
+walt.id
 discuss.hashicorp.com
 vk.com
 internet-money.xyz
@@ -25,7 +29,6 @@ crates.io
 bugzilla.samba.org
 www.acymailing.com
 www.dell.com
-www.vulncheck.com
 mail.ru
 techora.ru
 key.accountby.name
@@ -2241,7 +2244,6 @@ ci-7arkno.sh
 docs.azul.com
 teams-livemeeting.com
 teams-cloud.live
-smashingsecurity.com
 www.sciencedirect.com
 www.fortunebusinessinsights.com
 www.articsledge.com
