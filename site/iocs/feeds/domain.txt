@@ -1,10 +1,20 @@
-# ThreatLens IoC feed - generated 2026-12-04T04:07:34.371Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-04T10:00:00.924Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vk.com
+www.twcert.org.tw
+cna.erlef.org
+osv.dev
+bugzilla.samba.org
+vuldb.com
+bugzilla.redhat.com
+wordpress.org
 cumha.com.tr
+sploitus.agency
+imei.elinktek.cn
 orchardcore.media
 www.vulncheck.com
 santex.com.pk
@@ -105,10 +115,8 @@ salesforce.com
 tucows.com
 artex.3-142-158-41.sslip.io
 access.redhat.com
-vuldb.com
 joodb.feenders.de
 a-80000088.md
-bugzilla.redhat.com
 securityscorecard.com
 larger.io
 www.notebookcheck.net
@@ -214,7 +222,6 @@ spf.has.pphosted.com
 spf.ess.barracudanetworks.com
 privacyprotect.org
 discuss.hashicorp.com
-vk.com
 internet-money.xyz
 dnslog.cn
 oast.online
@@ -229,7 +236,6 @@ skills.sh
 abuse.ch
 readme.md
 crates.io
-bugzilla.samba.org
 www.acymailing.com
 www.dell.com
 mail.ru
@@ -780,7 +786,6 @@ mx01.ionos.de
 mx00.ionos.de
 www.solarwinds.com
 nginx.org
-wordpress.org
 www.sourcecodester.com
 host.it
 patchstack.com
@@ -837,7 +842,6 @@ best-pc-softs.top
 avela.top
 4kwallpapers.top
 www.chronoengine.com
-www.twcert.org.tw
 ustosappaienvbados.com
 ustodos.com
 unbostudio.net
@@ -4428,8 +4432,6 @@ chumchurum.xyz
 chumchurum.org
 chumchuru.com
 boneio.eu
-cna.erlef.org
-osv.dev
 deploy.sh
 verifsec-update.top
 verifcontrol-update.top
