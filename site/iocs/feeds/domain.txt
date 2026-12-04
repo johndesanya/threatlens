@@ -1,9 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-04T03:21:59.483Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-04T04:07:34.371Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+cumha.com.tr
 orchardcore.media
 www.vulncheck.com
 santex.com.pk
@@ -108,6 +109,7 @@ vuldb.com
 joodb.feenders.de
 a-80000088.md
 bugzilla.redhat.com
+securityscorecard.com
 larger.io
 www.notebookcheck.net
 uc1997cd7922d059b0dfdeb8bb64.dl.dropboxusercontent.com
