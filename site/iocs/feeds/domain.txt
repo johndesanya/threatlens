@@ -1,14 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-04T22:05:05.383Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-04T22:27:51.530Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+howl.link
 privatel11ayer.com
 gskill.com
+ttrgbplus.thermaltake.com
+81.md
+vuldb.com
+www.sourcecodester.com
+www.dlink.com
 access.redhat.com
 dev.dotcms.com
-vuldb.com
 readme.md
 vk.com
 emby.media
@@ -748,7 +753,6 @@ upgrade.sh
 i246.sh
 www.phoca.cz
 www.tenda.com.cn
-www.dlink.com
 www.certvde.com
 www.kommersant.ru
 www.ict-online.ru
@@ -1060,7 +1064,6 @@ mx01.ionos.de
 mx00.ionos.de
 www.solarwinds.com
 nginx.org
-www.sourcecodester.com
 host.it
 patchstack.com
 zhglxt-stored-xss.md
@@ -2465,7 +2468,6 @@ gm.com
 blog.gitea.com
 uber.com
 fw.draytek.com.tw
-howl.link
 redacted-telematics.com.au
 openidm.redacted-identity.com.au
 login.redacted-identity.com.au
