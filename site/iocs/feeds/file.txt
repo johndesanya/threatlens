@@ -1,4 +1,7 @@
-# ThreatLens IoC feed - generated 2026-12-04T10:00:00.924Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-04T14:03:27.015Z - source: public vendor reports. Verify before blocking.
+csc.exe
+CookieDump.exe
+javaw.exe
 VID001.exe
 printspoolngv.exe
 out.dll
@@ -234,7 +237,6 @@ python311.dll
 winmm.dll
 krita.dll
 jli.dll
-javaw.exe
 libcef.dll
 msedge.exe
 SbieDll.dll
@@ -1043,10 +1045,6 @@ clip.ps1
 cliente.ps1
 avs.ps1
 cdp.dll
-wire.exe
-upwire.exe
-uphero.exe
-hero.exe
 svehost.exe
 YEPlayer.exe
 YEPlayer.dll
