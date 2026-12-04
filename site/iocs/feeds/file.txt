@@ -1,7 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-04T14:03:27.015Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-04T14:41:09.391Z - source: public vendor reports. Verify before blocking.
 csc.exe
 CookieDump.exe
 javaw.exe
+pe_excl_shim.dll
+kyty.exe
+gup.exe
+defender_evasion.dll
+d3d10warp.dll
+RuntimeBroker.exe
+libcurl.dll
 VID001.exe
 printspoolngv.exe
 out.dll
@@ -87,7 +94,6 @@ build_helper.exe
 book-to-skill-ui.exe
 RightForm.exe
 GUP.exe
-libcurl.dll
 SystemHelper.exe
 NeuralOverride.exe
 screen_retriever_plugin.dll
@@ -174,7 +180,6 @@ TranscriptViewer5.1.exe
 EVENTBITE.msi
 hawwnnRtkAudUService.exe
 SecurtyHeathService.exe
-RuntimeBroker.exe
 RunetimeBroker.exe
 GTAVI.exe
 loadperf.dll
