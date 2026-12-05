@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-05T04:31:36.536Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T07:27:48.696Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vk.com
+vuldb.com
 www.wordfence.com
 plugins.trac.wordpress.org
 www.vulncheck.com
@@ -13,7 +15,6 @@ ochsner.org
 ihn1dkim.thomsonreuters.com
 www.crscerts.com
 web.com
-vuldb.com
 www.drupal.org
 top.argshipgis.com
 howl.link
@@ -26,7 +27,6 @@ www.dlink.com
 access.redhat.com
 dev.dotcms.com
 readme.md
-vk.com
 emby.media
 www.dell.com
 www.tigera.io

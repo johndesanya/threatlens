@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-05T04:31:36.536Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T07:27:48.696Z - source: public vendor reports. Verify before blocking.
 shinysp1ders@tutanota.com
 shinysevy@tutamail.com
 shinyhunters1337@onionmail.com
