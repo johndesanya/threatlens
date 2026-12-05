@@ -1,4 +1,12 @@
-# ThreatLens IoC feed - generated 2026-12-05T07:27:48.696Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T13:41:27.808Z - source: public vendor reports. Verify before blocking.
+wuhelper.exe
+wmisvc.exe
+sysconf.exe
+root1.exe
+msedgeview.dll
+dwmhelp.exe
+python.exe
+curl.exe
 iplircmd.exe
 CryptoAxw.exe
 mscoree.dll
@@ -69,9 +77,7 @@ Q-Dir.exe
 winhost.exe
 backgroundTask.exe
 7zr.exe
-python.exe
 pythonw.exe
-curl.exe
 w3wp.exe
 yoinks.exe
 webrtc_test.exe
@@ -101,9 +107,9 @@ dwm.exe
 UpdateUsers.bat
 tapisrv.dll
 node.shielded.dll
+SentinelAgentCore.dll
 node.dll
 SentinelMemoryScanner.exe
-SentinelAgentCore.dll
 payload_unpacked.exe
 Stub.exe
 payload.exe
