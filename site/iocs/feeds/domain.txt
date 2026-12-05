@@ -1,11 +1,18 @@
-# ThreatLens IoC feed - generated 2026-12-05T02:01:50.210Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T04:31:36.536Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
-www.crscerts.com
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+www.wordfence.com
+plugins.trac.wordpress.org
 www.vulncheck.com
+metadata.name
+git.kernel.org
+ochsner.org
+ihn1dkim.thomsonreuters.com
+www.crscerts.com
+web.com
 vuldb.com
 www.drupal.org
 top.argshipgis.com
@@ -413,7 +420,6 @@ ionos.com
 wildwestdomains.com
 amazonses.com
 aspmx2.googlemail.com
-web.com
 spf.ess.barracudanetworks.com
 networksolutionsprivateregistration.com
 sendgrid.net
@@ -990,8 +996,6 @@ titan.cfm.com.mx
 mail.cfm.com.mx
 cfm.com.mx
 www.openwall.com
-www.wordfence.com
-plugins.trac.wordpress.org
 ixbt.com
 shyndyk.kz
 firmadigitale.assistenza-mobile.it
@@ -1590,7 +1594,6 @@ technique.id
 www.wireshark.org
 cloud-z80lft07.hosteur.net
 level.io
-git.kernel.org
 company.com
 cybersecuritynews.com
 depthfirst.com
