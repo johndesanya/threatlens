@@ -1,12 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-05T17:54:59.185Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T22:47:50.497Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+itsourcecode.com
+vuldb.com
 www.appattic.com
 www.totolink.net
-vuldb.com
+bloomberg.com
 www.tenda.com.cn
 www.vulncheck.com
 breached.st
@@ -45,6 +47,19 @@ www.wordfence.com
 plugins.trac.wordpress.org
 metadata.name
 git.kernel.org
+spf.graphicpkg.iphmx.com
+roku.com
+mx2.graphicpkg.iphmx.com
+mx1.graphicpkg.iphmx.com
+logme.in
+liceotic.com
+idaptive.app
+graphicpkg.com
+gotomypc.com
+adfs.graphicpkg.com
+accelq.io
+ab992d.workshop-spf.net
+sts.mudajaya.com
 idocket.com
 eschoolplus.powerschool.com
 hunzagroupmail.hunzagroup.com
@@ -66,6 +81,7 @@ spf.mandrillapp.com
 usb-smtp-inbound-2.mimecast.com
 usb-smtp-inbound-1.mimecast.com
 aspmx3.googlemail.com
+spf.mailjet.com
 transmail.net
 namecheap.com
 spf.mtasv.net
@@ -75,6 +91,8 @@ networksolutionsprivateregistration.com
 mimecast.com
 zcsend.net
 godaddy.com
+epicgames.com
+microsoftonline.com
 www.drupal.org
 top.argshipgis.com
 howl.link
@@ -478,7 +496,6 @@ inkyphishfence.com
 aspmx5.googlemail.com
 aspmx4.googlemail.com
 eu.ionos.com
-spf.mailjet.com
 mailgun.org
 mx2-us1.ppe-hosted.com
 mx1-us1.ppe-hosted.com
@@ -804,7 +821,6 @@ mx3.zoho.com
 mx2.zoho.com
 mx.zoho.com
 spf-us.emailsignatures365.com
-itsourcecode.com
 changelog.md
 admin.baldur.dk
 scanning.top
@@ -1018,13 +1034,11 @@ hp.com
 hostinger.com
 firstmail.ltd
 fedex.com
-epicgames.com
 ebay.com
 confused.com
 capitalone.com
 bobibanking.com
 163.com
-microsoftonline.com
 steamcommunity.com
 name.com
 asp.net
