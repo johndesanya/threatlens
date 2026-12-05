@@ -1,4 +1,7 @@
-# ThreatLens IoC feed - generated 2026-12-04T22:27:51.530Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T02:01:50.210Z - source: public vendor reports. Verify before blocking.
+iplircmd.exe
+CryptoAxw.exe
+mscoree.dll
 csc.exe
 CookieDump.exe
 javaw.exe
@@ -46,7 +49,6 @@ psagent.exe
 proc.exe
 pagent.exe
 mozproxy.exe
-iplircmd.exe
 frontpage.exe
 clrver.exe
 chromeupdate.exe
@@ -58,9 +60,7 @@ ExplorerManagerS.dll
 ExplorerManagerC.dll
 EventMg.exe
 EventMD.exe
-CryptoAxw.exe
 Conexant.exe
-mscoree.dll
 nslookup.exe
 backgroundTaskHost.exe
 Q-Dir_Installer_x64.exe
@@ -240,10 +240,10 @@ python39.dll
 vcruntime140.dll
 python311.dll
 winmm.dll
+msedge.exe
 krita.dll
 jli.dll
 libcef.dll
-msedge.exe
 SbieDll.dll
 zoomit.exe
 winpty.dll
@@ -1026,29 +1026,6 @@ ipo6.lnk
 information.lnk
 idx2.lnk
 desk.lnk
-screen2.ps1
-run.vbs
-rotor2.ps1
-rotor1.ps1
-rotor.ps1
-remoto.ps1
-remo.ps1
-mensajeoff.ps1
-mensaje1.ps1
-mensaje.ps1
-key.ps1
-jujuzkt2.ps1
-jujuzkt.ps1
-instaler.ps1
-ini.ps1
-hosts.msi
-edifhjwe.ps1
-cursor2.exe
-correr.ps1
-clip2.ps1
-clip.ps1
-cliente.ps1
-avs.ps1
 cdp.dll
 svehost.exe
 YEPlayer.exe
