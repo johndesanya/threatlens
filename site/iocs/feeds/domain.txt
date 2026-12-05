@@ -1,13 +1,17 @@
-# ThreatLens IoC feed - generated 2026-12-05T14:32:45.844Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T17:54:59.185Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+www.appattic.com
+www.totolink.net
+vuldb.com
+www.tenda.com.cn
+www.vulncheck.com
 breached.st
 bf.st
 www.dell.com
-vuldb.com
 attacker.com
 spellmarketplace.club
 nailproxy.space
@@ -39,9 +43,11 @@ g.co
 vk.com
 www.wordfence.com
 plugins.trac.wordpress.org
-www.vulncheck.com
 metadata.name
 git.kernel.org
+idocket.com
+eschoolplus.powerschool.com
+hunzagroupmail.hunzagroup.com
 www.enteracloud.com
 bloomapp.com
 auth.superyachtcrew.io
@@ -51,6 +57,7 @@ ochsner.org
 ihn1dkim.thomsonreuters.com
 www.crscerts.com
 firebasemail.com
+spf.brevo.com
 websitewelcome.com
 mail.zendesk.com
 enom.com
@@ -64,6 +71,7 @@ namecheap.com
 spf.mtasv.net
 aspmx2.googlemail.com
 web.com
+networksolutionsprivateregistration.com
 mimecast.com
 zcsend.net
 godaddy.com
@@ -482,7 +490,6 @@ ionos.com
 wildwestdomains.com
 amazonses.com
 spf.ess.barracudanetworks.com
-networksolutionsprivateregistration.com
 sendgrid.net
 www.suse.com
 www.ibm.com
@@ -815,7 +822,6 @@ cwiki.apache.org
 upgrade.sh
 i246.sh
 www.phoca.cz
-www.tenda.com.cn
 www.certvde.com
 www.kommersant.ru
 www.ict-online.ru
@@ -834,7 +840,6 @@ redcap.atlantichealth.org
 redcap-sctx.seattlechildrens.org
 lababalbaba.com
 needthese.com
-spf.brevo.com
 mspccpa.com
 jsmtp.net
 adrem.com
@@ -1470,7 +1475,6 @@ bugs.webkit.org
 postmarkapp.com
 skill.md
 trust.cribl.io
-www.totolink.net
 user.id
 www.piratemoo.com
 lp.constantcontactpages.com
