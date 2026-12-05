@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-05T23:20:47.950Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T23:59:43.931Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+www.rfc-editor.org
+metacpan.org
 itsourcecode.com
 vuldb.com
 www.appattic.com
@@ -869,7 +871,6 @@ mail4-la.foxconn.com
 foxconn.com
 service.aliyun.com
 security.metacpan.org
-metacpan.org
 spf-00a76402.pphosted.com
 ns2.bdm.microsoftonline.com
 ns1.bdm.microsoftonline.com
@@ -1852,7 +1853,6 @@ ollama-ko.com
 mediafire.com
 www.mk.co.kr
 blackpointcyber.com
-www.rfc-editor.org
 mega.nz
 pypistats.org
 xrewrgfuvhnadfsajkaldsfj.biz
