@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-05T13:41:27.808Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-05T14:32:45.844Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+breached.st
+bf.st
 www.dell.com
 vuldb.com
 attacker.com
@@ -40,6 +42,7 @@ plugins.trac.wordpress.org
 www.vulncheck.com
 metadata.name
 git.kernel.org
+www.enteracloud.com
 bloomapp.com
 auth.superyachtcrew.io
 www.torresmartinez.org
@@ -49,13 +52,20 @@ ihn1dkim.thomsonreuters.com
 www.crscerts.com
 firebasemail.com
 websitewelcome.com
+mail.zendesk.com
+enom.com
+autotask.net
+spf.mandrillapp.com
 usb-smtp-inbound-2.mimecast.com
 usb-smtp-inbound-1.mimecast.com
 aspmx3.googlemail.com
+transmail.net
 namecheap.com
+spf.mtasv.net
 aspmx2.googlemail.com
 web.com
 mimecast.com
+zcsend.net
 godaddy.com
 www.drupal.org
 top.argshipgis.com
@@ -435,7 +445,6 @@ san.ve
 logix.in
 gkg.net
 maskeddetails.com
-mail.zendesk.com
 support.aws.com
 mx.yandex.net
 dreamhost.com
@@ -443,7 +452,6 @@ emailsrvr.com
 s.com
 domain-contact.org
 vali.email
-spf.mandrillapp.com
 psm.knowbe4.com
 easydmarc.pro
 authsmtp.com
@@ -478,7 +486,6 @@ networksolutionsprivateregistration.com
 sendgrid.net
 www.suse.com
 www.ibm.com
-zcsend.net
 ubuntu.com
 secureserver.net
 ovh.net
@@ -515,7 +522,6 @@ seat.glongtim.com
 backgrounddesktop.cc
 coindisco.com
 breached.rs
-bf.st
 xmrig.com
 www.gnu.org
 trial-2.sh
@@ -671,7 +677,6 @@ mxbiz1.qq.com
 oraclecloud.com
 thnic.co.th
 accenture.com
-enom.com
 mattermost.com
 c.spf.service-now.com
 mailcontrol.com
@@ -1301,7 +1306,6 @@ smart.ondmarc.com
 eu-smtp-inbound-2.mimecast.com
 shops.shopify.com
 aspmx.pardot.com
-spf.mtasv.net
 09-mealie-accept-language-path-traversal.md
 07-uptime-kuma-apikey-idor.md
 surveyking.md
@@ -1966,7 +1970,6 @@ spicorp-invest.com
 gdpr-masked.com
 spf.mailanyone.net
 spf.antispamcloud.com
-autotask.net
 act-on.net
 fortimailcloud.com
 mx.spamexperts.com
@@ -2294,7 +2297,6 @@ fiber.net.id
 appriver.com
 pepsico.com
 verio-inc.com
-transmail.net
 supportportal.juniper.net
 www.zoom.com
 www.virginmediao2.co.uk
