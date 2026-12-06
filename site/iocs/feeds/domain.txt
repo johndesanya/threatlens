@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-06T07:13:24.376Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-06T09:25:57.232Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+gskill.com
+wpscan.com
 www.vulncheck.com
 trigger.dev
 yammer.com
@@ -149,7 +151,6 @@ www.drupal.org
 top.argshipgis.com
 howl.link
 privatel11ayer.com
-gskill.com
 ttrgbplus.thermaltake.com
 81.md
 www.sourcecodester.com
@@ -1312,7 +1313,6 @@ ifconfig.me
 detail.md
 ipay.ua
 dev.ua
-wpscan.com
 www.geovision.com.tw
 backdropcms.org
 backdrop-rce-standard-vuln-report-en.md
