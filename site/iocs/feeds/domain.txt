@@ -1,9 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-06T17:47:43.231Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-06T18:51:45.236Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vk.com
 sourceforge.net
 plugins.trac.wordpress.org
 www.vulncheck.com
@@ -14,6 +15,9 @@ www.techpowerup.com
 gskill.com
 wpscan.com
 trigger.dev
+triangleindustries.com.mx3.popp.rcimx.net
+triangleindustries.com.mx2.popp.rcimx.net
+triangleindustries.com.mx1.popp.rcimx.net
 42br.com
 names.co.uk
 zb08242293.zmverify.zoho.com
@@ -164,7 +168,6 @@ n.id
 my.roku.com
 i.us
 g.co
-vk.com
 www.wordfence.com
 metadata.name
 git.kernel.org
