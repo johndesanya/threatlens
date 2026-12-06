@@ -1,13 +1,18 @@
-# ThreatLens IoC feed - generated 2026-12-06T09:25:57.232Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-06T14:33:37.614Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+patchstack.com
+www.techpowerup.com
 gskill.com
 wpscan.com
 www.vulncheck.com
 trigger.dev
+caseygerry.com
+244943816.spf03.hubspotemail.net
+mail.spineinstitutefl.com
 yammer.com
 www.mountsinai.org
 wiley.com
@@ -56,8 +61,20 @@ accp.com
 abstractscorecard.com
 aafprs.org
 zixmail.net
+getresponse.com
 oraclecloud.com
+maskeddetails.com
+mail.zendesk.com
+enom.com
+spf.mandrillapp.com
+easydmarc.pro
+bluehost.com
+spf.constantcontact.com
 web.com
+networksolutionsprivateregistration.com
+us-smtp-inbound-2.mimecast.com
+us-smtp-inbound-1.mimecast.com
+mimecast.com
 microsoftonline.com
 www.rfc-editor.org
 metacpan.org
@@ -130,10 +147,7 @@ www.crscerts.com
 firebasemail.com
 spf.brevo.com
 websitewelcome.com
-mail.zendesk.com
-enom.com
 autotask.net
-spf.mandrillapp.com
 usb-smtp-inbound-2.mimecast.com
 usb-smtp-inbound-1.mimecast.com
 aspmx3.googlemail.com
@@ -142,8 +156,6 @@ transmail.net
 namecheap.com
 spf.mtasv.net
 aspmx2.googlemail.com
-networksolutionsprivateregistration.com
-mimecast.com
 zcsend.net
 godaddy.com
 epicgames.com
@@ -523,7 +535,6 @@ createsend.com
 san.ve
 logix.in
 gkg.net
-maskeddetails.com
 support.aws.com
 mx.yandex.net
 dreamhost.com
@@ -532,10 +543,8 @@ s.com
 domain-contact.org
 vali.email
 psm.knowbe4.com
-easydmarc.pro
 authsmtp.com
 hostgatorprivatename.com
-bluehost.com
 us.ppe-hosted.com
 spf.sendinblue.com
 mx.serviciodecorreo.es
@@ -761,8 +770,6 @@ docebosaas.com
 spf.myconnectwise.net
 spfa.cpmails.com
 retarus.com
-us-smtp-inbound-2.mimecast.com
-us-smtp-inbound-1.mimecast.com
 register.it
 ntfy.sh
 db.inc
@@ -1193,7 +1200,6 @@ mx00.ionos.de
 www.solarwinds.com
 nginx.org
 host.it
-patchstack.com
 zhglxt-stored-xss.md
 wpsec.com
 spotify.interview-experts.com
@@ -1883,7 +1889,6 @@ missouriweldinginstitute.com
 spf.zohomail360.com
 1api.net
 registermymfa.com
-spf.constantcontact.com
 oskeysetup.com
 pages.dev
 makepasskey.com
@@ -1985,7 +1990,6 @@ merrittwoodwork-com.inbound.emailservice.io
 merrittwoodwork-com.inbound.emailservice.co
 merrittwoodwork-com.inbound.emailservice.cc
 thevantgroup.com
-getresponse.com
 mchra.com
 arnapa.com
 metosystems.com
