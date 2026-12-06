@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-05T23:59:43.931Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-06T04:05:50.905Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+www.vulncheck.com
+trigger.dev
 www.rfc-editor.org
 metacpan.org
 itsourcecode.com
@@ -12,7 +14,6 @@ www.appattic.com
 www.totolink.net
 bloomberg.com
 www.tenda.com.cn
-www.vulncheck.com
 breached.st
 bf.st
 www.dell.com
@@ -3107,7 +3108,6 @@ arethefridgesok.org
 vantaralabs.online
 nexorolabs.store
 engine.io
-trigger.dev
 www.cgm.com
 www.acn.gov.it
 gstreamer.freedesktop.org
@@ -7751,7 +7751,6 @@ graph.checkeligibitily.workers.dev
 passkeyhelpdesk.com
 passkeyactivation.com
 createmfa.com
-hexhole.injective.network
 www.abuseipdb.com
 pool.hasvault.pro
 cabelenet.com
