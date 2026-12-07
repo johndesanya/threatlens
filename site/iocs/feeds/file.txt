@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-07T01:28:24.078Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-07T07:51:27.024Z - source: public vendor reports. Verify before blocking.
 wuhelper.exe
 wmisvc.exe
 sysconf.exe

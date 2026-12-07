@@ -1,18 +1,26 @@
-# ThreatLens IoC feed - generated 2026-12-07T01:28:24.078Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-07T07:51:27.024Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+itsourcecode.com
+vuldb.com
+osv.dev
+investing.com
+vk.com
+cli.pipedream.com
+d246752b.ess.barracudanetworks.com
+d246752a.ess.barracudanetworks.com
+spf.ess.barracudanetworks.com
+godaddy.com
 suremembers.com
 suremember.md
-vuldb.com
 i.imgur.com
 www.vulncheck.com
 artefatos-assinador.serpro.gov.br
 6.0.md
 dreadsec.co
-vk.com
 sourceforge.net
 plugins.trac.wordpress.org
 wordpress.org
@@ -185,13 +193,11 @@ us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 mimecast.com
 register.it
-godaddy.com
 salesforce.com
 microsoftonline.com
 tucows.com
 www.rfc-editor.org
 metacpan.org
-itsourcecode.com
 www.appattic.com
 www.totolink.net
 bloomberg.com
@@ -377,7 +383,6 @@ public-video-stream-path-traversal.md
 mempool.space
 www.twcert.org.tw
 cna.erlef.org
-osv.dev
 bugzilla.samba.org
 cumha.com.tr
 sploitus.agency
@@ -667,7 +672,6 @@ spf.webapps.net
 contact.gandi.net
 ionos.com
 wildwestdomains.com
-spf.ess.barracudanetworks.com
 sendgrid.net
 www.suse.com
 www.ibm.com
