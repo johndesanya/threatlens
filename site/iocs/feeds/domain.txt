@@ -1,9 +1,12 @@
-# ThreatLens IoC feed - generated 2026-12-06T23:29:28.188Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-07T00:05:41.794Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+suremembers.com
+suremember.md
+vuldb.com
 i.imgur.com
 www.vulncheck.com
 artefatos-assinador.serpro.gov.br
@@ -189,7 +192,6 @@ tucows.com
 www.rfc-editor.org
 metacpan.org
 itsourcecode.com
-vuldb.com
 www.appattic.com
 www.totolink.net
 bloomberg.com
