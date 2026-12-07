@@ -1,24 +1,33 @@
-# ThreatLens IoC feed - generated 2026-12-07T10:29:08.732Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-07T11:48:11.364Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+setwifi-bof.md
+www.tenda.com.cn
+vuldb.com
+obdev.at
+vk.com
+aka.ms
+shutterstock.com
+a8xss-color.md
+b2.md
+www.sourcecodester.com
+01-app-upload-api-directory-traversal-arbitrary-file-write.md
 www.vivo.com
 cve-2026-146453.md
 cve-2026-146454.md
 www.twcert.org.tw
 write-crash.md
-vuldb.com
 www.dlink.com
 injection.md
 import-dos.md
 www.totolink.net
+investing.com
 bloomberg.com
-vk.com
 itsourcecode.com
 osv.dev
-investing.com
 cli.pipedream.com
 tiktok.com
 superrendersfarm.com
@@ -262,7 +271,6 @@ tucows.com
 www.rfc-editor.org
 metacpan.org
 www.appattic.com
-www.tenda.com.cn
 breached.st
 bf.st
 www.dell.com
@@ -340,7 +348,6 @@ howl.link
 privatel11ayer.com
 ttrgbplus.thermaltake.com
 81.md
-www.sourcecodester.com
 access.redhat.com
 dev.dotcms.com
 readme.md
@@ -358,7 +365,6 @@ multiroblox.cc
 multirbx.pro
 bloxshade.vip
 agents.md
-shutterstock.com
 roshade.co
 roshade.app
 romulti.to
@@ -1774,7 +1780,6 @@ renater.fr
 operationharshdoorstop.com
 drbloop.dev
 d-link-dir-600l-gena-cgi-stack-overflow-review.md
-aka.ms
 cgi.md
 docs.rt-labs.com
 advisory.md
@@ -7896,7 +7901,6 @@ archive.torproject.org
 testnet.archival.chain.grpc-web.injective.network
 c.statcounter.com
 aegeneair.com
-vanilla.pl
 pew-secure-dev.mobilesoftapps.it
 mymooney.it
 graph.checkeligibitily.workers.dev
