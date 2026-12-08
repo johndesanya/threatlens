@@ -1,4 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-08T03:41:07.632Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-08T10:47:51.005Z - source: public vendor reports. Verify before blocking.
+XmPLnHps.exe
+server.dll
+plugin.dll
+extension8Mb.dll
+extension.dll
+spoolsv.exe
+windows.dll
+sihost.exe
+payload_resource.exe
+bcrypt.dll
+ExboLauncher.exe
+Blox_Fruits_Script_Keyless_2026_Setup_x64.exe
+Application.exe
+Client.exe
+libcurl.dll
 RobRunUI_v7.64.319.exe
 tmp.bat
 default_an.vbs
@@ -27,7 +42,6 @@ gup.exe
 defender_evasion.dll
 d3d10warp.dll
 RuntimeBroker.exe
-libcurl.dll
 VID001.exe
 printspoolngv.exe
 out.dll
@@ -230,7 +244,6 @@ Ovl.exe
 Ova.exe
 MyApp2.exe
 Microsip-config.exe
-Client.exe
 snxhk.dll
 terms_and_conditions.pdf.lnk
 terms_and_conditions.exe
@@ -1032,7 +1045,6 @@ dfscli.dll
 davhlpr.dll
 computerdefault.exe
 WmiPrvSE.exe
-spoolsv.exe
 agent_final.ps1
 iphlpapi.dll
 sDll_jj.dll
