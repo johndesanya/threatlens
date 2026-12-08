@@ -1,4 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-08T12:19:38.107Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-08T16:56:44.502Z - source: public vendor reports. Verify before blocking.
+pe_stub_defender_excl.ps1
+_Setup_x64.exe
+RuntimeBrokerS.exe
+RuntimeBrokerA.exe
+Blox_Fruits_Script_Keyless_2026_Setup_x64.exe
+Application.exe
+vibecodecalc.exe
+humanizer.exe
+council-worker.exe
+GUP.exe
+RuntimeBroker.exe
+libcurl.dll
 TeamViewer.exe
 XmPLnHps.exe
 server.dll
@@ -11,10 +23,7 @@ sihost.exe
 payload_resource.exe
 bcrypt.dll
 ExboLauncher.exe
-Blox_Fruits_Script_Keyless_2026_Setup_x64.exe
-Application.exe
 Client.exe
-libcurl.dll
 RobRunUI_v7.64.319.exe
 tmp.bat
 default_an.vbs
@@ -42,7 +51,6 @@ kyty.exe
 gup.exe
 defender_evasion.dll
 d3d10warp.dll
-RuntimeBroker.exe
 VID001.exe
 printspoolngv.exe
 out.dll
@@ -104,17 +112,14 @@ pythonw.exe
 w3wp.exe
 yoinks.exe
 webrtc_test.exe
-vibecodecalc.exe
 taste-ui.exe
 setup_tool.exe
 ratchetui.exe
 node_setup.exe
 leonida.exe
-humanizer.exe
 header_test.exe
 fastsetup.exe
 env_check.exe
-council-worker.exe
 config_setup.exe
 compile_check.exe
 cmake_config_tool.exe
@@ -122,7 +127,6 @@ cargo_helper.exe
 build_helper.exe
 book-to-skill-ui.exe
 RightForm.exe
-GUP.exe
 SystemHelper.exe
 NeuralOverride.exe
 screen_retriever_plugin.dll
