@@ -1,12 +1,15 @@
-# ThreatLens IoC feed - generated 2026-12-08T00:01:18.303Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-08T03:41:07.632Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+181.md
+vuldb.com
+www.dlink.com
+me.sap.com
 file-installer.cc
 github.io
-vuldb.com
 www.xonasystems.com
 wpengine-parlaclinic.com
 wpengine-myloenergy.com
@@ -53,7 +56,6 @@ cve-2026-146453.md
 cve-2026-146454.md
 www.twcert.org.tw
 write-crash.md
-www.dlink.com
 injection.md
 import-dos.md
 www.totolink.net
