@@ -1,9 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-07T22:45:43.929Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-08T00:01:18.303Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 file-installer.cc
 github.io
 vuldb.com
@@ -15,6 +15,7 @@ sysd-cache.sh
 clarity-ms-analytics.com
 aka.ms
 www.wam.ae
+bloomberg.com
 sfrclak.com
 prod.ci-vault.hashicorp.services
 ci-vault.hashicorp.services
@@ -57,7 +58,6 @@ injection.md
 import-dos.md
 www.totolink.net
 investing.com
-bloomberg.com
 javasec.uz
 5932.md
 mlflow.org
