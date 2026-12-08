@@ -1,4 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-08T16:56:44.502Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-08T23:29:10.841Z - source: public vendor reports. Verify before blocking.
+uxtheme.dll
+upnp.dll
+run-ai.ps1
+opencode.exe
+HTTP.sys
 pe_stub_defender_excl.ps1
 _Setup_x64.exe
 RuntimeBrokerS.exe
@@ -397,7 +402,6 @@ vhdmp.sys
 usbaudio.sys
 srvnet.sys
 Storport.sys
-HTTP.sys
 zCrashReport64.exe
 zCrashReport64.dll
 winfsp.dll
