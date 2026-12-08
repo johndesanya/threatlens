@@ -1,9 +1,12 @@
-# ThreatLens IoC feed - generated 2026-12-08T10:47:51.005Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-08T12:19:38.107Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
+exercises.in
+engineering.one
+bec.in
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 www.grayback.es
 euploading.com
 v0.14.0.dev
@@ -98,6 +101,9 @@ agenturserver.de
 mail.zendesk.com
 support.aws.com
 spf.emailsignatures365.com
+mx2-us1.ppe-hosted.com
+mx1-us1.ppe-hosted.com
+dispatch-us.ppe-hosted.com
 support.gandi.net
 contact.gandi.net
 spf.exclaimer.net
@@ -1093,9 +1099,6 @@ inkyphishfence.com
 aspmx5.googlemail.com
 aspmx4.googlemail.com
 eu.ionos.com
-mx2-us1.ppe-hosted.com
-mx1-us1.ppe-hosted.com
-dispatch-us.ppe-hosted.com
 spf.webapps.net
 ionos.com
 wildwestdomains.com
