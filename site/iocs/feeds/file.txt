@@ -1,9 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-09T02:47:42.476Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-09T11:02:59.833Z - source: public vendor reports. Verify before blocking.
+w3wp.exe
+HTTP.sys
 uxtheme.dll
 upnp.dll
 run-ai.ps1
 opencode.exe
-HTTP.sys
 pe_stub_defender_excl.ps1
 _Setup_x64.exe
 RuntimeBrokerS.exe
@@ -16,6 +17,11 @@ council-worker.exe
 GUP.exe
 RuntimeBroker.exe
 libcurl.dll
+StackAdapter.dll
+QuotaWrapper.dll
+Iced.dll
+CounterView.dll
+sihost.exe
 TeamViewer.exe
 XmPLnHps.exe
 server.dll
@@ -24,7 +30,6 @@ extension8Mb.dll
 extension.dll
 spoolsv.exe
 windows.dll
-sihost.exe
 payload_resource.exe
 bcrypt.dll
 ExboLauncher.exe
@@ -114,7 +119,6 @@ winhost.exe
 backgroundTask.exe
 7zr.exe
 pythonw.exe
-w3wp.exe
 yoinks.exe
 webrtc_test.exe
 taste-ui.exe

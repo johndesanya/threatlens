@@ -1,13 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-09T02:47:42.476Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-09T11:02:59.833Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+asp.net
+iis2bleed.com
+www.slcyber.io
+vb.net
+watchtowr.com
+nvidia.com
 vk.com
 k8s.io
 shutterstock.com
-asp.net
+laralawfirm.com
 vuldb.com
 snort.org
 jira.mongodb.org
@@ -1290,7 +1296,6 @@ b8c2.domainkey.u44220419.jkt.c49cedrf03ivj101xyzykxd9b.securemail-intacct.com
 spf.tmes.trendmicro.eu
 digennaro.in.tmes.trendmicro.eu
 mailstore1.secureserver.net
-nvidia.com
 jprs.jp
 gcd.com
 mktomail.com
@@ -3268,7 +3273,6 @@ chicagohistory.org
 neoca-office.synology.me
 millimedthailand.com
 millimed-office.synology.me
-vb.net
 portsusan.com
 onmion.com
 lcpmembers.com
@@ -3957,7 +3961,6 @@ sqlserver-sqlite.com
 nginxmysql.com
 axeghost.offprint.app
 labs.watchtowr.com
-www.slcyber.io
 iterm2.com
 muckduck.duckdns.org
 muckdeveloper.com
@@ -5603,7 +5606,6 @@ jackalsyn.com
 srsnodgrass.com
 mycompany.com
 ecommerce.mycompany.com
-watchtowr.com
 webapps.copeland.com
 talk2m.com
 rms.teltonika-networks.com
