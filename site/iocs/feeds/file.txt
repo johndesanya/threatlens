@@ -1,4 +1,7 @@
-# ThreatLens IoC feed - generated 2026-12-09T13:32:12.382Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-09T19:09:49.083Z - source: public vendor reports. Verify before blocking.
+winword.exe
+cloudflared.exe
+cloudflared-windows-amd64.msi
 libcurl.dll
 HTTP.sys
 w3wp.exe
@@ -1007,6 +1010,7 @@ vshost.exe
 telegram.exe
 steam.exe
 idea64.exe
+git.exe
 csmonitor.exe
 browser_host.dll
 biz_render.exe
@@ -1020,7 +1024,6 @@ Client.dll
 Client.FDMTPFrame.dll
 Binance.exe
 Assist.dll
-git.exe
 xeno.exe
 instance.exe
 decompiler.jar
@@ -1059,12 +1062,6 @@ davhlpr.dll
 computerdefault.exe
 WmiPrvSE.exe
 agent_final.ps1
-iphlpapi.dll
-sDll_jj.dll
-ipo6.lnk
-information.lnk
-idx2.lnk
-desk.lnk
 cdp.dll
 svehost.exe
 YEPlayer.exe
