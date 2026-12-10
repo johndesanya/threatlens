@@ -1,9 +1,26 @@
-# ThreatLens IoC feed - generated 2026-12-10T17:59:08.054Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-10T20:04:51.338Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
+nsstartpe.sh
+nsstart.sh
+vb.net
+asp.net
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+host.services
+security.openstack.org
+bugs.launchpad.net
+git.w1.fi
+www.vulncheck.com
+sport9green2026.com
+i5m.org
+cnd-lin-2026.com
+cdn2.info
+launchpad.net
+i.name
+26i.name
+vk.com
 update.info
 tibetanmonasteries.com
 tibet-library.shop
@@ -18,15 +35,11 @@ cdn.jazenetworks.com
 cdn.cloudshare.sbs
 blog.tibetanmonasteries.com
 thecradle.co
-asp.net
 jira.xwiki.org
-www.vulncheck.com
 webseed.cc
 torrent.cc
 thekelleys.org.uk
-vk.com
 exploit.in
-vb.net
 microsoft.net
 www.recaptcha.net
 victim.example.co
@@ -72,8 +85,11 @@ www.wordfence.com
 plugins.trac.wordpress.org
 wordpress.org
 gitlab.freedesktop.org
+abc.xyz
 dev.ua
 bugzilla.redhat.com
+research.hadrian.io
+itp.net
 window.top
 r.uk
 f.us
@@ -107,6 +123,21 @@ mx1-us1.ppe-hosted.com
 dispatch-us.ppe-hosted.com
 godaddy.com
 domainpeople.com
+www.michaels.com
+worksmart.michaels.com
+signon.michaels.com
+production.web.michaels.demandware.net
+mxb-005f4f01.gslb.pphosted.com
+mxa-005f4f01.gslb.pphosted.com
+msiwebmail.michaels.com
+mik.dev.platform.michaels.com
+michaels.com
+mailw.workamajig.com
+maile.workamajig.com
+demandware.store
+citrix.michaels.com
+cb120.michaels.com
+canada.michaels.com
 www.clickbus.com.br
 periodistadigital.com
 corporativo.clickbus.com.br
@@ -331,8 +362,10 @@ elasticemail.com
 spf.protection.office365.us
 xenbits.xen.org
 activegate-ss.jp
+oraclecloud.com
 ultipro.com
 one.zoho.com
+gcd.com
 downloads.apache.org
 squarespace.com
 eu-smtp-inbound-2.mimecast.com
@@ -341,6 +374,7 @@ spf-de.emailsignatures365.com
 spf.zohomail360.com
 www.mongodb.com
 easydns.com
+www.openwall.com
 mail.zendesk.com
 spf.antispamcloud.com
 spf.haihaimail.jp
@@ -362,6 +396,7 @@ mx.spamexperts.com
 lastmx.spamexperts.net
 fallbackmx.spamexperts.eu
 mailgun.org
+spf.has.pphosted.com
 spf.kirim.email
 wildwestdomains.com
 odoo.com
@@ -671,7 +706,6 @@ weitai-leather.com
 khanehsazii.ir
 spf.us.exclaimer.net
 brightspace.com
-oraclecloud.com
 emailus.freshservice.com
 spf.ess.ca.barracudanetworks.com
 spf.smtp2go.com
@@ -1694,7 +1728,6 @@ spf.tmes.trendmicro.eu
 digennaro.in.tmes.trendmicro.eu
 mailstore1.secureserver.net
 jprs.jp
-gcd.com
 mktomail.com
 dreamscapenetworks.com
 withheldforprivacy.com
@@ -1704,7 +1737,6 @@ eforward4.registrar-servers.com
 eforward3.registrar-servers.com
 eforward2.registrar-servers.com
 eforward1.registrar-servers.com
-spf.has.pphosted.com
 smtp.secureserver.net
 privacyprotect.org
 discuss.hashicorp.com
@@ -2095,7 +2127,6 @@ kuwaitnet.com
 titan.cfm.com.mx
 mail.cfm.com.mx
 cfm.com.mx
-www.openwall.com
 ixbt.com
 shyndyk.kz
 firmadigitale.assistenza-mobile.it
@@ -2229,7 +2260,6 @@ ovrqzokfg.net
 extinctenhance.com
 effectdrive.com
 ncsc.gov.ie
-git.w1.fi
 pico-content-editor-ssrf.md
 hackerone.com
 20authentication.md
@@ -2994,7 +3024,6 @@ grove-satin.com
 bright-links.com
 atlas-compass.com
 aspencore18.com
-host.services
 censor.net
 kmxclaims.com
 kmxclaim.com
@@ -5862,7 +5891,6 @@ sysio.pl
 ai.my
 w3techs.com
 thenextweb.com
-bugs.launchpad.net
 kb.isc.org
 zelsior.es
 lidoway.com

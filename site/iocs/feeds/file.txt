@@ -1,4 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-10T17:59:08.054Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-10T20:04:51.338Z - source: public vendor reports. Verify before blocking.
+wsmprovhost.exe
+netapi32.dll
+mpr.dll
+System.Web.ni.dll
+System.Security.Cryptography.Primitives.dll
+Primitives.dll
+w3wp.exe
+HTTP.sys
+secur32.dll
+System.Web.dll
 msvcr90.dll
 msvcp90.dll
 mpclient.dll
@@ -12,7 +22,6 @@ AIIMS_Raipur.exe
 MpDlpService.exe
 libcef.dll
 aspnet_filter.dll
-HTTP.sys
 wmvcore.dll
 windowscodecs.dll
 mfplat.dll
@@ -20,7 +29,6 @@ dwrite.dll
 d3d11.dll
 BrokerHost.vbs
 dxgi.dll
-w3wp.exe
 vbc.exe
 PluginRemoteDesktop.dll
 PluginPcOption.dll
@@ -1085,7 +1093,6 @@ javassist.jar
 agent_wp9.jar
 agent_wp8.jar
 telepuz.dll
-secur32.dll
 msdtclog.dll
 msdtc.exe
 f322a5fa.exe
