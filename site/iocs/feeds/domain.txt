@@ -1,11 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-10T02:52:45.882Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-10T04:29:40.910Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
-vuldb.com
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+2026.12.09-d-link-dcs-5030l-hnap-authenticated-request-replay.md
+www.vulncheck.com
 www.dlink.com
+vuldb.com
+miniserv.pl
+miniserv-lib.pl
+socket.io
 openequella.github.io
 asp.net
 www.drupal.org
@@ -16,6 +21,11 @@ mx1-us1.ppe-hosted.com
 dispatch-us.ppe-hosted.com
 godaddy.com
 domainpeople.com
+mypowellfirm.com
+spf.edgepilot.com
+mypowellfirm-com.mx2.arsmtp.com
+mypowellfirm-com.mx1.arsmtp.com
+kompanero.in
 vending.gea-rsa.com
 relay112.cbncloud.net
 cp01.gea-rsa.com
@@ -25,6 +35,7 @@ muras-co-uk.p40.mxthunder.net
 muras-co-uk.p30.mxthunder.net
 muras-co-uk.p20.mxthunder.net
 muras-co-uk.p10.mxthunder.com
+squarespace.com
 spf.antispamcloud.com
 mx.spamexperts.com
 lastmx.spamexperts.net
@@ -344,7 +355,6 @@ brightspace.com
 oraclecloud.com
 emailus.freshservice.com
 spf.ess.ca.barracudanetworks.com
-squarespace.com
 spf.smtp2go.com
 customers.clickdimensions.com
 agenturserver.de
@@ -727,7 +737,6 @@ microsoftonline.com
 suremembers.com
 suremember.md
 i.imgur.com
-www.vulncheck.com
 artefatos-assinador.serpro.gov.br
 6.0.md
 dreadsec.co
@@ -920,6 +929,7 @@ g.co
 www.wordfence.com
 metadata.name
 git.kernel.org
+specialty-hospital.com
 spf.graphicpkg.iphmx.com
 roku.com
 mx2.graphicpkg.iphmx.com
@@ -1535,7 +1545,6 @@ www.foxit.com
 movabletype.org
 jvn.jp
 consumer.huawei.com
-socket.io
 vietnam.vn
 frontend-pagination-order-by-injection.md
 backend-pagination-order-by-injection.md
