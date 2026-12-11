@@ -1,14 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-11T09:08:07.747Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-11T11:45:59.210Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 asp.net
+vk.com
+www.twcert.org.tw
 vb.net
+pentest-tools.com
 www.wordfence.com
 plugins.trac.wordpress.org
-vk.com
 registry.terraform.io
 www.toshibatec.com
 fern-moss-fiofkayn.pro
@@ -917,7 +919,6 @@ www.sourcecodester.com
 www.vivo.com
 cve-2026-146453.md
 cve-2026-146454.md
-www.twcert.org.tw
 write-crash.md
 injection.md
 import-dos.md
