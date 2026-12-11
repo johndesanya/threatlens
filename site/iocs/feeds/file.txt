@@ -1,9 +1,24 @@
-# ThreatLens IoC feed - generated 2026-12-11T11:45:59.210Z - source: public vendor reports. Verify before blocking.
-w3wp.exe
+# ThreatLens IoC feed - generated 2026-12-11T22:10:42.866Z - source: public vendor reports. Verify before blocking.
 HTTP.sys
+wesp.sys
+nginx.exe
+httpd.exe
+coldfusion.exe
+appcmd.exe
+quser.exe
+w3wp.exe
+ps64.exe
+pnp46.exe
+payload.ps1
+mrsx.exe
+i4610_pnp.dll
+i4610_PNP360.dll
+gp.exe
+EfsPotato.exe
+GodPotato-NET4.exe
+curl.exe
 rich-cf-2.exe
 python.exe
-curl.exe
 WptsExtensions.dll
 SprintCSP.dll
 wsmprovhost.exe
@@ -90,7 +105,6 @@ edge.exe
 jcef_helper.exe
 cvtres.exe
 FinalNimAgent.exe
-GodPotato-NET4.exe
 winword.exe
 cloudflared.exe
 cloudflared-windows-amd64.msi
@@ -465,7 +479,6 @@ Deploy-KasperskyGPO.ps1
 2341.exe
 xmllite.dll
 userenv.dll
-quser.exe
 VGAuthCLI.exe
 VGAuth.dll
 SenseSampleUploader.exe
@@ -1100,7 +1113,6 @@ PDFCORE8.dll
 EnPortv.sys
 ConvertToPDF.exe
 PSEXESVC.exe
-wesp.sys
 tcp469A.dll
 shimgen.exe
 pthreadVC2.dll
