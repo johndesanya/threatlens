@@ -1,13 +1,45 @@
-# ThreatLens IoC feed - generated 2026-12-10T20:04:51.338Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-11T04:31:54.543Z - source: public vendor reports. Verify before blocking.
+w3wp.exe
+rich-cf-2.exe
+python.exe
+curl.exe
+WptsExtensions.dll
+SprintCSP.dll
 wsmprovhost.exe
 netapi32.dll
 mpr.dll
 System.Web.ni.dll
 System.Security.Cryptography.Primitives.dll
 Primitives.dll
-w3wp.exe
 HTTP.sys
 secur32.dll
+zoom.exe
+whsvc.bat
+sspicli.dll
+runtime.dll
+run.exe
+rns.exe
+mswsock.dll
+ms-render.exe
+m25.exe
+logon32.exe
+install-1.bat
+findstr.exe
+cfa64.exe
+S2.exe
+D4.exe
+D3.exe
+D2.exe
+D1.exe
+App_Web_default.aspx.1d048950.bdd2djhb.dll
+iis2.exe
+winhost.exe
+agent.exe
+install.ps1
+nxc.exe
+vbc.exe
+main.exe
+WmiPrvSE.exe
 System.Web.dll
 msvcr90.dll
 msvcp90.dll
@@ -29,7 +61,6 @@ dwrite.dll
 d3d11.dll
 BrokerHost.vbs
 dxgi.dll
-vbc.exe
 PluginRemoteDesktop.dll
 PluginPcOption.dll
 stage_veeam.ps1
@@ -54,7 +85,9 @@ vmhgfs.sys
 VBoxSF.sys
 VBoxGuest.sys
 SbieDll.dll
-iis2.exe
+acrobat_compat.dll
+edge.exe
+jcef_helper.exe
 cvtres.exe
 FinalNimAgent.exe
 GodPotato-NET4.exe
@@ -62,7 +95,6 @@ winword.exe
 cloudflared.exe
 cloudflared-windows-amd64.msi
 libcurl.dll
-curl.exe
 uxtheme.dll
 upnp.dll
 run-ai.ps1
@@ -109,7 +141,6 @@ sysconf.exe
 root1.exe
 msedgeview.dll
 dwmhelp.exe
-python.exe
 iplircmd.exe
 CryptoAxw.exe
 mscoree.dll
@@ -170,7 +201,6 @@ backgroundTaskHost.exe
 Q-Dir_Installer_x64.exe
 Q-Dir_Autoupdate.exe
 Q-Dir.exe
-winhost.exe
 backgroundTask.exe
 7zr.exe
 pythonw.exe
@@ -345,7 +375,6 @@ start.exe
 WINMM.dll
 SbieDll_st.dll
 KernelBase.dll
-agent.exe
 WebCamServer.exe
 control.exe
 systray.exe
@@ -478,7 +507,6 @@ gethwid.exe
 fsptool.exe
 firefox.exe
 filst2.exe
-edge.exe
 dtfbase.dll
 dep.dll
 brave.exe
@@ -650,8 +678,6 @@ WindowsDefenderSvc.exe
 OneDriveLiveUpdater.exe
 Act64.exe
 ShareFinder.ps1
-jcef_helper.exe
-install.ps1
 fsquirt.exe
 FunnyApp.exe
 printfilterpipelinesvc.exe
@@ -666,7 +692,6 @@ AutoIt.Exe
 winrar.exe
 soc.dll
 sharefinder.ps1
-nxc.exe
 nltest.exe
 netscan.exe
 locker.dll
@@ -1046,7 +1071,6 @@ qemu-ga.exe
 prl_tools.exe
 VBoxControl.exe
 msmp.exe
-main.exe
 cryptor.exe
 vshost.exe
 telegram.exe
@@ -1101,8 +1125,6 @@ dsrole.dll
 dfscli.dll
 davhlpr.dll
 computerdefault.exe
-WmiPrvSE.exe
-agent_final.ps1
 cdp.dll
 svehost.exe
 YEPlayer.exe
