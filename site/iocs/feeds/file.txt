@@ -1,10 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-12T12:24:19.203Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-12T18:00:23.813Z - source: public vendor reports. Verify before blocking.
+zcs.exe
+sync_status.exe
+s5b.dll
+recon2.bat
+nso_s5b.dll
+nso_s5.dll
+nso_s4.dll
+nso_s2.dll
+cs26.exe
+w3wp.exe
 clbcatq.dll
 rich-cf-2.exe
 srv.exe
 php-cgi.exe
 iisexpress.exe
-w3wp.exe
 HTTP.sys
 wesp.sys
 nginx.exe
