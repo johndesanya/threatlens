@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-12T06:45:06.227Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-12T12:24:19.203Z - source: public vendor reports. Verify before blocking.
 clbcatq.dll
 rich-cf-2.exe
 srv.exe
