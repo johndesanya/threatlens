@@ -1,11 +1,17 @@
-# ThreatLens IoC feed - generated 2026-12-12T18:00:23.813Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-12T23:20:37.766Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
-vk.com
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+lists.gnu.org
+git.savannah.gnu.org
+www.gnu.org
 www.vulncheck.com
+vuldb.com
+my.feishu.cn
+readme.md
+vk.com
 asp.net
 www.wordfence.com
 plugins.trac.wordpress.org
@@ -340,6 +346,10 @@ router.rs
 docs.mogh.tech
 build.rs
 code.onedev.io
+mail2.blo.ch
+mail.blo.ch
+fsverification-helpdesk.recreationalgroup.com
+379748.spf05.hubspotemail.net
 sitespf.everyone.net
 x.universalspf.org
 universalspf.org
@@ -535,6 +545,7 @@ iisnemes.bd
 iismemleak.bt
 wizzair.com
 main.sh
+microsoft.net
 gov.gr
 wickes.co.uk
 travisperkins.co.uk
@@ -565,6 +576,8 @@ cryptomire.com
 certa-pay.com
 amlkey.com
 domaintools.com
+samy.pl
+www.sans.org
 rule.name
 i10770g1.sh
 agent.id
@@ -862,7 +875,6 @@ near-copper-alligator.myfilebase.com
 localaiphotoshop.com
 docushare.b-cdn.net
 file.name
-microsoft.net
 filebin.net
 host.name
 process.parent.name
@@ -961,7 +973,6 @@ g.co
 cert.org
 2026.12.09-d-link-dcs-5030l-hnap-authenticated-request-replay.md
 www.dlink.com
-vuldb.com
 miniserv.pl
 miniserv-lib.pl
 socket.io
@@ -1403,7 +1414,6 @@ mail.tm
 curl.se
 snort.org
 20preview.md
-readme.md
 skill.md
 wln.ink
 pt.macosboost.pro
@@ -2467,7 +2477,6 @@ coindisco.com
 breached.rs
 lists.apache.org
 xmrig.com
-www.gnu.org
 trial-2.sh
 trial-1.sh
 trial-0.sh
@@ -7746,7 +7755,6 @@ aws.eu
 winsparkle.org
 poedit.com
 corp.tripswithengine.com
-www.sans.org
 www.jsdelivr.com
 blog.gitguardian.com
 sumperk.cz
@@ -9471,6 +9479,7 @@ us.wind0ws.net
 ulusal.com.tr
 odatv.com
 aydinlik.com.tr
+poppopretn.com
 www.cnbc.com
 thebest3c.pt
 mailmak.com
