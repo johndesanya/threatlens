@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-13T05:41:07.766Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-13T07:30:24.083Z - source: public vendor reports. Verify before blocking.
 zcs.exe
 sync_status.exe
 s5b.dll
