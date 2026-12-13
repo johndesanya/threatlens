@@ -1,17 +1,31 @@
-# ThreatLens IoC feed - generated 2026-12-12T23:20:37.766Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-13T05:41:07.766Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+vk.com
+vuldb.com
+advisory.md
+dbfront.com
+videowhisper.com
+www.marchofdimes.org
+walk.marchofdimes.org
+share.marchofdimes.org
+researchgrants.marchofdimes.org
+nacersano.marchofdimes.org
+marchofdimes.org
+getinvolved.marchofdimes.org
+becomingamom.marchofdimes.org
+cscglobal.com
+ultipro.com
+spf-us.emailsignatures365.com
 lists.gnu.org
 git.savannah.gnu.org
 www.gnu.org
 www.vulncheck.com
-vuldb.com
 my.feishu.cn
 readme.md
-vk.com
 asp.net
 www.wordfence.com
 plugins.trac.wordpress.org
@@ -602,7 +616,6 @@ lendistry.com.hosted.spf-report.com
 guidestar.org
 awardsplatform.com
 okta.com
-ultipro.com
 gitlab.gnome.org
 ssl.aaaaaaaa.cyou
 recorde.nameresolve.online
@@ -1294,7 +1307,6 @@ relay.mailchannels.net
 mx.spamexperts.com
 lastmx.spamexperts.net
 fallbackmx.spamexperts.eu
-spf-us.emailsignatures365.com
 spf.kirim.email
 wildwestdomains.com
 odoo.com
@@ -1349,7 +1361,6 @@ fofa.info
 asdqwe.faoiai68.xyz
 steelemh.org.inbound15.mxlogicmx.net
 steelemh.org.inbound15.mxlogic.net
-cscglobal.com
 salsalabs.org
 salsalabs.net
 855mikewins.com
@@ -3428,7 +3439,6 @@ drbloop.dev
 d-link-dir-600l-gena-cgi-stack-overflow-review.md
 cgi.md
 docs.rt-labs.com
-advisory.md
 lucidmotors.com
 dallasivf.com
 spam.micb2b.com
@@ -4986,7 +4996,6 @@ xcai.pro
 api.deepseek.com
 pluginus.net
 www.wpdownloadmanager.com
-videowhisper.com
 monde.fr
 xknet.mx
 by.zivor.co.il
@@ -7945,6 +7954,7 @@ storage.hubpage.cloud
 shellintegration-bash.sh
 shell.rs
 rssh.rs
+relay.damus.io
 registry.hashicorp-terraform.io
 registry.hashicorp-aws.io
 registry.hashicorp-aws.com
@@ -7971,7 +7981,6 @@ api.myip.com
 anesthesiaschool.com
 213-111-146-132.cprapid.com
 185-66-91-112.cprapid.com
-relay.damus.io
 stopncii.org
 settings.aws.com
 tojiktelecomtj.com
@@ -9218,15 +9227,6 @@ mail.trimnt.com
 mail.teamengineersgroup.com
 mail.taikei-rmc-co.biz
 mail.allportcargoservice.com
-target.name
-router.bittorrent.com
-relay.nostr.com
-dht.transmissionbt.com
-zewaplus.club
-hurgadatour.shop
-codebasecode.com
-cal.snehamumbai.org
-cal.joycedoula.com.br
 freepik.com
 passkey-check.com
 add-passkey.com

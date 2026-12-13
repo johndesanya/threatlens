@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-12T23:20:37.766Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-13T05:41:07.766Z - source: public vendor reports. Verify before blocking.
 cyberwire@n2k.com
 b1788@tpech.gov.tw
 abhishek.gaurav@echelonedge.com

@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-12T23:20:37.766Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-13T05:41:07.766Z - source: public vendor reports. Verify before blocking.
 zcs.exe
 sync_status.exe
 s5b.dll
@@ -45,12 +45,12 @@ python.exe
 WptsExtensions.dll
 SprintCSP.dll
 wsmprovhost.exe
+secur32.dll
 netapi32.dll
 mpr.dll
 System.Web.ni.dll
 System.Security.Cryptography.Primitives.dll
 Primitives.dll
-secur32.dll
 zoom.exe
 whsvc.bat
 sspicli.dll
@@ -63,6 +63,7 @@ m25.exe
 logon32.exe
 findstr.exe
 cfa64.exe
+WmiPrvSE.exe
 S2.exe
 D4.exe
 D3.exe
@@ -76,7 +77,6 @@ install.ps1
 nxc.exe
 vbc.exe
 main.exe
-WmiPrvSE.exe
 System.Web.dll
 msvcr90.dll
 msvcp90.dll
@@ -780,6 +780,7 @@ pivot_relay.Ps1
 LocaleMgr.Exe
 ScreenConnect.exe
 ScreenConnect.ClientSetup.exe
+winver.exe
 updater_loader.exe
 loader.exe
 exegis.exe
@@ -790,7 +791,6 @@ apex-windows-x64.exe
 apex-audit-windows-x64.exe
 _audit_run.vbs
 _apex_run.vbs
-winver.exe
 DC.exe
 live700_v1.exe
 DiagTrack.exe
@@ -1148,15 +1148,6 @@ dhcpSvc.exe
 javassist.jar
 agent_wp9.jar
 agent_wp8.jar
-telepuz.dll
-msdtclog.dll
-msdtc.exe
-f322a5fa.exe
-etwhost.dll
-dsrole.dll
-dfscli.dll
-davhlpr.dll
-computerdefault.exe
 cdp.dll
 svehost.exe
 YEPlayer.exe
