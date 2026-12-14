@@ -1,11 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-14T14:58:15.171Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-14T17:44:01.873Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
-ai104xrppc.smartrelease.jp
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+critical.net
 asp.net
+host.id
+ai104xrppc.smartrelease.jp
+1news.az
 bugzilla.redhat.com
 u.email
 vuldb.com
@@ -54,6 +57,23 @@ itsourcecode.com
 jvn.jp
 shattered.io
 my.f5.com
+datadoghq.dev
+tic.globecast.com
+techlink.globecast.com
+spffed-ip.orange.com
+spfb.globecast.com
+spfa.globecast.com
+smtp-sta.globecast.com
+smtp-inb.orange.com
+smtp-ina.orange.com
+my.globecast.com
+intranet.globecast.com
+gcmcn.tv
+ei.globecast.com
+connect.globecast.com
+cinema.globecast.com
+cas.globecast.com
+awspartner.com
 vietinbank.vn
 thermofisher.com
 statestreet.com
@@ -84,11 +104,13 @@ mail.gr-groups.ru
 crm.ryboahaima.com
 prefacehealth.com
 teamviewer.com
+coursera.org
 inames.co.kr
 mcd.com
 ford.com
 w.o-w-o.info
 mx4.mail.ovh.net
+spf.brevo.com
 squarespace.com
 pepsico.com
 jpmorganchase.com
@@ -97,8 +119,11 @@ spf.mandrillapp.com
 easydmarc.pro
 spf.sendinblue.com
 mx3.mail.ovh.net
+relay.mailchannels.net
 spf.mailjet.com
+amazonses.com
 web.com
+sendgrid.net
 wp.pl
 sts.net.pk
 santander.com.br
@@ -106,6 +131,7 @@ cbre.com
 register.it
 frontier.com
 godaddy.com
+winandoffice.com
 bestbuy.com
 xerox.com
 walmart.com
@@ -332,11 +358,9 @@ c.spf.service-now.com
 b.spf.service-now.com
 united-domains.de
 servers.mcsv.net
-relay.mailchannels.net
 eu.ionos.com
 mailgun.org
 spf.myconnectwise.net
-amazonses.com
 networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
@@ -863,7 +887,6 @@ research.waterfund.go.ke
 spf.happyfox.com
 csod.com
 vitalsource.com
-coursera.org
 klib.in
 force.com
 mg-spf.greenhouse.io
@@ -904,7 +927,6 @@ contact.gandi.net
 spf.has.pphosted.com
 aspmx2.googlemail.com
 spf.ess.barracudanetworks.com
-sendgrid.net
 zcsend.net
 redacted.com
 x132v.com
@@ -951,7 +973,6 @@ rule.name
 i10770g1.sh
 agent.id
 user.name
-host.id
 www.twcert.org.tw
 pentest-tools.com
 registry.terraform.io
@@ -2399,7 +2420,6 @@ ochsner.org
 ihn1dkim.thomsonreuters.com
 www.crscerts.com
 firebasemail.com
-spf.brevo.com
 websitewelcome.com
 autotask.net
 top.argshipgis.com
@@ -8129,7 +8149,6 @@ alb-k9ugfht8xgewgi1lrb.us-east-1.alb.aliyuncsslbintl.com
 alb-htjwboeswuvyfbey5r.us-east-1.alb.aliyuncsslbintl.com
 alb-a53d7s5jp0wd9h0iam.us-east-1.alb.aliyuncsslbintl.com
 aff.odyss.club
-1news.az
 download.keyshot.com
 vestfrostsolutions.com
 wirelesswebdevice.com
@@ -8176,7 +8195,6 @@ icci-sa.com
 allsecured.net
 gomomentum.com
 carloxmextos.org
-winandoffice.com
 southwest.com
 pg.com
 jacobs.com
