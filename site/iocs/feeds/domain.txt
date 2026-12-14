@@ -1,19 +1,57 @@
-# ThreatLens IoC feed - generated 2026-12-14T00:46:28.590Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-14T06:42:26.180Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+wildwoodlandingfl.com
+file-share-detail.web.app
+ip-api.com
+thewhitmorehotel.com
+stayrater.com
+rensumo-bot.rensumo.com
+idealstayfinder.com
+honeststayrating.com
+grandluckplay.com
+arcadespire.com
+arcadeflintfun.com
+arcadecomet.com
+a9feaa02.rbndr.us
+a9fea9fe.rbndr.us
+rbndr.us
+nip.io
 vuldb.com
-cuberoot.me
+a4.md
+www.sourcecodester.com
+a5.md
+taskropdevoff.mm
+primus.mm
+portsendreceiverightbase.mm
+portrightinserter.mm
+portreceiverightbase.mm
+kernelwriter.mm
+kernelreader.mm
+fdguardneonrw.mm
+extern.mm
+csspawner.mm
+www.vulncheck.com
 itsourcecode.com
+jvn.jp
+shattered.io
+my.f5.com
+crm.ryboahaima.com
+prefacehealth.com
+squarespace.com
+cuberoot.me
 artifex.com
 setwifi-ssid-bof.md
 www.tenda.com.cn
+www.acronis.com
+sslip.io
+www.shadowserver.org
 83.md
 02-csrf.md
 b2.md
-www.sourcecodester.com
 a5xss.md
 b7.md
 a8xss-purok.md
@@ -209,7 +247,6 @@ microsoftonline.com
 lists.gnu.org
 git.savannah.gnu.org
 www.gnu.org
-www.vulncheck.com
 my.feishu.cn
 readme.md
 www.wordfence.com
@@ -847,7 +884,6 @@ mxa-0077ad01.gslb.pphosted.com
 lendistry.com.hosted.spf-report.com
 guidestar.org
 awardsplatform.com
-shattered.io
 gitlab.gnome.org
 ssl.aaaaaaaa.cyou
 recorde.nameresolve.online
@@ -1175,7 +1211,6 @@ cling.com
 local.sh
 webhook.site
 www.cisecurity.org
-my.f5.com
 businessupturn.com
 www.sunhillo.com
 inductiveautomation.com
@@ -1511,7 +1546,6 @@ activegate-ss.jp
 one.zoho.com
 gcd.com
 downloads.apache.org
-squarespace.com
 amadeus.com
 spf-de.emailsignatures365.com
 spf.zohomail360.com
@@ -1557,6 +1591,7 @@ watchtowr.com
 nvidia.com
 vulnbench.com
 k8s.io
+gaslampskyport.com
 supportserver.praxisemr.com
 portal.praxisemr.com
 portal-app.praxisemr.com
@@ -2674,7 +2709,6 @@ kx.sh
 imss.gob.mx
 imss-connect.sh
 daeb8c8ca2kk5k7hneggwx3czthbbn91k.oast.pro
-rbndr.us
 www.ncert.az
 securitylab.ru
 e37f0b85.click
@@ -2832,7 +2866,6 @@ codecanyon.net
 workeredu.org
 dfhgdf.oss-accelerate.aliyuncs.com
 office-panel.com
-nip.io
 trycloudflare.com
 claude.md
 www.emailcontact.com
@@ -2849,7 +2882,6 @@ ura.ru
 www.autodesk.com
 www.foxit.com
 movabletype.org
-jvn.jp
 consumer.huawei.com
 vietnam.vn
 frontend-pagination-order-by-injection.md
@@ -3262,7 +3294,6 @@ ncsc.gov.ie
 pico-content-editor-ssrf.md
 hackerone.com
 20authentication.md
-www.shadowserver.org
 www.nucleon-security.com
 nucleon-security.com
 www.nelson-jewellery.com
@@ -5278,7 +5309,6 @@ supertrap.net
 niceer.net
 datamons.org
 zoho.com
-ip-api.com
 community.flexera.com
 www.sec4check.pl
 www.binance.com
@@ -7169,6 +7199,7 @@ er.de
 rta.ch
 konsis.no
 tinylittleoffice.com
+roomsranked.com
 ock.com.my
 owenewans.org
 cloud.shinewrist.net
@@ -8120,6 +8151,7 @@ charter.com
 banquemisr.com
 apc.org
 amu.ac.in
+arcadehearth.com
 www.tinklify.com
 www.mactroubleshoots.pro
 www.heyhay.online
@@ -8883,6 +8915,7 @@ sum.golang.org
 proxy.golang.org
 api.nuget.org
 repo1.maven.org
+arcadefathom.com
 static4.livelab.one
 resight-cheats.net
 polygon.mnyhgxda.xyz
@@ -9583,6 +9616,7 @@ bomuhospital.org
 granderevolucao.store
 registerpasskey.com
 wmsopko.com
+marchslurp.com
 bladex.com
 activatemypasskey.com
 passkeydeploy.com

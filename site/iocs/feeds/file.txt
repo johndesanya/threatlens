@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-14T00:46:28.590Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-14T06:42:26.180Z - source: public vendor reports. Verify before blocking.
 cellbudget.exe
 http.sys
 zcs.exe
