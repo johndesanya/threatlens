@@ -1,4 +1,6 @@
-# ThreatLens IoC feed - generated 2026-12-14T06:42:26.180Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-14T14:58:15.171Z - source: public vendor reports. Verify before blocking.
+MSBuild.exe
+w3wp.exe
 cellbudget.exe
 http.sys
 zcs.exe
@@ -10,7 +12,6 @@ nso_s5.dll
 nso_s4.dll
 nso_s2.dll
 cs26.exe
-w3wp.exe
 clbcatq.dll
 rich-cf-2.exe
 srv.exe
