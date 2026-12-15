@@ -1,4 +1,31 @@
-# ThreatLens IoC feed - generated 2026-12-14T17:44:01.873Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-15T04:00:41.004Z - source: public vendor reports. Verify before blocking.
+verificacao-chavej@chavejverificacao.com
+suporte@websessiondiagnostic.com
+suporte@unosedan.com
+suporte@corsasedan.com
+suporte@chronvera.com
+suporte@chavejverificacao.com
+seg@bb.com.br
+portalcliente@bb.com.br
+portal@bb.com.br
+parte@bb.com.br
+juridica@bb.com.br
+grupo@bb.com.br
+gestor@bb.com.br
+empresas@diagnosticoweb.com
+diagnostico-usuarios@websessiondiagnostic.com
+diagnostico-usuario@websessiondiagnostic.com
+diagnostico-usuario@chavejverificacao.com
+corsasedan@corsasedan.com
+contato@portalsessiondiagnostic.com
+contato@chavejverificacao.com
+cliente@chronvera.com
+cliente@bb.com.br
+cliente-usuario@chavejverificacao.com
+chronverasedan@unosedan.com
+chavej-verificacao-completa@chavejverificacao.com
+auditoria@bb.com.br
+aporte@bb.com.br
 cyberwire@n2k.com
 b1788@tpech.gov.tw
 abhishek.gaurav@echelonedge.com

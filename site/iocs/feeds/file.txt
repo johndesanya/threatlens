@@ -1,7 +1,32 @@
-# ThreatLens IoC feed - generated 2026-12-14T17:44:01.873Z - source: public vendor reports. Verify before blocking.
-MSBuild.exe
+# ThreatLens IoC feed - generated 2026-12-15T04:00:41.004Z - source: public vendor reports. Verify before blocking.
 w3wp.exe
+svchost.yPSV0.exe
+svchost.eJqZs.exe
+APP_WEB_DEFAULT.ASPX.4109F78D.DHWW3PVI.DLL
+cvtres.exe
+vbc.exe
+shell.dll
+80.exe
 cellbudget.exe
+dllhost.exe
+zzd64.dll
+zzd32.dll
+zz9911v9.vbs
+zz9911v8.vbs
+zz9911v14.vbs
+zz9911v13.vbs
+zz9911v12.vbs
+zz9911v11.vbs
+zz9911v10.vbs
+zz9911gpo.vbs
+zz9911_beacon.vbs
+zz9911.ps1
+zz9911.lnk
+zz9911.exe
+cmdkey.exe
+DeutzUpdateTool.exe
+findstr.exe
+MSBuild.exe
 http.sys
 zcs.exe
 sync_status.exe
@@ -64,7 +89,6 @@ mswsock.dll
 ms-render.exe
 m25.exe
 logon32.exe
-findstr.exe
 cfa64.exe
 WmiPrvSE.exe
 S2.exe
@@ -78,7 +102,6 @@ winhost.exe
 agent.exe
 install.ps1
 nxc.exe
-vbc.exe
 main.exe
 System.Web.dll
 msvcr90.dll
@@ -128,7 +151,6 @@ SbieDll.dll
 acrobat_compat.dll
 edge.exe
 jcef_helper.exe
-cvtres.exe
 FinalNimAgent.exe
 winword.exe
 cloudflared.exe
@@ -289,7 +311,6 @@ php_phpdbg.dll
 php.vbs
 php.exe
 Engine.exe
-dllhost.exe
 xpsrchvw.exe
 SecurityHealthSystray.exe
 PDF.EXE
@@ -970,9 +991,9 @@ Vmwaretrat.exe
 VGAuthService.exe
 VBoxVideo.sys
 VBoxMouse.sys
+node.exe
 VBoxTray.exe
 VBoxService.exe
-node.exe
 Notice.hta
 finger.exe
 wsc.dll
@@ -1145,12 +1166,6 @@ MSVCR120.dll
 MSVCP120.dll
 GoProAlertService.exe
 AsTaskSched.dll
-printSvc.exe
-hostService.exe
-dhcpSvc.exe
-javassist.jar
-agent_wp9.jar
-agent_wp8.jar
 cdp.dll
 svehost.exe
 YEPlayer.exe
