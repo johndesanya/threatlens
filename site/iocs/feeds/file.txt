@@ -1,14 +1,22 @@
-# ThreatLens IoC feed - generated 2026-12-15T04:00:41.004Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-15T11:58:52.456Z - source: public vendor reports. Verify before blocking.
+shell.dll
+cellbudget.exe
+dllhost.exe
+myDCB.dll
+myABC.dll
+gmodule-2.0.dll
+elf.exe
+chgport.exe
+LoggerCollector.dll
+InetCpl.cpl
+vmtoolsd.exe
 w3wp.exe
 svchost.yPSV0.exe
 svchost.eJqZs.exe
 APP_WEB_DEFAULT.ASPX.4109F78D.DHWW3PVI.DLL
 cvtres.exe
 vbc.exe
-shell.dll
 80.exe
-cellbudget.exe
-dllhost.exe
 zzd64.dll
 zzd32.dll
 zz9911v9.vbs
@@ -578,7 +586,6 @@ DukeQt.dll
 CertFixer.msi
 ftp.exe
 chrome.exe
-vmtoolsd.exe
 rekeywiz.exe
 cloked_data.exe
 GHOST.dll
