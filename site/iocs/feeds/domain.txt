@@ -1,9 +1,23 @@
-# ThreatLens IoC feed - generated 2026-12-15T11:58:52.456Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-15T15:02:45.604Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+bugzilla.redhat.com
+vuldb.com
+access.redhat.com
+gitlab.eclipse.org
+ssh-hostkey.sh
+ship-gates.sh
+restore-openbao.sh
+restore-keyvalue.sh
+install-git-hooks.sh
+fetch-app-kubeconfig.sh
+cluster-diagnose.sh
+bex.co
+deutz.com
+deutz-diagnose.de
 cybersecuritynews.com
 walmart-noelpack.com
 urospinxmas.com
@@ -22,10 +36,8 @@ www.ipdeny.com
 i.zhzy999.net
 i.jiancai008.com
 ftp.jiancai008.com
-bugzilla.redhat.com
 turingpoint.de
 patchstack.com
-vuldb.com
 www.linksys.com
 www.lupovis.io
 verify.windows-upgrade.app
@@ -38,14 +50,17 @@ gitee.com
 web-security-academy.net
 oastify.com
 serdia.deutz.com
-deutz.com
-deutz-diagnose.de
 vb.net
 socket.io
 www.geovision.com.tw
 changelog.md
 xenbits.xen.org
+mail2.psk-inc.com
+mail.psk-inc.com
 mx.yandex.ru
+relias.com
+whoisblind.com
+whois.co.kr
 yandex.net
 wpopupmakerr.com
 rocketcitynow.com
@@ -291,7 +306,6 @@ blitz.gg
 engage.accfb.org
 gr-groups.ru
 rese.fr
-relias.com
 nurse.com
 masterpath.org
 tel.ru
@@ -840,7 +854,6 @@ aalbertsinstallaties.nl
 o.com
 gitlab.freedesktop.org
 gstreamer.freedesktop.org
-access.redhat.com
 vexio.ro
 veritas.com
 udemy.com
@@ -3314,7 +3327,6 @@ protection.servertize.com
 apiname.com
 friedlrichardson.com
 syncardia.com
-whoisblind.com
 nddns.naddic.com
 naddic.com
 kr1-aspmx2.worksmobile.com
@@ -3373,7 +3385,6 @@ thaicloudsolutions.com
 spf-1.csloxinfo.com
 antispamawn.thaicloudsolutions.com
 ais.co.th
-whois.co.kr
 zsthost.com
 autozone.com
 mx2-eu1.ppe-hosted.com
@@ -3566,7 +3577,6 @@ nmap.org
 pytorch.org
 hiddenlayer.com
 blog.mithrilsecurity.io
-gitlab.eclipse.org
 legal.com
 vizprod.aihw.gov.au
 is.gd
