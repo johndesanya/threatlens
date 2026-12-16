@@ -1,11 +1,26 @@
-# ThreatLens IoC feed - generated 2026-12-16T08:07:29.439Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-16T12:51:30.744Z - source: public vendor reports. Verify before blocking.
+HTTP.sys
+sethc.exe
+amsi.dll
+identitycrl_old.exe
+identitycrl_new.exe
+identitycrl.exe
+deskhlp.exe
+check-pdf-doc-view.pdf.lnk
+_20.11.2026.pdf.lnk
+SCAN_20261125.pdf.lnk
+SCAN_20261123.pdf.lnk
+0b4ed6.exe
+002ffe7fabfff1ac.exe
+loader.exe
+bot.exe
+curl.exe
 w3wp.exe
 shell.dll
 80.exe
 cellbudget.exe
 dllhost.exe
 Check-NemesIIS.ps1
-HTTP.sys
 cmu.exe
 myDCB.dll
 myABC.dll
@@ -71,7 +86,6 @@ i4610_PNP360.dll
 gp.exe
 EfsPotato.exe
 GodPotato-NET4.exe
-curl.exe
 watchdog.vbs
 soft.elf
 jer1.exe
@@ -818,7 +832,6 @@ ScreenConnect.exe
 ScreenConnect.ClientSetup.exe
 winver.exe
 updater_loader.exe
-loader.exe
 exegis.exe
 enc_loader.exe
 drop.ps1
@@ -912,7 +925,6 @@ Lucene.Net.Dll
 WCInstaller_NonAdmin.exe
 trueconf.exe
 trueconf-broker.exe
-amsi.dll
 adobe_32.exe
 App_Web_Container_1.dll
 AdobeSync.exe
@@ -995,7 +1007,6 @@ chrome.dll
 cheatengine-x86_64.exe
 cheatengine-x86_64-SSE4-AVX2.exe
 cheatengine-i386.exe
-bot.exe
 autorunsc.exe
 autoruns.exe
 Vmwareuser.exe
