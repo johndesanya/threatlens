@@ -1,9 +1,20 @@
-# ThreatLens IoC feed - generated 2026-12-16T00:41:35.653Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-16T05:52:55.409Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+securitylab.ru
+www.wordfence.com
+plugins.trac.wordpress.org
+downloads.wordpress.org
+vuldb.com
+1news.co.nz
+hunt.io
+www.grupoprilux.com
+spf.ess.de.barracudanetworks.com
+relay.sered.net
+nicline.com
 www.medxjordan.com
 web.com
 security.cyberwatch.com
@@ -24,7 +35,6 @@ restore-openbao.sh
 restore-keyvalue.sh
 fetch-app-kubeconfig.sh
 cluster-diagnose.sh
-vuldb.com
 access.redhat.com
 gitlab.eclipse.org
 ship-gates.sh
@@ -64,8 +74,6 @@ www.lupovis.io
 vk.com
 www.dlink.com
 themes.trac.wordpress.org
-www.wordfence.com
-plugins.trac.wordpress.org
 gitee.com
 web-security-academy.net
 oastify.com
@@ -836,6 +844,7 @@ lists.gnu.org
 git.savannah.gnu.org
 www.gnu.org
 my.feishu.cn
+etbrains.com
 zwu.edu.cn
 zmn9090.com
 zhong360.net
@@ -2848,7 +2857,6 @@ dev.dotcms.com
 emby.media
 www.tigera.io
 cni.projectcalico.org
-hunt.io
 romulti.app
 robloxmulti.pro
 rbxroblox.net
@@ -3200,7 +3208,6 @@ imss.gob.mx
 imss-connect.sh
 daeb8c8ca2kk5k7hneggwx3czthbbn91k.oast.pro
 www.ncert.az
-securitylab.ru
 e37f0b85.click
 top.glongtim.com
 seat.glongtim.com
@@ -3713,7 +3720,6 @@ r95final.sh
 r94final.sh
 r93final.sh
 advisories.octopus.com
-downloads.wordpress.org
 www.customerlop.top
 sunnygardendz.com
 mimarjewellery.com
