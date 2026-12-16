@@ -1,4 +1,6 @@
-# ThreatLens IoC feed - generated 2026-12-15T15:02:45.604Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-16T00:41:35.653Z - source: public vendor reports. Verify before blocking.
+cyberwire@n2k.com
+ashish_shah@welspun.com
 verificacao-chavej@chavejverificacao.com
 suporte@websessiondiagnostic.com
 suporte@unosedan.com
@@ -26,7 +28,6 @@ chronverasedan@unosedan.com
 chavej-verificacao-completa@chavejverificacao.com
 auditoria@bb.com.br
 aporte@bb.com.br
-cyberwire@n2k.com
 b1788@tpech.gov.tw
 abhishek.gaurav@echelonedge.com
 user+test@111.111.111.111.getmoss.site
