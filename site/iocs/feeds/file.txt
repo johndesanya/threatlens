@@ -1,5 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-17T08:38:34.333Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T11:13:54.664Z - source: public vendor reports. Verify before blocking.
+w3wp.exe
+JULIUS_scan_novm.bat
+python.exe
 HTTP.sys
+System.Web.dll
+cvtres.exe
+csc.exe
+WerFault.exe
+vbc.exe
 sethc.exe
 amsi.dll
 identitycrl_old.exe
@@ -16,7 +24,6 @@ loader.exe
 bot.exe
 curl.exe
 settings.exe
-w3wp.exe
 shell.dll
 80.exe
 cellbudget.exe
@@ -37,8 +44,6 @@ Fiber.Program.dll
 svchost.eJqZs.exe
 svchost.yPSV0.exe
 APP_WEB_DEFAULT.ASPX.4109F78D.DHWW3PVI.DLL
-cvtres.exe
-vbc.exe
 zzd64.dll
 zzd32.dll
 zz9911v9.vbs
@@ -97,7 +102,6 @@ ProgramDatawindows-check-tools.exe
 install-1.bat
 WinRing0x64.sys
 msedge.exe
-python.exe
 WptsExtensions.dll
 SprintCSP.dll
 wsmprovhost.exe
@@ -131,7 +135,6 @@ agent.exe
 install.ps1
 nxc.exe
 main.exe
-System.Web.dll
 msvcr90.dll
 msvcp90.dll
 mpclient.dll
@@ -233,7 +236,6 @@ dwmhelp.exe
 iplircmd.exe
 CryptoAxw.exe
 mscoree.dll
-csc.exe
 CookieDump.exe
 javaw.exe
 VID001.exe
@@ -466,7 +468,6 @@ WebCamServer.exe
 control.exe
 systray.exe
 b79faace.dll
-WerFault.exe
 OpenWith.exe
 AtBroker.exe
 7z.dll

@@ -1,9 +1,23 @@
-# ThreatLens IoC feed - generated 2026-12-17T08:38:34.333Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T11:13:54.664Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+dance-kids-vote2026.xyz
+childrens-competition-md.online
+urlhaus.abuse.ch
+internet-census.org
+infrawat.ch
+googleusercontent.com
+www.team-cymru.com
+ngjedt0xrv.promtateusachorloadscorp.sbs
+base-hub-yw7q.p-xxorevv8.workers.dev
+5txpm30dqe.krointechbillpaycheckingusalexingto.sbs
+asp.net
+videowhisper.com
+code.claude.com
+vk.com
 anclav.sh
 anclav.app
 install.sh
@@ -19,7 +33,6 @@ www.onlyoffice.com
 www.ibm.com
 my.f5.com
 www.vulncheck.com
-asp.net
 www.copag.ma
 wms.copag.ma
 vpnssl.copag.ma
@@ -528,7 +541,6 @@ hackingbydoing.com
 joomunited.com
 docs.directadmin.com
 www.tp-link.com
-vk.com
 resy.com
 joomlatools.com
 domain.sh
@@ -540,6 +552,9 @@ host.name
 process.parent.name
 process.name
 aps.net
+trustedsec.com
+slcyber.io
+vb.net
 gitlab.eclipse.org
 itsourcecode.com
 www.totolink.net
@@ -575,7 +590,6 @@ packages.redis.io
 crates.io
 shutterstock.com
 contributing.md
-vb.net
 search.abb.com
 security.md
 window.ws
@@ -1738,7 +1752,6 @@ n2k.com
 i.mx
 advisory.md
 dbfront.com
-videowhisper.com
 www.marchofdimes.org
 walk.marchofdimes.org
 share.marchofdimes.org
@@ -5321,9 +5334,6 @@ allahuakbar.com
 rus.md
 ikql.md
 evml.md
-ngjedt0xrv.promtateusachorloadscorp.sbs
-base-hub-yw7q.p-xxorevv8.workers.dev
-5txpm30dqe.krointechbillpaycheckingusalexingto.sbs
 login.microsoftonline.com
 siberguvenlik.gov.tr
 innews.az
@@ -5980,7 +5990,6 @@ www.bbraun.com
 accurasofthire.com
 update.pentagi.com
 norforge.com
-www.team-cymru.com
 rust-lang.org
 docs.rs
 ttl.sh
