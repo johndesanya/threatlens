@@ -1,7 +1,8 @@
-# ThreatLens IoC feed - generated 2026-12-17T12:51:20.125Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T17:16:51.133Z - source: public vendor reports. Verify before blocking.
+w3wp.exe
+pythonw.exe
 Reset-ExchangeAspNetKeys.ps1
 http.sys
-w3wp.exe
 JULIUS_scan_novm.bat
 python.exe
 HTTP.sys
@@ -295,7 +296,6 @@ Q-Dir_Autoupdate.exe
 Q-Dir.exe
 backgroundTask.exe
 7zr.exe
-pythonw.exe
 yoinks.exe
 webrtc_test.exe
 taste-ui.exe

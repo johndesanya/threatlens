@@ -1,13 +1,28 @@
-# ThreatLens IoC feed - generated 2026-12-17T12:51:20.125Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T17:16:51.133Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+www.au10tix.com
+booking.com
+asp.net
+iphones.ru
+s-gql-graphql-acl.md
+vuldb.com
+php.net
+conn.link
+canary.sh
+test.plexmex1bcd.tech
+server.one
+operation.in
+india.top
 finitestate.io
 vk.com
+security.inductiveautomation.com
+www.tendacn.com
 downloadsite.com
-asp.net
+cedarnews.net
 dance-kids-vote2026.xyz
 childrens-competition-md.online
 urlhaus.abuse.ch
@@ -18,6 +33,11 @@ www.team-cymru.com
 ngjedt0xrv.promtateusachorloadscorp.sbs
 base-hub-yw7q.p-xxorevv8.workers.dev
 5txpm30dqe.krointechbillpaycheckingusalexingto.sbs
+restore.sh
+main.cf
+command.sh
+pwn.sh
+run.sh
 videowhisper.com
 code.claude.com
 anclav.sh
@@ -30,7 +50,6 @@ access.redhat.com
 www.rarlab.com
 www.wordfence.com
 plugins.trac.wordpress.org
-vuldb.com
 www.onlyoffice.com
 www.ibm.com
 my.f5.com
@@ -529,6 +548,12 @@ ti.com
 force.com
 www.intel.com
 markmonitor.com
+mx.mmumo.net
+mmumo.net
+zb02474717.zmverify.zoho.com
+www.signalcraft.com
+pwxsolutions.com
+gatewaydoctors.com
 parishmgt.com
 yfyshop.com
 vpn.hc.eink.com
@@ -566,10 +591,16 @@ store.law.com
 aspmx.sailthru.com
 law.com
 mx.rt-pitanie.ru
+doowon.co
 sharefile.com
+spf-ca.emailsignatures365.com
+smtp.com
+sent-via.netsuite.com
+hover.com
 mx2-us1.ppe-hosted.com
 mx1-us1.ppe-hosted.com
 spf.has.pphosted.com
+zcsend.net
 www.dlink.com
 vi-solutions.de
 docs.joomla-6.visforms.vi-solutions.de
@@ -1099,7 +1130,6 @@ helpdesk-p.vakilsearch.com
 grc.vakilsearch.com
 freelance.nl
 crm.vakilsearch.com
-doowon.co
 spf.lianamailer.com
 bamboozled.com
 auth0.com
@@ -1179,7 +1209,6 @@ spf.mtasv.net
 spf.ess.barracudanetworks.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
-zcsend.net
 mlsend.com
 twitch.tv
 secureserver.net
@@ -1246,6 +1275,7 @@ continue-to-event.claudewebinar.com
 connect-manager.app
 continue-to-event.claudewebinnar.com
 zpr.io
+roundtable.io
 socket.io
 www.geovision.com.tw
 changelog.md
@@ -1447,7 +1477,6 @@ mail.zohoanalytics.com
 zgateway.zuora.com
 email.freshservice.com
 whoisblind.com
-smtp.com
 emailcampaigns.net
 whois.co.kr
 yandex.net
@@ -1456,7 +1485,6 @@ mail.verity.cloud
 atlashp.com
 achievers.com
 43668950.spf03.hubspotemail.net
-sent-via.netsuite.com
 stspg-customer.com
 spf.rpost.net
 maskeddetails.com
@@ -2513,6 +2541,7 @@ lendistry.com.hosted.spf-report.com
 guidestar.org
 awardsplatform.com
 gitlab.gnome.org
+proxy2.plexmex1bcd.tech
 ssl.aaaaaaaa.cyou
 recorde.nameresolve.online
 www.samba.org
@@ -3120,7 +3149,6 @@ muras-co-uk.p30.mxthunder.net
 muras-co-uk.p20.mxthunder.net
 muras-co-uk.p10.mxthunder.com
 jangomail.com
-spf-ca.emailsignatures365.com
 rdstation.com.br
 elasticemail.com
 activegate-ss.jp
@@ -3163,6 +3191,7 @@ watchtowr.com
 nvidia.com
 vulnbench.com
 k8s.io
+plexmex1bcd.tech
 gaslampskyport.com
 supportserver.praxisemr.com
 portal.praxisemr.com
@@ -3243,7 +3272,6 @@ spf-westeu.emailsignatures365.com
 spf.registeredsite.com
 outboundmail.blackbaud.net
 pavietnam.vn
-hover.com
 mattermost.com
 edgepilot.com
 mail.tm
@@ -4612,8 +4640,6 @@ download.cerio.cc
 legacyfiles.us.dlink.com
 webz.io
 m.group
-iphones.ru
-cedarnews.net
 wiki.samba.org
 www.coindesk.com
 dss.es
@@ -4705,7 +4731,6 @@ spotify.interview-experts.com
 nvidia.feedback-study.com
 google.webinar-cloud.com
 accenture.international-interviews.com
-booking.com
 watch.sh
 rp3.sh
 r95final.sh
@@ -5337,7 +5362,6 @@ makepasskey.com
 www.helx.io
 tajapps.com
 kpoint.com
-php.net
 psirt.watchguard.com
 complianceremediations.compliance.openshift.io
 compliance.openshift.io
@@ -7016,7 +7040,6 @@ companyharbor.xyz
 beliefdesk.xyz
 wiki.securepoint.de
 hub.ivanti.com
-pwn.sh
 logger.info
 app.name
 zz.aiapi2025.top
@@ -8473,7 +8496,6 @@ collector.md
 analyzer.md
 advisories.stormshield.eu
 cipher-proxy.sh
-run.sh
 java.io
 gzoozl.com
 gxoosl.com
