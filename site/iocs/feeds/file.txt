@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-16T23:58:17.460Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T01:29:41.855Z - source: public vendor reports. Verify before blocking.
 HTTP.sys
 sethc.exe
 amsi.dll
@@ -1182,14 +1182,6 @@ EnPortv.sys
 ConvertToPDF.exe
 PSEXESVC.exe
 tcp469A.dll
-shimgen.exe
-pthreadVC2.dll
-dlpprem64.dll
-RegSchdTask.exe
-MSVCR120.dll
-MSVCP120.dll
-GoProAlertService.exe
-AsTaskSched.dll
 cdp.dll
 svehost.exe
 YEPlayer.exe
