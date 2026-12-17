@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-17T01:29:41.855Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T02:45:06.745Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
+www.onlyoffice.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+asp.net
 www.copag.ma
 wms.copag.ma
 vpnssl.copag.ma
@@ -509,7 +511,6 @@ joomunited.com
 docs.directadmin.com
 www.tp-link.com
 vk.com
-asp.net
 resy.com
 joomlatools.com
 domain.sh
