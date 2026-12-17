@@ -1,4 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-17T18:38:19.875Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T21:24:00.597Z - source: public vendor reports. Verify before blocking.
+tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm
+tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe
+tacticalrmm.exe
+AAct.exe
+SECOH-QAD.exe
 vclreg.exe
 swprv.exe
 sqlwriter.exe
@@ -377,7 +382,6 @@ PDF.EXE
 DefenderHealthProvider.dll
 AzureCheckHealth.hta
 temp_auto_push.bat
-AAct.exe
 Idunno.AntiCsrf.dll
 WindowsUpdate.WindowsClient.exe
 Sync.bat
@@ -875,7 +879,6 @@ live700_v1.exe
 DiagTrack.exe
 151.ps1
 f_003914.exe
-SECOH-QAD.exe
 kernelbase.dll
 msgbox.exe
 monitor.ps1
