@@ -1,4 +1,34 @@
-# ThreatLens IoC feed - generated 2026-12-17T17:16:51.133Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T18:07:38.602Z - source: public vendor reports. Verify before blocking.
+vclreg.exe
+swprv.exe
+sqlwriter.exe
+sqlbrowser.exe
+sqlagent.exe
+smartscreen.exe
+libx265.dll
+libw.sys
+libcrypto-3-x64.dll
+Vclreg.exe
+VSSVC.exe
+SyncoveryService.exe
+SecurityHealthService.exe
+Qt5Core.dll
+MBCloudEA.exe
+LegacyCollapse.exe
+Fishscale.exe
+ExportPE.exe
+EATray.exe
+EAServiceMonitor.exe
+EAPluginHost.exe
+EAEngine.exe
+DefenderSessionHelper.exe
+DattoBackupify.exe
+sqlservr.exe
+curl.exe
+NisSrv.exe
+MsMpEng.exe
+MpDefenderCoreService.exe
+MBAMService.exe
 w3wp.exe
 pythonw.exe
 Reset-ExchangeAspNetKeys.ps1
@@ -25,7 +55,6 @@ SCAN_20261123.pdf.lnk
 002ffe7fabfff1ac.exe
 loader.exe
 bot.exe
-curl.exe
 settings.exe
 shell.dll
 80.exe
@@ -518,7 +547,6 @@ down.exe
 Secs.exe
 360tray.exe
 avp.exe
-MsMpEng.exe
 MicrosoftEdgeUpdate.exe
 finenc3-5.ps1
 denc.ps1
@@ -683,7 +711,6 @@ vnces.exe
 bruzsvc.exe
 Visa_Details.msi
 Imp_Details.msi
-sqlservr.exe
 p1.ps1
 yLP9m5J3i2Aw.exe
 9BY0tjwOc3ut.exe
@@ -1131,10 +1158,7 @@ Smc.exe
 SentinelAgent.exe
 RepMgr.exe
 Ntrtscan.exe
-NisSrv.exe
 MsSense.exe
-MpDefenderCoreService.exe
-MBAMService.exe
 EPConsole.exe
 CSFalconService.exe
 AvastUI.exe

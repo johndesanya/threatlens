@@ -1,15 +1,23 @@
-# ThreatLens IoC feed - generated 2026-12-17T17:16:51.133Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T18:07:38.602Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+www.loldrivers.io
+oneday.blob.core.windows.net
+databox9714.com
+barracuda.name
+s-search-suggest-xss.md
+vuldb.com
+www.vulncheck.com
 www.au10tix.com
 booking.com
+s-sel-media-selector-xss.md
 asp.net
 iphones.ru
+s-svg-stored-xss.md
 s-gql-graphql-acl.md
-vuldb.com
 php.net
 conn.link
 canary.sh
@@ -48,12 +56,12 @@ gstreamer.freedesktop.org
 bugzilla.redhat.com
 access.redhat.com
 www.rarlab.com
+www.3ds.com
 www.wordfence.com
 plugins.trac.wordpress.org
 www.onlyoffice.com
 www.ibm.com
 my.f5.com
-www.vulncheck.com
 www.copag.ma
 wms.copag.ma
 vpnssl.copag.ma
@@ -548,6 +556,13 @@ ti.com
 force.com
 www.intel.com
 markmonitor.com
+miasm.ir.ir
+staff.mommyhappy.com
+spf.neweredm.com
+mail.mommyhappy.com
+lonsmith.com
+mommyhappy.com
+aumund.com
 mx.mmumo.net
 mmumo.net
 zb02474717.zmverify.zoho.com
@@ -596,6 +611,8 @@ sharefile.com
 spf-ca.emailsignatures365.com
 smtp.com
 sent-via.netsuite.com
+enom.com
+autotask.net
 hover.com
 mx2-us1.ppe-hosted.com
 mx1-us1.ppe-hosted.com
@@ -1185,7 +1202,6 @@ name.com
 spf.emailsignatures365.com
 trustpilotservice.com
 monday.com
-autotask.net
 shops.shopify.com
 psm.knowbe4.com
 usb-smtp-inbound-2.mimecast.com
@@ -1489,7 +1505,6 @@ stspg-customer.com
 spf.rpost.net
 maskeddetails.com
 sap.com
-enom.com
 bluehost.com
 relay.mailchannels.net
 spf.myconnectwise.net
