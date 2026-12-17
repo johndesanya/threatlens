@@ -1,10 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-17T02:45:06.745Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T05:39:38.419Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-www.onlyoffice.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+www.wordfence.com
+plugins.trac.wordpress.org
+vuldb.com
+www.onlyoffice.com
+www.ibm.com
+my.f5.com
+www.vulncheck.com
 asp.net
 www.copag.ma
 wms.copag.ma
@@ -500,7 +506,6 @@ ti.com
 force.com
 www.intel.com
 markmonitor.com
-vuldb.com
 www.dlink.com
 vi-solutions.de
 docs.joomla-6.visforms.vi-solutions.de
@@ -515,7 +520,7 @@ resy.com
 joomlatools.com
 domain.sh
 www.tenda.com.cn
-www.vulncheck.com
+www.drupal.org
 container.id
 user.name
 host.name
@@ -566,8 +571,6 @@ debug.allllowef.space
 xj39k2update.pythonanywhere.com
 eozlys11waso3oz.m.pipedream.net
 bins.sh
-www.wordfence.com
-plugins.trac.wordpress.org
 securitylab.ru
 downloads.wordpress.org
 1news.co.nz
@@ -1531,7 +1534,6 @@ extern.mm
 csspawner.mm
 jvn.jp
 shattered.io
-my.f5.com
 cgw.com.au
 greatgray.com
 ub.ru
@@ -2686,7 +2688,6 @@ aspmx5.googlemail.com
 aspmx4.googlemail.com
 ionos.com
 www.suse.com
-www.ibm.com
 ubuntu.com
 yourcompany.com
 888317.xyz
@@ -2792,7 +2793,6 @@ cert.org
 miniserv.pl
 miniserv-lib.pl
 openequella.github.io
-www.drupal.org
 netorg6942364.onmicrosoft.com
 biosecuritytechnology.com.spf.auto.dnssmarthost.net
 research.hadrian.io
