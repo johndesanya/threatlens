@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-17T05:39:38.419Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T08:38:34.333Z - source: public vendor reports. Verify before blocking.
 cyberwire@n2k.com
 ashish_shah@welspun.com
 verificacao-chavej@chavejverificacao.com

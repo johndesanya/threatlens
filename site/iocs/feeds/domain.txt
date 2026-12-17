@@ -1,9 +1,17 @@
-# ThreatLens IoC feed - generated 2026-12-17T05:39:38.419Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-17T08:38:34.333Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+anclav.sh
+anclav.app
+install.sh
+gitlab.freedesktop.org
+gstreamer.freedesktop.org
+bugzilla.redhat.com
+access.redhat.com
+www.rarlab.com
 www.wordfence.com
 plugins.trac.wordpress.org
 vuldb.com
@@ -506,11 +514,16 @@ ti.com
 force.com
 www.intel.com
 markmonitor.com
+www.law.com
+www.international.law.com
+www.event.law.com
+store.law.com
+aspmx.sailthru.com
+law.com
+mx.rt-pitanie.ru
 www.dlink.com
 vi-solutions.de
 docs.joomla-6.visforms.vi-solutions.de
-bugzilla.redhat.com
-access.redhat.com
 hackingbydoing.com
 joomunited.com
 docs.directadmin.com
@@ -580,6 +593,7 @@ spf.ess.de.barracudanetworks.com
 relay.sered.net
 nicline.com
 www.medxjordan.com
+ie.ru
 acc-columbiajet.com
 www.tailoredmanagement.com
 spf.sensehq.co
@@ -2144,8 +2158,6 @@ aalbertsinstallaties.nl
 3d-medicines.com
 1shitou.cn
 o.com
-gitlab.freedesktop.org
-gstreamer.freedesktop.org
 vexio.ro
 test1-saas-eu-mi.emea.crm.cegedim.com
 test-merckserono-eu-mi.emea.crm.cegedim.com
@@ -6242,7 +6254,6 @@ ultimatewindowssecurity.com
 gsgg.b-cdn.net
 cdn.gsocket.io
 gsocket.io
-install.sh
 justpaste.it
 gosuslugi.ru
 iknow.lenovo.com.cn
