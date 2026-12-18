@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-18T02:32:16.303Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-18T05:01:53.601Z - source: public vendor reports. Verify before blocking.
 umpdc.dll
 tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm
 tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe
