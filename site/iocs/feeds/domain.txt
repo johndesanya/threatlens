@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-18T11:29:49.363Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-18T12:29:57.742Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+git.citalab.net
+git.citalab.com
 www.canon-europe.com
 www.xwiki.org
 jira.xwiki.org
@@ -81,8 +83,6 @@ publicdomainregistry.com
 www.netis-systems.com
 jooble.org
 job3.co
-git.citalab.net
-git.citalab.com
 citalab.net
 citalab.com
 bebee.com
