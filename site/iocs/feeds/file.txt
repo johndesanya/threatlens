@@ -1,12 +1,18 @@
-# ThreatLens IoC feed - generated 2026-12-18T14:19:35.934Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-18T17:56:09.577Z - source: public vendor reports. Verify before blocking.
 xntova.exe
+msedge.exe
+wx.ps1
+vclimg370-host.exe
+SCRNSAVE.EXE
+vclreg.exe
+curl.exe
+node.exe
 umpdc.dll
 tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm
 tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe
 tacticalrmm.exe
 AAct.exe
 SECOH-QAD.exe
-vclreg.exe
 swprv.exe
 sqlwriter.exe
 sqlbrowser.exe
@@ -31,7 +37,6 @@ EAEngine.exe
 DefenderSessionHelper.exe
 DattoBackupify.exe
 sqlservr.exe
-curl.exe
 NisSrv.exe
 MsMpEng.exe
 MpDefenderCoreService.exe
@@ -139,7 +144,6 @@ SweetPotato.exe
 ProgramDatawindows-check-tools.exe
 install-1.bat
 WinRing0x64.sys
-msedge.exe
 WptsExtensions.dll
 SprintCSP.dll
 wsmprovhost.exe
@@ -1049,7 +1053,6 @@ Vmwaretrat.exe
 VGAuthService.exe
 VBoxVideo.sys
 VBoxMouse.sys
-node.exe
 VBoxTray.exe
 VBoxService.exe
 Notice.hta
