@@ -1,11 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-18T05:01:53.601Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-18T07:06:30.837Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+yosys-ast-node-use-after-free.md
+simplify.cc
 vuldb.com
+www.wordfence.com
+plugins.trac.wordpress.org
+ljp0nz9nvq4p.jp.larksuite.com
 vk.com
+w01c74f4.kasserver.com
+spf.kasserver.com
+kreiskrankenhaus-greiz.de
 mgrm.com
 servis.tectone.com.tr
 whoisprivacyprotect.com
@@ -109,8 +117,6 @@ bugzilla.redhat.com
 access.redhat.com
 www.rarlab.com
 www.3ds.com
-www.wordfence.com
-plugins.trac.wordpress.org
 www.onlyoffice.com
 www.ibm.com
 my.f5.com
