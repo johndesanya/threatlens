@@ -1,15 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-18T12:29:57.742Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-18T14:19:35.934Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+shutterstock.com
+vuldb.com
 git.citalab.net
 git.citalab.com
 www.canon-europe.com
 www.xwiki.org
 jira.xwiki.org
-vuldb.com
 bugzilla.redhat.com
 access.redhat.com
 sip.refund.ac
@@ -24,6 +25,16 @@ www.wordfence.com
 plugins.trac.wordpress.org
 ljp0nz9nvq4p.jp.larksuite.com
 vk.com
+knightsplc.com
+zoho.eu
+virginwifi.com
+spf.zohomail360.eu
+redgate.knightsplc.com
+mail.knightsplc.com
+maas360.com
+domainbox.com
+cdwidentity.knightsplc.com
+148849532.spf04.hubspotemail.net
 issep.be
 webmail.issep.be
 vetements.issep.be
@@ -70,13 +81,19 @@ aecidcloud.aecid.es
 aecid.es
 adfs.aecid.es
 accesoremoto.aecid.es
+spf.uk.signature365.net
+distribution.vueliopm.com
 wpcloud.com
 mailstore1.secureserver.net
+eu-smtp-inbound-2.mimecast.com
+eu-smtp-inbound-1.mimecast.com
+mail.zendesk.com
 enom.com
 aspmx3.googlemail.com
 odoo.com
 aspmx2.googlemail.com
 web.com
+mimecast.com
 smtp.secureserver.net
 godaddy.com
 publicdomainregistry.com
@@ -302,13 +319,10 @@ admin.oms500alpha.quadient.com
 myfreshworks.com
 quadient.com
 dell.com
-eu-smtp-inbound-2.mimecast.com
-eu-smtp-inbound-1.mimecast.com
 aspmx.pardot.com
 spf.mailjet.com
 comlaude.com
 anonymised.email
-mimecast.com
 zonessso.zones.com
 zonesassist.zones.com
 zonesassist-dev.zones.com
@@ -478,7 +492,6 @@ aclepricer.advantech.com
 trello.com
 dhl.com
 logmeininc.com
-mail.zendesk.com
 advantech.com
 netflix.com
 vpn.acwapower.com
@@ -801,7 +814,6 @@ appuser.online
 alertinfo.co
 packages.redis.io
 crates.io
-shutterstock.com
 contributing.md
 search.abb.com
 security.md
@@ -1143,7 +1155,6 @@ my.taylor-rose.co.uk
 eu.transmail.net
 citrix.taylor-rose.co.uk
 8626123.spf07.hubspotemail.net
-spf.uk.signature365.net
 fieldsinsuranceagency.com
 easyspace.com
 share.fi-group.com
@@ -3700,7 +3711,6 @@ hybrid.valneva.com
 fileserver.valneva.com
 www.averyhealthcare.co.uk
 jobs.averyhealthcare.co.uk
-distribution.vueliopm.com
 d242468.b.ess.uk.barracudanetworks.com
 d242468.a.ess.uk.barracudanetworks.com
 careershub.averyhealthcare.co.uk
