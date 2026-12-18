@@ -1,4 +1,5 @@
-# ThreatLens IoC feed - generated 2026-12-18T07:06:30.837Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-18T11:29:49.363Z - source: public vendor reports. Verify before blocking.
+xntova.exe
 umpdc.dll
 tweet_LandscapeThreat_md5_f1fe671bcefd4630e5ed8b87c9283534.xlsm
 tweet_LandscapeThreat_md5_2915b3f8b703eb744fc54c81f4a9c67f.exe
