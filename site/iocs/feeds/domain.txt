@@ -1,9 +1,41 @@
-# ThreatLens IoC feed - generated 2026-12-17T23:01:17.030Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-18T02:32:16.303Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vk.com
+mgrm.com
+servis.tectone.com.tr
+whoisprivacyprotect.com
+www.aecid.es
+vpn.aecid.es
+spf.correo.gob.es
+mail2.correo.gob.es
+mail1.correo.gob.es
+intranet.aecid.es
+intercoonectagestionext.aecid.es
+intercoonectaaulavirtual.aecid.es
+intercoonecta.aecid.es
+honduras.aecid.es
+glpi.aecid.es
+extranet.aecid.es
+excenario.aecid.es
+correo.aecid.es
+carpetaciudadano.aecid.es
+aecidcloud.aecid.es
+aecid.es
+adfs.aecid.es
+accesoremoto.aecid.es
+wpcloud.com
+mailstore1.secureserver.net
+enom.com
+aspmx3.googlemail.com
+aspmx2.googlemail.com
+web.com
+smtp.secureserver.net
+godaddy.com
+www.netis-systems.com
 jooble.org
 job3.co
 git.citalab.net
@@ -45,7 +77,8 @@ server.one
 operation.in
 india.top
 finitestate.io
-vk.com
+www.tyconsystems.com
+firm.tyconsystems.com
 security.inductiveautomation.com
 www.tendacn.com
 downloadsite.com
@@ -106,7 +139,6 @@ pck-law-com.spf.smtp25.com
 pck--law-com.mx2.arsmtp.com
 pck--law-com.mx1.arsmtp.com
 spf.edgepilot.com
-godaddy.com
 spf.postal.dotenterprise.com
 server32.venne-hosting.de
 owa.lackas.de
@@ -128,10 +160,8 @@ servers.mcsv.net
 amazonses.com
 www.diamondsfactory.co.uk
 diamondsfactory.co.uk
-aspmx3.googlemail.com
 spf.zoho.com
 mailgun.org
-aspmx2.googlemail.com
 sendgrid.net
 webintra.net
 we.cosentino.com
@@ -191,7 +221,6 @@ smart.ondmarc.com
 domain-contact.org
 nationalchimney.com
 mycimcloud.com
-web.com
 networksolutionsprivateregistration.com
 www.ezgitekstil.com
 webmail.opustechllc.com
@@ -678,7 +707,6 @@ sharefile.com
 spf-ca.emailsignatures365.com
 smtp.com
 sent-via.netsuite.com
-enom.com
 autotask.net
 hover.com
 verio-inc.com
@@ -3910,7 +3938,6 @@ alliancewebs.net
 accp.com
 abstractscorecard.com
 aafprs.org
-wpcloud.com
 getresponse.com
 customer.mailguard.com.au
 spf.eu.exclaimer.net
@@ -4370,7 +4397,6 @@ hostopia.com
 b8c2.domainkey.u44220419.jkt.c49cedrf03ivj101xyzykxd9b.securemail-intacct.com
 spf.tmes.trendmicro.eu
 digennaro.in.tmes.trendmicro.eu
-mailstore1.secureserver.net
 jprs.jp
 spf.efwd.registrar-servers.com
 eforward5.registrar-servers.com
@@ -4378,7 +4404,6 @@ eforward4.registrar-servers.com
 eforward3.registrar-servers.com
 eforward2.registrar-servers.com
 eforward1.registrar-servers.com
-smtp.secureserver.net
 discuss.hashicorp.com
 internet-money.xyz
 dnslog.cn
@@ -10914,7 +10939,6 @@ i.analyticemailmeter.com
 secure-passkey.com
 passkeystatus.com
 mypasskeyid.com
-modal.com
 passkey-enable.com
 addyourpasskey.com
 www.miatech.net
