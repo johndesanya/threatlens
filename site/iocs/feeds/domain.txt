@@ -1,9 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-19T09:03:57.297Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T13:31:48.615Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+tunnel-watchdog.sh
+mcp.hunt.io
+hunt.io
+skill.md
 n.uk
 window.top
 t.us
@@ -19,6 +23,7 @@ my.roku.com
 i.us
 g.co
 www.connectwise.com
+mxb-0097ee01.gslb.pphosted.com
 zb15481170.zmverify.zoho.com
 www.banlaw.com
 spf.firstcloudsecurity.net
@@ -32,6 +37,7 @@ sent-via.netsuite.com
 spf.mandrillapp.com
 spf.zoho.com
 spf.exclaimer.net
+godaddy.com
 asp.net
 vuldb.com
 localtest.me
@@ -294,7 +300,6 @@ claudecode.us.com
 claude-setup.com
 claubecode.co.com
 smtp.secureserver.net
-godaddy.com
 netflix.com
 install.sh
 salesforce.com
@@ -1051,7 +1056,6 @@ bins.sh
 securitylab.ru
 downloads.wordpress.org
 1news.co.nz
-hunt.io
 www.grupoprilux.com
 spf.ess.de.barracudanetworks.com
 relay.sered.net
@@ -3636,7 +3640,6 @@ mail.tm
 curl.se
 snort.org
 20preview.md
-skill.md
 wln.ink
 pt.macosboost.pro
 pt.macbookboost.pro
@@ -11118,8 +11121,6 @@ golinked.net
 bg-transparency.online
 ai-scan.digital
 firewall.vip
-westurn.in
-8e8a88f8fc968996eed0d7ddd.6ceca998199c18f8d968889898896899789978997.westurn.in
 ssopasskey.com
 addssopasskey.com
 vresortsliving.com
