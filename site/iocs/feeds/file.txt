@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-19T20:22:47.107Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T22:31:15.934Z - source: public vendor reports. Verify before blocking.
 xntova.exe
 msedge.exe
 wx.ps1

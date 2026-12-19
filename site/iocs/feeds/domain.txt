@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-19T20:22:47.107Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T22:31:15.934Z - source: public vendor reports. Verify before blocking.
+pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+airtrace.ch
 vk.com
 booking.com
 syslog.sbs
@@ -26,6 +28,16 @@ my.roku.com
 i.us
 g.co
 www.connectwise.com
+police.vs.ch
+hevs.ch
+edu.vs.ch
+avs.vs.ch
+admin.vs.ch
+clients.ciges.ch
+easytunnel.letunnel.com
+temps.jmco.ch
+letunnel.com
+bluewin.ch
 yougov.com
 www.solidcam.com
 solidworks.com
@@ -47,10 +59,19 @@ partner.training.banlaw.com
 mail.net
 customer.training.banlaw.com
 banlaw.com
+newsletter.infomaniak.com
+jmco.ch
+www.mefagroup.com.tr
+www.mefaendustri.com
+gandi.net
+spf.infomaniak.ch
+infomaniak.com
 webcentral.com.au
 melbourneit.com.au
 spf-de.emailsignatures365.com
 sent-via.netsuite.com
+mx2-eu1.ppe-hosted.com
+mx1-eu1.ppe-hosted.com
 domain-contact.org
 spf.mandrillapp.com
 spf.sendinblue.com
@@ -1575,8 +1596,6 @@ spf.zohomail360.com
 e2ma.net
 easydns.com
 intacct.com
-mx2-eu1.ppe-hosted.com
-mx1-eu1.ppe-hosted.com
 dispatch-eu.ppe-hosted.com
 mktomail.com
 name.com
@@ -2229,8 +2248,6 @@ esc-sa.ch
 borgeat-sa.ch
 worldnic.com
 no.valid.email
-newsletter.infomaniak.com
-jmco.ch
 jm-contactless.ch
 tr-tech.ru
 raiden.ru
@@ -2341,11 +2358,9 @@ spf-uae.emailsignatures365.com
 successfactors.eu
 spool.mail.gandi.net
 fb.mail.gandi.net
-gandi.net
 us.ionos.com
 secure.giftlegacy.com
 cust-spf.cashnet.com
-spf.infomaniak.ch
 mta-gw.infomaniak.ch
 bash.com
 mx.yandex.net
@@ -3584,8 +3599,6 @@ hauglandgruppen.no
 cpm-agriculture.co.th
 cck-citynetwork.com
 www.portable-intelligence.com
-www.mefagroup.com.tr
-www.mefaendustri.com
 ascom-italy.it
 app.zentria.com.co
 gerstgraser.de
@@ -5463,7 +5476,6 @@ dicsglobal.com
 masterresult.com.br
 zb33943332.zmverify.zoho.eu
 www.groupepiment.fr
-infomaniak.com
 infomaniak.ch
 exanett.fr
 kinkisharyo.com
