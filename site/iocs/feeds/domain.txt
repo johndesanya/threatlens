@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-19T17:50:50.511Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T19:04:48.593Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vk.com
+booking.com
 syslog.sbs
 tunnel-watchdog.sh
 mcp.hunt.io
@@ -62,7 +64,6 @@ asp.net
 vuldb.com
 localtest.me
 www.vulncheck.com
-booking.com
 vtb.news
 pt-monitoring.ru
 pelenq.by
@@ -93,7 +94,6 @@ simplify.cc
 www.wordfence.com
 plugins.trac.wordpress.org
 ljp0nz9nvq4p.jp.larksuite.com
-vk.com
 winscp-setup.net
 winscp-download.us.org
 winscp-app.org
