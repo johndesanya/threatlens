@@ -1,9 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-19T14:58:00.735Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T17:50:50.511Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+syslog.sbs
 tunnel-watchdog.sh
 mcp.hunt.io
 hunt.io
@@ -23,6 +24,19 @@ my.roku.com
 i.us
 g.co
 www.connectwise.com
+yougov.com
+www.solidcam.com
+solidworks.com
+roemheld-gruppe.de
+moduleworks.com
+matweb.com
+machiningcloud.com
+hetzner.de
+hetzner.com
+forum.solidcam.com
+46893741.spf05.hubspotemail.net
+3ds.com
+123456.spf03.hubspotemail.net
 mxb-0097ee01.gslb.pphosted.com
 zb15481170.zmverify.zoho.com
 www.banlaw.com
@@ -33,11 +47,17 @@ customer.training.banlaw.com
 banlaw.com
 webcentral.com.au
 melbourneit.com.au
+spf-de.emailsignatures365.com
 sent-via.netsuite.com
+domain-contact.org
 spf.mandrillapp.com
+spf.sendinblue.com
+aspmx.pardot.com
 spf.zoho.com
 spf.exclaimer.net
 godaddy.com
+salesforce.com
+microsoftonline.com
 asp.net
 vuldb.com
 localtest.me
@@ -302,8 +322,6 @@ claubecode.co.com
 smtp.secureserver.net
 netflix.com
 install.sh
-salesforce.com
-microsoftonline.com
 publicdomainregistry.com
 www.netis-systems.com
 webupdate6281.net
@@ -482,7 +500,6 @@ as-hermestest.us.v2.customers.biocatch.com
 analyst-elsa.us.v2.customers.biocatch.com
 1828513.spf07.hubspotemail.net
 09.seismic.com
-spf-de.emailsignatures365.com
 wirelessanalytics.com
 webmail.abiomed.com
 vdi.abiomed.com
@@ -492,7 +509,6 @@ mx1.jnj-sd.iphmx.com
 abiomed.com
 key-systems.net
 smart.ondmarc.com
-domain-contact.org
 nationalchimney.com
 mycimcloud.com
 networksolutionsprivateregistration.com
@@ -539,7 +555,6 @@ admin.oms500alpha.quadient.com
 myfreshworks.com
 quadient.com
 dell.com
-aspmx.pardot.com
 spf.mailjet.com
 comlaude.com
 anonymised.email
@@ -2133,7 +2148,6 @@ mailing.eqs.com
 proxy.dreamhost.com
 dreamhost.com
 easydmarc.pro
-spf.sendinblue.com
 mx3.mail.ovh.net
 wp.pl
 sts.net.pk
