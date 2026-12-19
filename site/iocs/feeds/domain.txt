@@ -1,9 +1,23 @@
-# ThreatLens IoC feed - generated 2026-12-19T01:35:58.306Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T06:55:00.294Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+www.connectwise.com
+zb15481170.zmverify.zoho.com
+www.banlaw.com
+spf.firstcloudsecurity.net
+partner.training.banlaw.com
+mail.net
+customer.training.banlaw.com
+banlaw.com
+webcentral.com.au
+melbourneit.com.au
+sent-via.netsuite.com
+spf.mandrillapp.com
+spf.zoho.com
+spf.exclaimer.net
 asp.net
 vuldb.com
 localtest.me
@@ -31,6 +45,7 @@ access.redhat.com
 sip.refund.ac
 schwab.depositsecure.site
 chase.moible.online
+liga.net
 1password.eu
 1password.com
 yosys-ast-node-use-after-free.md
@@ -398,12 +413,10 @@ qs01.trevali.com
 qs01-qa.trevali.com
 isometrix.trevali.com
 lexsynergy.com
-spf.mandrillapp.com
 servers.mcsv.net
 amazonses.com
 www.diamondsfactory.co.uk
 diamondsfactory.co.uk
-spf.zoho.com
 mailgun.org
 sendgrid.net
 webintra.net
@@ -544,7 +557,6 @@ amd.com
 qualtrics.com
 c.spf.service-now.com
 b.spf.service-now.com
-spf.exclaimer.net
 intel.com
 xange.com
 skillport.com
@@ -951,7 +963,6 @@ spf-ca.emailsignatures365.com
 smtp.com
 cust-spf.exacttarget.com
 spf.us.emailservice.io
-sent-via.netsuite.com
 stspg-customer.com
 dtnt.com
 monday.com
@@ -5490,11 +5501,9 @@ bezeqint.net
 se.sgcloudhosting.online
 mail.santak.com.sg
 qrc-solutions.com
-webcentral.com.au
 santak.com.sg
 offshore-ocs-com.mail.sg.greenradar.com
 offshore-ocs-com.mail.dr.greenradar.com
-melbourneit.com.au
 spf.masterbase.com
 mail.threeroyal.com
 tiic.com.ph
