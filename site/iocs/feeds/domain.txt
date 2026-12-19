@@ -1,10 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-19T22:31:15.934Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T23:16:07.795Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 airtrace.ch
 vk.com
 booking.com
@@ -28,6 +28,10 @@ my.roku.com
 i.us
 g.co
 www.connectwise.com
+www.bradyid.com
+sts.bradyid.com
+secure.bradyid.com
+login.bradylink360.bradyid.com
 police.vs.ch
 hevs.ch
 edu.vs.ch
@@ -68,6 +72,7 @@ spf.infomaniak.ch
 infomaniak.com
 webcentral.com.au
 melbourneit.com.au
+key-systems.net
 spf-de.emailsignatures365.com
 sent-via.netsuite.com
 mx2-eu1.ppe-hosted.com
@@ -77,6 +82,7 @@ spf.mandrillapp.com
 spf.sendinblue.com
 aspmx.pardot.com
 spf.zoho.com
+spfa.cpmails.com
 spf.exclaimer.net
 godaddy.com
 salesforce.com
@@ -512,7 +518,6 @@ meraki.com
 b2clogin.com
 concursolutions.com
 autodesk.com
-spfa.cpmails.com
 aliexpress.com
 u8059028.wl029.sendgrid.net
 biocatch.com
@@ -528,7 +533,6 @@ ssrpm.abiomed.com
 mx2.jnj-sd.iphmx.com
 mx1.jnj-sd.iphmx.com
 abiomed.com
-key-systems.net
 smart.ondmarc.com
 nationalchimney.com
 mycimcloud.com
