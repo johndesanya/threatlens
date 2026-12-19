@@ -1,9 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-18T23:46:58.179Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-19T00:56:52.506Z - source: public vendor reports. Verify before blocking.
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 asp.net
 vuldb.com
 localtest.me
@@ -11112,14 +11112,6 @@ westurn.in
 8e8a88f8fc968996eed0d7ddd.6ceca998199c18f8d968889898896899789978997.westurn.in
 ssopasskey.com
 addssopasskey.com
-zrdesignlabo.com
-zr6dgshpvf.flosli.com
-up88qope1z.hlpadditives.com
-rlcounsel.com
-profileupdate-collaboration.stefan-dufva.workers.dev
-eusei.com
-cineuropa.org
-cholaw-kr.co
 vresortsliving.com
 usersatisfactionlab.de
 testserveren.com
