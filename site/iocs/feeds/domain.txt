@@ -1,10 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-20T17:10:54.352Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-20T20:16:43.435Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.hudsonrock.com
 www.volkskrant.nl
 thrillerstream.com
@@ -28,6 +28,7 @@ mailgwsf02.accessabacus.com
 mailgwsf01.accessabacus.com
 mailgwny02.accessabacus.com
 mailgwny01.accessabacus.com
+sdmarc.net
 stspg-customer.com
 aspmx2.googlemail.com
 web.com
@@ -6624,7 +6625,6 @@ mail.clancysystems.com
 clancysystems.com
 unitedpharmacy.sa
 megatrans.com.ar
-sdmarc.net
 mail.housekeeper.net.za
 esri-southafrica.com
 spf-c.rjf.com
