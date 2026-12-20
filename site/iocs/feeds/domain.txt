@@ -1,10 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-19T23:50:51.865Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-20T01:22:49.084Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 airtrace.ch
 vk.com
 booking.com
@@ -393,8 +393,8 @@ operation.name
 claude.md
 user.id
 user.email
-agents.md
 host.name
+agents.md
 s-search-suggest-xss.md
 www.au10tix.com
 s-sel-media-selector-xss.md
@@ -1049,8 +1049,8 @@ joomlatools.com
 domain.sh
 www.tenda.com.cn
 container.id
-user.name
 process.parent.name
+user.name
 aps.net
 trustedsec.com
 slcyber.io
@@ -11130,13 +11130,6 @@ mailnalysis.com
 istc-cloud.com
 emailanalytics.com.ua
 analyticemailmeter.com
-standards.ieee.org
-motd.ubuntu.com
-get.gravitational.com
-cdn.teleport.dev
-archive.apache.org
-apt.puppetlabs.com
-wp2shell.com
 uuokhhfsdlk.tylarion867mino.com
 tylarion867mino.com
 ocferda.com
@@ -11147,12 +11140,6 @@ paysolutions.ink
 aurekh.com
 ahdaratlegalservices.com
 tria.ge
-mirtona.com
-linkedall.org
-indeed-jobs.net
-golinked.net
-bg-transparency.online
-ai-scan.digital
 firewall.vip
 ssopasskey.com
 addssopasskey.com

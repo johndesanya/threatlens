@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-19T23:50:51.865Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-20T01:22:49.084Z - source: public vendor reports. Verify before blocking.
 cyberwire@n2k.com
 press@finitestate.io
 maureen@madisonalexanderpr.com
@@ -121,7 +121,6 @@ t0x@atk.cc
 zmul1@buildandconsulting.com
 hostingclient@pinmx.net
 garrysmithme@pinmx.net
-nrledhdesi@cheeshomireciple.com
 support@openmail.pro
 user@company.com
 info@valisluureamet.ee
