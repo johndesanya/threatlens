@@ -1,13 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-20T04:45:05.467Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-20T07:00:44.321Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+vk.com
 howl.link
 airtrace.ch
-vk.com
 booking.com
 syslog.sbs
 tunnel-watchdog.sh

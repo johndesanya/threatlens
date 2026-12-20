@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-20T04:45:05.467Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-20T07:00:44.321Z - source: public vendor reports. Verify before blocking.
 cyberwire@n2k.com
 press@finitestate.io
 maureen@madisonalexanderpr.com
