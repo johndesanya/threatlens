@@ -1,10 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-20T11:58:02.816Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-20T13:42:40.790Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
+www.volkskrant.nl
 thrillerstream.com
 nonestoptracks.com
 demizzy.com
@@ -12,6 +13,8 @@ demizzy.com
 101player.com
 vk.com
 howl.link
+id.hoy-voy.com
+es.hoy-voy.com
 oauth2.gojitsu.com
 oauth.gojitsu.com
 dsp.gojitsu.com
@@ -24,6 +27,7 @@ mailgwsf01.accessabacus.com
 mailgwny02.accessabacus.com
 mailgwny01.accessabacus.com
 stspg-customer.com
+aspmx2.googlemail.com
 web.com
 networksolutionsprivateregistration.com
 mimecast.com
@@ -357,7 +361,6 @@ mail.zendesk.com
 vali.email
 aspmx3.googlemail.com
 odoo.com
-aspmx2.googlemail.com
 quintiles.com
 use-code.com
 setup-ollama.com
