@@ -1,10 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-20T13:42:40.790Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-20T16:16:06.128Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+www.hudsonrock.com
 www.volkskrant.nl
 thrillerstream.com
 nonestoptracks.com
@@ -13,6 +14,7 @@ demizzy.com
 101player.com
 vk.com
 howl.link
+193.in
 id.hoy-voy.com
 es.hoy-voy.com
 oauth2.gojitsu.com
@@ -8177,7 +8179,6 @@ dv-g3b-emudhra.we-have-a-problem.com
 fr.wordpress.org
 modelcontextprotocol.io
 beagle.sh
-www.hudsonrock.com
 ftp.openbsd.org
 cyrious.com
 interspace.net
