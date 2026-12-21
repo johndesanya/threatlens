@@ -1,11 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-21T02:22:49.239Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-21T06:28:45.491Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
+alem.cloud
+support.ruckuswireless.com
+taobao.com
+parametertype.name
+id.name
+microsoft.net
+readme.md
 onair.ru
+jpcertcc.github.io
 www.hudsonrock.com
 www.volkskrant.nl
 thrillerstream.com
@@ -1669,7 +1677,6 @@ spoo.me
 debate-sides-convergence-pts.trycloudflare.com
 9756da0a6e59646d-188-253-121-25.serveousercontent.com
 188-253-121-25.run.pinggy-free.link
-microsoft.net
 verify.windows-upgrade.app
 www.ipdeny.com
 ssh-hostkey.sh
@@ -2028,7 +2035,6 @@ host.id
 ai104xrppc.smartrelease.jp
 1news.az
 u.email
-readme.md
 www.fabrikar.com
 lists.apache.org
 aol.com

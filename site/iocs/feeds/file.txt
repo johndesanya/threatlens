@@ -1,4 +1,19 @@
-# ThreatLens IoC feed - generated 2026-12-21T02:22:49.239Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-21T06:28:45.491Z - source: public vendor reports. Verify before blocking.
+swapfile.sys
+payload_6093ede8f0.dll
+payload_3a44754aa0.dll
+pagefile.sys
+hiberfil.sys
+det1.ps1
+de3vw0n3.dll
+ServerManager.exe
+Microsoft.Build.Tasks.v4.0.ni.dll
+Microsoft.Build.Tasks.v4.0.dll
+FileEncryptor20.dll
+MSBuild.exe
+cvtres.exe
+csc.exe
+w3wp.exe
 xntova.exe
 msedge.exe
 wx.ps1
@@ -41,7 +56,6 @@ NisSrv.exe
 MsMpEng.exe
 MpDefenderCoreService.exe
 MBAMService.exe
-w3wp.exe
 pythonw.exe
 Reset-ExchangeAspNetKeys.ps1
 http.sys
@@ -49,8 +63,6 @@ JULIUS_scan_novm.bat
 python.exe
 HTTP.sys
 System.Web.dll
-cvtres.exe
-csc.exe
 WerFault.exe
 vbc.exe
 sethc.exe
@@ -105,7 +117,6 @@ zz9911.exe
 cmdkey.exe
 DeutzUpdateTool.exe
 findstr.exe
-MSBuild.exe
 zcs.exe
 sync_status.exe
 s5b.dll
