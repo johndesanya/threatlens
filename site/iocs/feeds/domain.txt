@@ -1,7 +1,15 @@
-# ThreatLens IoC feed - generated 2026-12-22T18:04:15.022Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-22T20:01:47.110Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+www.vulncheck.com
+paste.rs
+vuldb.com
+bugzilla.redhat.com
+mcniyfj5bw9b.feishu.cn
+symfony.com
+jira.mongodb.org
+skills.sh
 your-name.surge.sh
 vercel-react-kit.surge.sh
 temporarily-handhelds-cornell-standards.trycloudflare.com
@@ -13,13 +21,11 @@ claude-agent-kit.surge.sh
 b55045b7ed96a8.app.lhr.life
 accommodate-titanium-managing-consistent.trycloudflare.com
 surge.sh
-skills.sh
 claude.md
 agents.md
 skill.md
 www.msi.com
 www.domoticz.com
-vuldb.com
 security.tanium.com
 cf.colo.id
 domain.com
@@ -42,8 +48,6 @@ www.gl-inet.com
 hunt.io
 yazio.com
 booking.com
-www.vulncheck.com
-bugzilla.redhat.com
 asp.net
 access.redhat.com
 my.feishu.cn
@@ -91,6 +95,13 @@ hackmd.io
 www.twcert.org.tw
 aka.ms
 openequella.github.io
+thenorthwest.com
+ftp.thenorthwest.com
+b2b.thenorthwest.com
+www.blauer.com
+mail.blauer.com
+d102369b.ess.barracudanetworks.com
+d102369a.ess.barracudanetworks.com
 rco.com
 dotcomm.org
 owners.by
@@ -138,19 +149,23 @@ bms.itsinfocom.com
 bmc.itsinfocom.com
 spf.uk.exclaimer.net
 ntfy.sh
+name.com
 enom.com
+spf.mandrillapp.com
 psm.knowbe4.com
 servers.mcsv.net
 spf.has.pphosted.com
 spf.eu.exclaimer.net
 web.com
+spf.ess.barracudanetworks.com
 networksolutionsprivateregistration.com
+sendgrid.net
 salesforce.com
 files.pythonhosted.org
 codeberg.org
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 git.kernel.org
@@ -677,7 +692,6 @@ mktomail.com
 corehub.net
 spf.emailsignatures365.com
 domain-contact.org
-spf.mandrillapp.com
 knowbe4.com
 spf.sendinblue.com
 spf-westus.emailsignatures365.com
@@ -693,11 +707,9 @@ spf.webapps.net
 ionos.com
 spf.mtasv.net
 amazonses.com
-spf.ess.barracudanetworks.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 spf.exclaimer.net
-sendgrid.net
 mimecast.com
 wp.pl
 sts.net.pk
@@ -2293,7 +2305,6 @@ e2ma.net
 easydns.com
 intacct.com
 dispatch-eu.ppe-hosted.com
-name.com
 1api.net
 trustpilotservice.com
 shops.shopify.com
@@ -4172,7 +4183,6 @@ spf.qiye.aliyun.com
 mx3.qiye.aliyun.com
 mx2.qiye.aliyun.com
 mx1.qiye.aliyun.com
-jira.mongodb.org
 spf.zixsmbhosted.com
 mx.spamexperts.com
 lastmx.spamexperts.net
@@ -5879,7 +5889,6 @@ bioanalisemaracaju.com.br
 2026pdf.com
 1.tcp.us-cal-1.ngrok.io
 web.whatsapp.com
-symfony.com
 www.techtarget.com
 www.cmswire.com
 world.optimizely.com
@@ -8300,7 +8309,6 @@ delta.com
 aflac.com
 g.com
 harman.com
-mcniyfj5bw9b.feishu.cn
 window.name
 gcloud-auth.pl
 20router.md
