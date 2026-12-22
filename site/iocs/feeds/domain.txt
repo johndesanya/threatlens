@@ -1,9 +1,22 @@
-# ThreatLens IoC feed - generated 2026-12-22T07:07:31.213Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-22T09:13:35.772Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vk.com
+prokazan.ru
+vuldb.com
+movabletype.org
+jvn.jp
 dshield.org
 one.one.one.one
+www.samba.org
+bugzilla.samba.org
+bugzilla.redhat.com
+access.redhat.com
+wpscan.com
+c-4-unauthenticated-file-upload.md
+c-5-stacked-sql-injection.md
+seacms-ipoints.md
 n.uk
 window.top
 t.us
@@ -21,18 +34,17 @@ g.co
 m-53-identifier-position-sqli.md
 c-1-arbitrary-file-read.md
 c-2-loginto-privilege-escalation.md
-vuldb.com
 forum.mango-os.com
 c-3-qr-login-bypass.md
 lemon.io
 www.totolink.net
 hackmd.io
-vk.com
 www.twcert.org.tw
 asp.net
 aka.ms
 www.dlink.com
 openequella.github.io
+owners.by
 share.crowell.com
 pipeline.crowell.com
 network-auth.com
@@ -83,9 +95,9 @@ web.com
 networksolutionsprivateregistration.com
 www.vulncheck.com
 codeberg.org
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 git.kernel.org
@@ -95,12 +107,10 @@ docs.angularjs.org
 rs-adv-2026-018-photocms-sqli-unauth.md
 www.tp-link.com
 www1.ru
-bugzilla.redhat.com
 bench-dns-docker.sh
 localtest.me
 run.sh
 my.lastpass.co.com
-access.redhat.com
 www.schutzwerk.com
 security.md
 miniserv.pl
@@ -2657,7 +2667,6 @@ kernelreader.mm
 fdguardneonrw.mm
 extern.mm
 csspawner.mm
-jvn.jp
 shattered.io
 cgw.com.au
 greatgray.com
@@ -3543,7 +3552,6 @@ pdcore01.com
 proxy2.plexmex1bcd.tech
 ssl.aaaaaaaa.cyou
 recorde.nameresolve.online
-www.samba.org
 support.citrix.com
 www.wallenpaupack.org
 power.wallenpaupack.org
@@ -4653,7 +4661,6 @@ dreadsec.co
 sourceforge.net
 www.techpowerup.com
 gskill.com
-wpscan.com
 trigger.dev
 www.learnboost.com
 mx2.ams.automattic.com
@@ -4911,7 +4918,6 @@ scheduled-job-eval-code-injection.md
 public-video-stream-path-traversal.md
 mempool.space
 cna.erlef.org
-bugzilla.samba.org
 cumha.com.tr
 sploitus.agency
 imei.elinktek.cn
@@ -5325,7 +5331,6 @@ www.wsj.com
 ura.ru
 www.autodesk.com
 www.foxit.com
-movabletype.org
 consumer.huawei.com
 vietnam.vn
 frontend-pagination-order-by-injection.md
