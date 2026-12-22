@@ -1,10 +1,33 @@
-# ThreatLens IoC feed - generated 2026-12-22T16:39:04.930Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-22T18:04:15.022Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+your-name.surge.sh
+vercel-react-kit.surge.sh
+temporarily-handhelds-cornell-standards.trycloudflare.com
+security-owasp-kit.surge.sh
+relay-sync-oxc.surge.sh
+exclusive-ranked-seem-shapes.trycloudflare.com
+dfaf8516d2f8a5.app.lhr.life
+claude-agent-kit.surge.sh
+b55045b7ed96a8.app.lhr.life
+accommodate-titanium-managing-consistent.trycloudflare.com
 surge.sh
 skills.sh
+claude.md
+agents.md
 skill.md
+www.msi.com
+www.domoticz.com
+vuldb.com
+security.tanium.com
+cf.colo.id
+domain.com
+pages.dev
+workers.dev
+stretchlimorentals.com
+shortrunpostcards.com
+redir212.at
 tabletka.ru
 event.id
 rule.name
@@ -14,7 +37,6 @@ www.dell.com
 trust.posit.co
 docs.posit.co
 nfit-2026-001-360-s5-usb-command-injection.md
-vuldb.com
 walmart.com
 www.gl-inet.com
 hunt.io
@@ -69,6 +91,7 @@ hackmd.io
 www.twcert.org.tw
 aka.ms
 openequella.github.io
+rco.com
 dotcomm.org
 owners.by
 share.crowell.com
@@ -115,17 +138,19 @@ bms.itsinfocom.com
 bmc.itsinfocom.com
 spf.uk.exclaimer.net
 ntfy.sh
+enom.com
 psm.knowbe4.com
 servers.mcsv.net
 spf.has.pphosted.com
+spf.eu.exclaimer.net
 web.com
 networksolutionsprivateregistration.com
 salesforce.com
 files.pythonhosted.org
 codeberg.org
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 www.aeon.fun
 patchwork.kernel.org
 git.kernel.org
@@ -214,6 +239,7 @@ screenconnect.com
 wget.sh
 alem.cloud
 support.ruckuswireless.com
+lloomify.com
 menke3.your-host.de
 mailprotect.your-host.de
 mcsv.net
@@ -665,7 +691,6 @@ anonymised.email
 spfa.cpmails.com
 spf.webapps.net
 ionos.com
-spf.eu.exclaimer.net
 spf.mtasv.net
 amazonses.com
 spf.ess.barracudanetworks.com
@@ -825,7 +850,6 @@ infomaniak.com
 sent-via.netsuite.com
 mx2-eu1.ppe-hosted.com
 mx1-eu1.ppe-hosted.com
-enom.com
 aspmx.pardot.com
 spf.zoho.com
 vtb.news
@@ -1091,11 +1115,9 @@ tool.name
 request.model.id
 organization.id
 operation.name
-claude.md
 user.id
 user.email
 host.name
-agents.md
 s-search-suggest-xss.md
 www.au10tix.com
 s-sel-media-selector-xss.md
@@ -3869,6 +3891,7 @@ cert.org
 2026.12.09-d-link-dcs-5030l-hnap-authenticated-request-replay.md
 netorg6942364.onmicrosoft.com
 biosecuritytechnology.com.spf.auto.dnssmarthost.net
+licrafta.com
 research.hadrian.io
 www.kenya-airways.com
 utc.com
@@ -4820,6 +4843,7 @@ site.site
 o.style.top
 c.uk
 metadata.name
+tefhvibe.com
 specialty-hospital.com
 spf.graphicpkg.iphmx.com
 roku.com
@@ -5977,7 +6001,6 @@ trust.cribl.io
 www.piratemoo.com
 lp.constantcontactpages.com
 black-friday-angebote.yann-docs-0112600.workers.dev
-workers.dev
 help.whmcs.com
 yahoo.com.br
 www.toyotahg.mx
@@ -6289,7 +6312,6 @@ plasmagen.co.in
 missouriweldinginstitute.com
 registermymfa.com
 oskeysetup.com
-pages.dev
 makepasskey.com
 www.helx.io
 tajapps.com
@@ -8726,7 +8748,6 @@ entry.link
 cobblestonecafe.us
 chapalasrealtor.com
 adacompliantsigns.online
-security.tanium.com
 connect.trezor.io
 integmn.com
 www.aidot.com
@@ -9427,7 +9448,6 @@ gcoalg.com
 gbrokl.xyz
 gbrokl.space
 gboogl.com
-domain.com
 cynex.nict.go.jp
 cert.lv
 onapsis.com
