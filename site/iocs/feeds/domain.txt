@@ -1,18 +1,27 @@
-# ThreatLens IoC feed - generated 2026-12-22T09:13:35.772Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-22T12:01:01.331Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+booking.com
+www.vulncheck.com
+vuldb.com
+bugzilla.redhat.com
+asp.net
+access.redhat.com
+my.feishu.cn
+www.dlink.com
+patient-management-system.md
+code-projects.org
+airnox.app
+shutterstock.com
 vk.com
 prokazan.ru
-vuldb.com
 movabletype.org
 jvn.jp
 dshield.org
 one.one.one.one
 www.samba.org
 bugzilla.samba.org
-bugzilla.redhat.com
-access.redhat.com
 wpscan.com
 c-4-unauthenticated-file-upload.md
 c-5-stacked-sql-injection.md
@@ -40,9 +49,7 @@ lemon.io
 www.totolink.net
 hackmd.io
 www.twcert.org.tw
-asp.net
 aka.ms
-www.dlink.com
 openequella.github.io
 owners.by
 share.crowell.com
@@ -93,16 +100,15 @@ servers.mcsv.net
 spf.has.pphosted.com
 web.com
 networksolutionsprivateregistration.com
-www.vulncheck.com
+files.pythonhosted.org
 codeberg.org
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 www.aeon.fun
 patchwork.kernel.org
 git.kernel.org
 lore.kernel.org
-booking.com
 docs.angularjs.org
 rs-adv-2026-018-photocms-sqli-unauth.md
 www.tp-link.com
@@ -816,7 +822,6 @@ apsikkerhed.dk
 agroconcern.biz
 45-56-69-210.ip.linodeusercontent.com
 host.services.threats.name
-shutterstock.com
 git.citalab.net
 git.citalab.com
 www.canon-europe.com
@@ -2978,7 +2983,6 @@ mail.ru
 lists.gnu.org
 git.savannah.gnu.org
 www.gnu.org
-my.feishu.cn
 etbrains.com
 zwu.edu.cn
 zmn9090.com
@@ -4420,7 +4424,6 @@ prod.ci-vault.hashicorp.services
 ci-vault.hashicorp.services
 7feffc3d6d4b50.app.lhr.life
 196135808be492.app.lhr.life
-files.pythonhosted.org
 lhr.life
 registry.yarnpkg.com
 registry.npmjs.org
@@ -5629,7 +5632,6 @@ wakefield.co
 help.realvnc.com
 www.hitachi.co.jp
 vul15.md
-code-projects.org
 vul2.md
 elektro-ruppen.ch
 britinsurance.com
