@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-22T12:01:01.331Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-22T16:39:04.930Z - source: public vendor reports. Verify before blocking.
 tarsize.ps1
 sz.bat
 sysvol.bat
