@@ -1,11 +1,12 @@
-# ThreatLens IoC feed - generated 2026-12-21T20:21:50.292Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-22T00:23:55.105Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
-societegeneral-securedaccount.fr
 www.vulncheck.com
+codeberg.org
+societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 git.kernel.org
@@ -15,6 +16,7 @@ docs.angularjs.org
 rs-adv-2026-018-photocms-sqli-unauth.md
 vuldb.com
 www.tp-link.com
+www1.ru
 bugzilla.redhat.com
 bench-dns-docker.sh
 localtest.me
@@ -74,6 +76,11 @@ screenconnect.com
 wget.sh
 alem.cloud
 support.ruckuswireless.com
+menke3.your-host.de
+mailprotect.your-host.de
+mcsv.net
+spf-c.mailbaby.net
+sender.pioneerdrive.org
 spf.rhcnz.com
 pacs.pacificradiology.com
 pacificradiology.com.whoisproxy.org
@@ -481,15 +488,18 @@ route3.mx.cloudflare.net
 route2.mx.cloudflare.net
 route1.mx.cloudflare.net
 mx.cloudflare.net
+secure.giftlegacy.com
 spfrerouting.xink.io
 ford.com
 webcentral.com.au
 melbourneit.com.au
 okta.com
 key-systems.net
+sparkpostmail.com
 mxbiz2.qq.com
 mxbiz1.qq.com
 emailus.freshservice.com
+outboundmail.blackbaud.net
 customers.clickdimensions.com
 createsend.com
 pardot.com
@@ -507,6 +517,7 @@ spf.mandrillapp.com
 psm.knowbe4.com
 knowbe4.com
 spf.sendinblue.com
+spf-westus.emailsignatures365.com
 mx01.ionos.de
 mx00.ionos.de
 eu.ionos.com
@@ -522,6 +533,7 @@ spf.mtasv.net
 amazonses.com
 web.com
 spf.ess.barracudanetworks.com
+networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 spf.exclaimer.net
@@ -626,7 +638,6 @@ spf-de.emailsignatures365.com
 stspg-customer.com
 aspmx3.googlemail.com
 aspmx2.googlemail.com
-networksolutionsprivateregistration.com
 airtrace.ch
 syslog.sbs
 tunnel-watchdog.sh
@@ -2131,7 +2142,6 @@ mg-spf.greenhouse.io
 mx.core.locaweb.com.br
 spf.web-dns1.com
 icpbounce.com
-sparkpostmail.com
 icims.com
 spf.mailcluster.com.au
 spf.salesforce.com
@@ -2164,7 +2174,6 @@ us.ppe-hosted.com
 d.spf.service-now.com
 mx.ovh.com
 inkyphishfence.com
-spf-westus.emailsignatures365.com
 dreamscapenetworks.com
 transmail.net
 withheldforprivacy.com
@@ -2871,7 +2880,6 @@ successfactors.eu
 spool.mail.gandi.net
 fb.mail.gandi.net
 us.ionos.com
-secure.giftlegacy.com
 cust-spf.cashnet.com
 mta-gw.infomaniak.ch
 bash.com
@@ -4163,7 +4171,6 @@ vhost.vn
 trustifi.com
 spf-westeu.emailsignatures365.com
 spf.registeredsite.com
-outboundmail.blackbaud.net
 pavietnam.vn
 mattermost.com
 edgepilot.com
@@ -5497,7 +5504,6 @@ riotgames.com
 siyahi.top
 17.0.2.md
 15.0.12.md
-codeberg.org
 download.cerio.cc
 legacyfiles.us.dlink.com
 webz.io
@@ -11591,6 +11597,7 @@ mailnalysis.com
 istc-cloud.com
 emailanalytics.com.ua
 analyticemailmeter.com
+kiwitcms.org
 uuokhhfsdlk.tylarion867mino.com
 tylarion867mino.com
 ocferda.com
