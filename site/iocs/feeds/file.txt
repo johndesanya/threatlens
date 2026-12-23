@@ -1,11 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-23T11:47:12.164Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-23T13:34:49.043Z - source: public vendor reports. Verify before blocking.
 icmhost.exe
 dxgibudget.exe
+RuntimeBroker.exe
 cargo-portal.apk
 app.apk
 PhoneNumbers.dll
 GPS-Trucking.exe
 MSBuild.exe
+vnu.jar
 w3wp.exe
 vbc.exe
 tarsize.ps1
@@ -317,7 +319,6 @@ vibecodecalc.exe
 humanizer.exe
 council-worker.exe
 GUP.exe
-RuntimeBroker.exe
 StackAdapter.dll
 QuotaWrapper.dll
 Iced.dll
