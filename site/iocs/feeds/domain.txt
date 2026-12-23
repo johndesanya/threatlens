@@ -1,7 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-23T19:42:20.230Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-23T20:34:57.756Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+gitlab.ow2.org
+www.ibm.com
+vuldb.com
 whturretgrid.buzz
 whstaticnode.buzz
 whflarewatch.buzz
@@ -134,7 +137,6 @@ relay-sync-oxc.surge.sh
 accommodate-titanium-managing-consistent.trycloudflare.com
 mops.to
 skill.md
-vuldb.com
 www.pruva.dev
 git.kernel.org
 shutterstock.com
@@ -175,8 +177,21 @@ ulisting-2026-01-unauth-listing-deletion.md
 wordpress.org
 details.md
 metacpan.org
-www.ibm.com
 gitlab.gnome.org
+dc2.nicmail.ru
+dc1.nicmail.ru
+niitkd.ru
+mx03.nicmail.ru
+mx02.nicmail.ru
+mx01.nicmail.ru
+forum.niitkd.com
+www.ezpaybuildings.net
+ezpaybuildings.net
+d188793b.ess.barracudanetworks.com
+d188793a.ess.barracudanetworks.com
+gnjwealth.com.2.0001.arsmtp.com
+gnjwealth.com.1.0001.arsmtp.com
+rds.ivandafish.net
 www.alliedmoulded.com
 alliedmoulded.com
 7152827.spf10.hubspotemail.net
@@ -260,18 +275,21 @@ www.domosa.com
 domosa.com
 domolab2.domosa.com
 antispamcloud.com
+nic.ru
 hulu.com
 internetx.com
 spf.mail.qq.com
 mxbiz2.qq.com
 mxbiz1.qq.com
 one.zoho.com
+spf.smtp2go.com
 mail.zendesk.com
 psm.knowbe4.com
 easydmarc.pro
 spf.mailjet.com
 mailgun.org
 withheldforprivacy.com
+dispatch-us.ppe-hosted.com
 spf-us.emailsignatures365.com
 spf.has.pphosted.com
 web.com
@@ -283,6 +301,7 @@ mimecast.com
 godaddy.com
 epicgames.com
 salesforce.com
+tucows.com
 bugzilla.redhat.com
 customercare.evidian.com
 access.redhat.com
@@ -731,11 +750,10 @@ aliexpress.com
 ovh.net
 files.pythonhosted.org
 microsoftonline.com
-tucows.com
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 lore.kernel.org
@@ -1805,7 +1823,6 @@ www.ezgitekstil.com
 webmail.opustechllc.com
 support.opustechllc.com
 ftp.opustechllc.com
-dispatch-us.ppe-hosted.com
 srv02.philbritish.com
 spineandorthocenter.com
 mx4.mtaroutes.com
@@ -3410,7 +3427,6 @@ cscglobal.com
 mail.raidengroup.ru
 emx.mail.ru
 vertex-awp.ru
-nic.ru
 tr-gruz.ru
 railsrv.ru
 glaza63.ru
@@ -4954,7 +4970,6 @@ rebel.com
 weitai-leather.com
 khanehsazii.ir
 spf.ess.ca.barracudanetworks.com
-spf.smtp2go.com
 agenturserver.de
 safewebservices.com
 cert-portal.siemens.com
