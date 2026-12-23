@@ -1,13 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-22T22:57:13.290Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-23T00:36:17.312Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
 vuldb.com
-customercare.evidian.com
 bugzilla.redhat.com
+www.vulncheck.com
+customercare.evidian.com
 access.redhat.com
 share.note.youdao.com
-www.vulncheck.com
 gitlab.gnome.org
 paste.rs
 mcniyfj5bw9b.feishu.cn
@@ -479,9 +479,9 @@ microsoftonline.com
 tucows.com
 publicdomainregistry.com
 codeberg.org
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 git.kernel.org
