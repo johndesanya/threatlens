@@ -1,6 +1,8 @@
-# ThreatLens IoC feed - generated 2026-12-23T00:36:17.312Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-23T02:50:51.967Z - source: public vendor reports. Verify before blocking.
 icmhost.exe
 dxgibudget.exe
+w3wp.exe
+vbc.exe
 tarsize.ps1
 sz.bat
 sysvol.bat
@@ -69,7 +71,6 @@ FileEncryptor20.dll
 MSBuild.exe
 cvtres.exe
 csc.exe
-w3wp.exe
 xntova.exe
 msedge.exe
 wx.ps1
@@ -121,7 +122,6 @@ HTTP.sys
 android.apk
 System.Web.dll
 WerFault.exe
-vbc.exe
 sethc.exe
 amsi.dll
 identitycrl_old.exe

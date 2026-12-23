@@ -1,19 +1,26 @@
-# ThreatLens IoC feed - generated 2026-12-23T00:36:17.312Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-23T02:50:51.967Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+surge.sh
+skills.sh
+www.wordfence.com
+plugins.trac.wordpress.org
+details.md
 vuldb.com
-bugzilla.redhat.com
+metacpan.org
+www.ibm.com
 www.vulncheck.com
+codeberg.org
+gitlab.gnome.org
+bugzilla.redhat.com
 customercare.evidian.com
 access.redhat.com
 share.note.youdao.com
-gitlab.gnome.org
 paste.rs
 mcniyfj5bw9b.feishu.cn
 symfony.com
 jira.mongodb.org
-skills.sh
 your-name.surge.sh
 vercel-react-kit.surge.sh
 temporarily-handhelds-cornell-standards.trycloudflare.com
@@ -24,7 +31,6 @@ dfaf8516d2f8a5.app.lhr.life
 claude-agent-kit.surge.sh
 b55045b7ed96a8.app.lhr.life
 accommodate-titanium-managing-consistent.trycloudflare.com
-surge.sh
 claude.md
 agents.md
 skill.md
@@ -478,10 +484,9 @@ files.pythonhosted.org
 microsoftonline.com
 tucows.com
 publicdomainregistry.com
-codeberg.org
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 www.aeon.fun
 patchwork.kernel.org
 git.kernel.org
@@ -1187,8 +1192,6 @@ liga.net
 1password.com
 yosys-ast-node-use-after-free.md
 simplify.cc
-www.wordfence.com
-plugins.trac.wordpress.org
 ljp0nz9nvq4p.jp.larksuite.com
 winscp-setup.net
 winscp-download.us.org
@@ -1404,7 +1407,6 @@ c2.protocol.v2.rs
 basebyte4241.com
 authmail8781.net
 file.name
-www.ibm.com
 logs-endpoint.events.network
 process.name
 jooble.org
@@ -5103,7 +5105,6 @@ aafprs.org
 getresponse.com
 customer.mailguard.com.au
 www.rfc-editor.org
-metacpan.org
 www.appattic.com
 bf.st
 attacker.com
