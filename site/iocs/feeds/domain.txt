@@ -1,7 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-24T18:39:10.073Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-24T19:40:11.877Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+www.mongodb.com
+vuldb.com
+bugzilla.redhat.com
+access.redhat.com
 packages.adoptium.net
 ci.adoptium.net
 api.adoptopenjdk.net
@@ -10,7 +14,6 @@ adoptium.net
 93ymtz.dnslog.cn
 dnslog.cn
 login.microsoftonline.com
-vuldb.com
 www.aeon.fun
 www.vulncheck.com
 main.rs
@@ -18,10 +21,10 @@ sqlite.org
 codeberg.org
 walmart.com
 odbc.postgresql.org
-bugzilla.redhat.com
 www.dell.com
 download.grommunio.com
 vk.com
+pdp.az
 tarinfo.name
 patchstack.com
 npmjs.org
@@ -281,7 +284,6 @@ adp.com
 salesforce.com
 microsoftonline.com
 www.ibm.com
-www.mongodb.com
 sugarbabies.co
 surge.sh
 skills.sh
@@ -418,6 +420,7 @@ www.pruva.dev
 git.kernel.org
 shutterstock.com
 asp.net
+dshield.org
 path.name
 nokazoo.dev
 match.group
@@ -694,7 +697,6 @@ us-smtp-inbound-1.mimecast.com
 spotify.com
 tucows.com
 customercare.evidian.com
-access.redhat.com
 share.note.youdao.com
 paste.rs
 mcniyfj5bw9b.feishu.cn
@@ -737,7 +739,6 @@ code-projects.org
 airnox.app
 prokazan.ru
 movabletype.org
-dshield.org
 one.one.one.one
 www.samba.org
 bugzilla.samba.org
@@ -1120,9 +1121,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
