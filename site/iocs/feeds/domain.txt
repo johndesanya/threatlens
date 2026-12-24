@@ -1,9 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-23T20:34:57.756Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-24T00:32:26.379Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-gitlab.ow2.org
+socket.io
 www.ibm.com
+www.mongodb.com
+sugarbabies.co
+surge.sh
+skills.sh
+sfqt6.com
+dl.deployreport.io
+gitlab.ow2.org
 vuldb.com
 whturretgrid.buzz
 whstaticnode.buzz
@@ -31,8 +38,6 @@ miniserv.pl
 miniserv-lib.pl
 17.0.4.md
 fluidattacks.com
-surge.sh
-skills.sh
 system.gserviceaccount.com
 itch.io
 vk.com
@@ -178,6 +183,29 @@ wordpress.org
 details.md
 metacpan.org
 gitlab.gnome.org
+www.pelayo.com
+win2k8exch.pelayo.com
+turegalopelayo.com
+poster4i.iberlayer.com
+poster3i.iberlayer.com
+poster2i.iberlayer.com
+poster.iberlayer.com
+portal.pelayo.com
+pelayopremium.com
+online.pelayo.com
+newproxy.pelayo.com
+mediadores.pelayo.com
+login.pelayo.com
+jira.pelayo.com
+gastosviaje.com
+externo.pelayo.com
+correo.pelayo.com
+confluence.pelayo.com
+cloudstaff.com
+accesoremoto.pelayo.com
+acceso12.pelayo.com
+acceso.pelayo.com
+123cheapdomains.com
 dc2.nicmail.ru
 dc1.nicmail.ru
 niitkd.ru
@@ -751,9 +779,9 @@ ovh.net
 files.pythonhosted.org
 microsoftonline.com
 publicdomainregistry.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 www.aeon.fun
 patchwork.kernel.org
 lore.kernel.org
@@ -1377,6 +1405,7 @@ syslog.sbs
 tunnel-watchdog.sh
 mcp.hunt.io
 www.connectwise.com
+aramco.com
 mail.nazihgroup.com
 oph-aubervilliers.fr
 extranet.oph-aubervilliers.fr
@@ -2916,7 +2945,6 @@ connect-manager.app
 continue-to-event.claudewebinnar.com
 zpr.io
 roundtable.io
-socket.io
 www.geovision.com.tw
 changelog.md
 xenbits.xen.org
@@ -4695,7 +4723,6 @@ gcd.com
 downloads.apache.org
 amadeus.com
 h.com
-www.mongodb.com
 spf.antispamcloud.com
 rnmk.com
 spf.haihaimail.jp
@@ -12182,12 +12209,6 @@ cdn.prod.website-files.com
 createssopasskey.com
 hrefbfdhfhgre-1422102728.cos.ap-hongkong.myqcloud.com
 file.wx2.qq.com
-xeds.geranteeg.online
-update19.upldf.online
-scansec-upd.com
-re8.dowlfles.online
-re2.filesdwnload.top
-re102.fastwinnow.com
 safedata.s3.wasabisys.com
 industrialcyber.co
 delete.me
