@@ -1,7 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-24T00:32:26.379Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-24T01:20:26.409Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+ess.barracudanetworks.com
+d149141b.ess.barracudanetworks.com
+d149141a.ess.barracudanetworks.com
+aspmx.pardot.com
+web.com
+networksolutionsprivateregistration.com
+www.vulncheck.com
 socket.io
 www.ibm.com
 www.mongodb.com
@@ -32,7 +39,6 @@ api.battlemetrics.com
 store.steampowered.com
 steampowered.com
 steamcommunity.com
-www.vulncheck.com
 codeberg.org
 miniserv.pl
 miniserv-lib.pl
@@ -320,8 +326,6 @@ withheldforprivacy.com
 dispatch-us.ppe-hosted.com
 spf-us.emailsignatures365.com
 spf.has.pphosted.com
-web.com
-networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 sendgrid.net
@@ -779,9 +783,9 @@ ovh.net
 files.pythonhosted.org
 microsoftonline.com
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 lore.kernel.org
@@ -1454,7 +1458,6 @@ infomaniak.com
 sent-via.netsuite.com
 mx2-eu1.ppe-hosted.com
 mx1-eu1.ppe-hosted.com
-aspmx.pardot.com
 spf.zoho.com
 vtb.news
 pt-monitoring.ru
