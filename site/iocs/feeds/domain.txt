@@ -1,9 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-24T19:40:11.877Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-24T23:18:32.431Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-www.mongodb.com
+holy-band-7e3d.absolutelynotmalwaresite.workers.dev
+actlynotmalwaresite.ddns.net
 vuldb.com
+www.dlink.com
+www.vulncheck.com
+www.mongodb.com
 bugzilla.redhat.com
 access.redhat.com
 packages.adoptium.net
@@ -15,7 +19,6 @@ adoptium.net
 dnslog.cn
 login.microsoftonline.com
 www.aeon.fun
-www.vulncheck.com
 main.rs
 sqlite.org
 codeberg.org
@@ -50,6 +53,9 @@ d149141a.ess.barracudanetworks.com
 aspmx.pardot.com
 web.com
 networksolutionsprivateregistration.com
+erotikk1.no
+cpanel88.proisp.no
+cpanel15.proisp.no
 spf.163.com
 hzmx02.mxmail.netease.com
 hzmx01.mxmail.netease.com
@@ -261,6 +267,7 @@ mx1.mail.ovh.net
 mx.ovh.com
 servers.mcsv.net
 spf.mailjet.com
+mailgun.org
 docebosaas.com
 mx2-us1.ppe-hosted.com
 mx1-us1.ppe-hosted.com
@@ -688,7 +695,6 @@ vali.email
 psm.knowbe4.com
 aspmx3.googlemail.com
 markmonitor.com
-mailgun.org
 withheldforprivacy.com
 spf-us.emailsignatures365.com
 aspmx2.googlemail.com
@@ -733,7 +739,6 @@ hunt.io
 yazio.com
 booking.com
 my.feishu.cn
-www.dlink.com
 patient-management-system.md
 code-projects.org
 airnox.app
@@ -1121,9 +1126,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
