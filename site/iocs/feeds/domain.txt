@@ -1,7 +1,12 @@
-# ThreatLens IoC feed - generated 2026-12-24T02:54:54.926Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-24T09:01:37.312Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+successcommunity.nextgen.com
+www.fujifilm.com
+www.digi-cleaning.com
+jvn.jp
+itch.io
 17.0.5.md
 15.0.15.md
 codeberg.org
@@ -48,7 +53,6 @@ miniserv-lib.pl
 17.0.4.md
 fluidattacks.com
 system.gserviceaccount.com
-itch.io
 vk.com
 zvxqur.com
 zqwvex.com
@@ -384,7 +388,6 @@ code-projects.org
 airnox.app
 prokazan.ru
 movabletype.org
-jvn.jp
 dshield.org
 one.one.one.one
 www.samba.org
@@ -786,9 +789,9 @@ ovh.net
 files.pythonhosted.org
 microsoftonline.com
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 lore.kernel.org
