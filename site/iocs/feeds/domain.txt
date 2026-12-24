@@ -1,7 +1,12 @@
-# ThreatLens IoC feed - generated 2026-12-24T01:20:26.409Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-24T02:54:54.926Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+17.0.5.md
+15.0.15.md
+codeberg.org
+social.anoxinon.de
+socket.io
 ess.barracudanetworks.com
 d149141b.ess.barracudanetworks.com
 d149141a.ess.barracudanetworks.com
@@ -9,7 +14,6 @@ aspmx.pardot.com
 web.com
 networksolutionsprivateregistration.com
 www.vulncheck.com
-socket.io
 www.ibm.com
 www.mongodb.com
 sugarbabies.co
@@ -39,7 +43,6 @@ api.battlemetrics.com
 store.steampowered.com
 steampowered.com
 steamcommunity.com
-codeberg.org
 miniserv.pl
 miniserv-lib.pl
 17.0.4.md
@@ -783,9 +786,9 @@ ovh.net
 files.pythonhosted.org
 microsoftonline.com
 publicdomainregistry.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 www.aeon.fun
 patchwork.kernel.org
 lore.kernel.org
