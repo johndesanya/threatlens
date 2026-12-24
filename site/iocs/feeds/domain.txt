@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-24T10:06:09.513Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-24T11:53:39.409Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
@@ -939,9 +939,9 @@ aliexpress.com
 ovh.net
 files.pythonhosted.org
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 www.aeon.fun
 patchwork.kernel.org
 lore.kernel.org
