@@ -1,9 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-25T02:46:01.262Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T05:43:26.946Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-bugzilla.redhat.com
 vuldb.com
+www.hitachi.co.jp
+bugzilla.redhat.com
 itsourcecode.com
 www.keyence.com
 salsa.debian.org
@@ -1133,9 +1134,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -6497,7 +6498,6 @@ soul.md
 xint.io
 wakefield.co
 help.realvnc.com
-www.hitachi.co.jp
 vul15.md
 vul2.md
 elektro-ruppen.ch
