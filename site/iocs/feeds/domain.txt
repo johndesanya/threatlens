@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-25T19:27:21.496Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T20:30:41.765Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
@@ -39,6 +39,8 @@ archive.ubuntu.com
 archive.kali.org
 www.mongodb.com
 www.linksys.com
+cloud16.spamtitan.com
+cloud15.spamtitan.com
 southgobi.com
 emailaddressprotection.com
 oakwoodcommunitiesinc.com
@@ -222,6 +224,7 @@ mail.psalm.gov.ph
 gateway.psalm.gov.ph
 dms.psalm.gov.ph
 owners.by
+whoisprivacyprotect.com
 zoominfo.com
 sendergen.com
 aol.com
@@ -248,6 +251,7 @@ mail.zendesk.com
 hibox.hinet.net
 1api.net
 domain-contact.org
+enom.com
 spf.mandrillapp.com
 usb-smtp-inbound-2.mimecast.com
 usb-smtp-inbound-1.mimecast.com
@@ -1370,7 +1374,6 @@ ultipro.com
 name.com
 qualtrics.com
 messagegears.net
-enom.com
 paubox.com
 hover.com
 contactprivacy.com
@@ -1378,9 +1381,9 @@ service.aliyun.com
 spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -2229,7 +2232,6 @@ spf.kasserver.com
 kreiskrankenhaus-greiz.de
 mgrm.com
 servis.tectone.com.tr
-whoisprivacyprotect.com
 laposte.fr
 spf.uk.signature365.net
 distribution.vueliopm.com
