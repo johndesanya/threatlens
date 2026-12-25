@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-24T23:18:32.431Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T00:24:25.452Z - source: public vendor reports. Verify before blocking.
 dxgibudget.exe
 icmhost.exe
 RuntimeBroker.exe
@@ -610,10 +610,10 @@ Run-Lateral-Full.bat
 Panel-Lateral.ps1
 setup-full-windows.ps1
 CameraDriverUpdate.msi
+wsftprm.sys
 kvckiller.sys
 GeoStartupAgentService.exe
 ApplyUpdate.exe
-wsftprm.sys
 vcruntime140_1.dll
 python3.dll
 gta6_installer_cyberleek.exe
@@ -631,8 +631,8 @@ go.bat
 down.exe
 Secs.exe
 360tray.exe
-avp.exe
 MicrosoftEdgeUpdate.exe
+avp.exe
 finenc3-5.ps1
 denc.ps1
 datasweep.ps1
@@ -973,8 +973,8 @@ ProcessMonitorDriver.sys
 LnvMSRIO.sys
 LenovoBootRepair.sys
 IronChain.hta
-BdApiUtil.sys
 BootRepair.sys
+BdApiUtil.sys
 tmp00055df5.dll
 f_006048.exe
 d4aa3e7010220ad1b458fac17039c274_63_Exe.exe
@@ -1283,11 +1283,6 @@ xeno.exe
 instance.exe
 decompiler.jar
 decompiler.exe
-timeout.exe
-PDFDirect.exe
-PDFCORE8.dll
-EnPortv.sys
-ConvertToPDF.exe
 PSEXESVC.exe
 cdp.dll
 svehost.exe

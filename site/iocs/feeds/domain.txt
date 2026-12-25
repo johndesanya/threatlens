@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-24T23:18:32.431Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T00:24:25.452Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
@@ -1126,9 +1126,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -12467,8 +12467,6 @@ asecdns.com
 acocdn.com
 cdn.prod.website-files.com
 createssopasskey.com
-hrefbfdhfhgre-1422102728.cos.ap-hongkong.myqcloud.com
-file.wx2.qq.com
 safedata.s3.wasabisys.com
 industrialcyber.co
 delete.me
