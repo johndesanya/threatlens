@@ -1,14 +1,20 @@
-# ThreatLens IoC feed - generated 2026-12-25T00:24:25.452Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T02:46:01.262Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+bugzilla.redhat.com
+vuldb.com
+itsourcecode.com
+www.keyence.com
+salsa.debian.org
+archive.ubuntu.com
+archive.kali.org
+www.mongodb.com
+www.linksys.com
+www.dlink.com
 holy-band-7e3d.absolutelynotmalwaresite.workers.dev
 actlynotmalwaresite.ddns.net
-vuldb.com
-www.dlink.com
 www.vulncheck.com
-www.mongodb.com
-bugzilla.redhat.com
 access.redhat.com
 packages.adoptium.net
 ci.adoptium.net
@@ -254,6 +260,7 @@ spf.afas.online
 sent-via.netsuite.com
 pardot.com
 e2ma.net
+www.openwall.com
 spf.messagelabs.com
 dnic.jewellaprivacy.com
 directnic.com
@@ -1126,9 +1133,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -2661,7 +2668,6 @@ trustedsec.com
 slcyber.io
 vb.net
 gitlab.eclipse.org
-itsourcecode.com
 barricadecyber.com
 ntpsync.io
 n0n-cases.net
@@ -3247,7 +3253,6 @@ dinnerivparty.brainworks.digital
 christmasdinnerparty.brainworks.digital
 arcorglowhamper.com
 turingpoint.de
-www.linksys.com
 www.lupovis.io
 themes.trac.wordpress.org
 gitee.com
@@ -3718,7 +3723,6 @@ spf.brevo.com
 spf-inm.eqs-service.com
 pepsico.com
 jpmorganchase.com
-www.openwall.com
 mailing.eqs.com
 proxy.dreamhost.com
 dreamhost.com
