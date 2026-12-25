@@ -1,8 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-25T05:43:26.946Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T09:14:32.710Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+techora.ru
 vuldb.com
+tajapps.com
 www.hitachi.co.jp
 bugzilla.redhat.com
 itsourcecode.com
@@ -13,6 +15,7 @@ archive.kali.org
 www.mongodb.com
 www.linksys.com
 www.dlink.com
+owners.by
 holy-band-7e3d.absolutelynotmalwaresite.workers.dev
 actlynotmalwaresite.ddns.net
 www.vulncheck.com
@@ -1057,7 +1060,6 @@ d102369b.ess.barracudanetworks.com
 d102369a.ess.barracudanetworks.com
 rco.com
 dotcomm.org
-owners.by
 share.crowell.com
 pipeline.crowell.com
 mx0b-00163e02.pphosted.com
@@ -1134,9 +1136,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -5052,7 +5054,6 @@ td-pool-01.f1push-eino.workers.dev
 kaquanhao.oss-cn-hongkong.aliyuncs.com
 latidude.sh
 latitude.sh
-techora.ru
 web.threats.name
 data.id
 iis2bleed.com
@@ -7143,7 +7144,6 @@ registermymfa.com
 oskeysetup.com
 makepasskey.com
 www.helx.io
-tajapps.com
 kpoint.com
 psirt.watchguard.com
 complianceremediations.compliance.openshift.io
