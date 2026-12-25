@@ -1,8 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-25T20:30:41.765Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T23:33:06.510Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
 vk.com
+strongswan.org
 seatbelt.rs
 bwrap.rs
 www.vulncheck.com
@@ -39,6 +40,9 @@ archive.ubuntu.com
 archive.kali.org
 www.mongodb.com
 www.linksys.com
+www.esmt.com.tw
+mail.esmt.com.tw
+csg01.esmt.com.tw
 cloud16.spamtitan.com
 cloud15.spamtitan.com
 southgobi.com
@@ -1381,9 +1385,9 @@ service.aliyun.com
 spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
