@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-25T11:45:52.142Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T13:31:47.950Z - source: public vendor reports. Verify before blocking.
 dxgibudget.exe
 icmhost.exe
 RuntimeBroker.exe
@@ -126,6 +126,22 @@ JULIUS_scan_novm.bat
 python.exe
 HTTP.sys
 android.apk
+winsvc.exe
+v8agent.exe
+t9.exe
+t6.exe
+t4.exe
+svchoost.exe
+sqlps.exe
+nwt.exe
+nw2.exe
+nc.ps1
+app_windows_amd64.exe
+WinComponent.lnk
+SdMon.exe
+install-1.bat
+FinalNimAgent.exe
+install.ps1
 System.Web.dll
 WerFault.exe
 sethc.exe
@@ -218,7 +234,6 @@ iis2shell.exe
 fontdrvhost.exe
 SweetPotato.exe
 ProgramDatawindows-check-tools.exe
-install-1.bat
 WinRing0x64.sys
 WptsExtensions.dll
 SprintCSP.dll
@@ -250,7 +265,6 @@ App_Web_default.aspx.1d048950.bdd2djhb.dll
 iis2.exe
 winhost.exe
 agent.exe
-install.ps1
 nxc.exe
 main.exe
 msvcr90.dll
@@ -300,7 +314,6 @@ SbieDll.dll
 acrobat_compat.dll
 edge.exe
 jcef_helper.exe
-FinalNimAgent.exe
 winword.exe
 cloudflared.exe
 cloudflared-windows-amd64.msi

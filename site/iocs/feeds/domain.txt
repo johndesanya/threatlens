@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-25T11:45:52.142Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T13:31:47.950Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
@@ -10,8 +10,11 @@ www.itnews.com.au
 www.forbes.com.au
 www.afr.com
 region.com.au
-ljp0nz9nvq4p.jp.larksuite.com
+www.jetbrains.com
+support.coros.com
+coros.com
 vuldb.com
+ljp0nz9nvq4p.jp.larksuite.com
 vk.com
 agentthreatrule.org
 www.beyondtrust.com
@@ -1148,9 +1151,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -2678,6 +2681,17 @@ www.tenda.com.cn
 process.parent.name
 user.name
 aps.net
+nemesis-relay.infraestrutura-dab.workers.dev
+microsoftupdateonline.com
+collaboration-move-franklin-obligation.trycloudflare.com
+c05.45-39-198-18.sslip.io
+c05.156-246-93-111.sslip.io
+ai4education.me
+179.43.175.22.nip.io
+167-114-187-145.sslip.io
+sslip.io
+nip.io
+filebin.net
 trustedsec.com
 slcyber.io
 vb.net
@@ -3603,7 +3617,6 @@ arcadecomet.com
 a9feaa02.rbndr.us
 a9fea9fe.rbndr.us
 rbndr.us
-nip.io
 a4.md
 www.sourcecodester.com
 a5.md
@@ -3757,7 +3770,6 @@ cuberoot.me
 artifex.com
 setwifi-ssid-bof.md
 www.acronis.com
-sslip.io
 www.shadowserver.org
 83.md
 02-csrf.md
@@ -4695,7 +4707,6 @@ un.info.np
 near-copper-alligator.myfilebase.com
 localaiphotoshop.com
 docushare.b-cdn.net
-filebin.net
 host.services
 security.openstack.org
 bugs.launchpad.net
@@ -7167,7 +7178,6 @@ blackpointcyber.com
 pypistats.org
 xrewrgfuvhnadfsajkaldsfj.biz
 gamedesignadvance.com
-www.jetbrains.com
 www.legitsecurity.com
 wuzzi.net
 systemweakness.com
