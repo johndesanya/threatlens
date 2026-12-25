@@ -1,7 +1,8 @@
-# ThreatLens IoC feed - generated 2026-12-25T17:52:35.437Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T19:27:21.496Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vk.com
 seatbelt.rs
 bwrap.rs
 www.vulncheck.com
@@ -23,7 +24,6 @@ www.jetbrains.com
 support.coros.com
 coros.com
 ljp0nz9nvq4p.jp.larksuite.com
-vk.com
 agentthreatrule.org
 www.beyondtrust.com
 arxiv.org
@@ -258,6 +258,7 @@ aspmx5.googlemail.com
 aspmx4.googlemail.com
 aspmx3.googlemail.com
 mailcontrol.com
+aspmx.pardot.com
 spf.mailjet.com
 markmonitor.com
 mailgun.org
@@ -329,7 +330,6 @@ socket.io
 ess.barracudanetworks.com
 d149141b.ess.barracudanetworks.com
 d149141a.ess.barracudanetworks.com
-aspmx.pardot.com
 erotikk1.no
 cpanel88.proisp.no
 cpanel15.proisp.no
@@ -1378,9 +1378,9 @@ service.aliyun.com
 spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
-boutique-dofus.fr
-grcontestzackretsport.000webhostapp.com
 societegeneral-securedaccount.fr
+grcontestzackretsport.000webhostapp.com
+boutique-dofus.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
