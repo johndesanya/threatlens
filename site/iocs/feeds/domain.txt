@@ -1,9 +1,23 @@
-# ThreatLens IoC feed - generated 2026-12-25T09:14:32.710Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-25T11:45:52.142Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-techora.ru
+www.smartcompany.com.au
+www.rnz.co.nz
+www.pm.gov.au
+www.monashivfgroup.com.au
+www.itnews.com.au
+www.forbes.com.au
+www.afr.com
+region.com.au
+ljp0nz9nvq4p.jp.larksuite.com
 vuldb.com
+vk.com
+agentthreatrule.org
+www.beyondtrust.com
+arxiv.org
+www.dlink.com
+techora.ru
 tajapps.com
 www.hitachi.co.jp
 bugzilla.redhat.com
@@ -14,7 +28,6 @@ archive.ubuntu.com
 archive.kali.org
 www.mongodb.com
 www.linksys.com
-www.dlink.com
 owners.by
 holy-band-7e3d.absolutelynotmalwaresite.workers.dev
 actlynotmalwaresite.ddns.net
@@ -36,7 +49,6 @@ walmart.com
 odbc.postgresql.org
 www.dell.com
 download.grommunio.com
-vk.com
 pdp.az
 tarinfo.name
 patchstack.com
@@ -1136,9 +1148,9 @@ spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
 publicdomainregistry.com
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -1823,7 +1835,6 @@ liga.net
 1password.com
 yosys-ast-node-use-after-free.md
 simplify.cc
-ljp0nz9nvq4p.jp.larksuite.com
 winscp-setup.net
 winscp-download.us.org
 winscp-app.org
@@ -5175,7 +5186,6 @@ www.flocksafety.com
 euploading.com
 genai.owasp.org
 www.usenix.org
-arxiv.org
 exercises.in
 engineering.one
 bec.in
@@ -8078,7 +8088,6 @@ bmesend.com
 darrequipment.com
 www.gartner.com
 spf.uae.exclaimer.net
-www.beyondtrust.com
 forums.ivanti.com
 claude.com
 issues.chromium.org
