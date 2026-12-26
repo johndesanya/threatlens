@@ -1,7 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-26T01:03:16.579Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-26T07:45:37.945Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+security.openstack.org
+www.translate5.net
+notcve.org
 vk.com
 www.rcesecurity.com
 okular.kde.org
@@ -1390,9 +1393,9 @@ service.aliyun.com
 spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -4927,7 +4930,6 @@ near-copper-alligator.myfilebase.com
 localaiphotoshop.com
 docushare.b-cdn.net
 host.services
-security.openstack.org
 bugs.launchpad.net
 git.w1.fi
 sport9green2026.com
