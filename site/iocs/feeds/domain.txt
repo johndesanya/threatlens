@@ -1,7 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-26T15:57:20.831Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-26T16:39:06.721Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+frenchbreaches.com
+vuldb.com
 directormanage.site
 coolinfo.online
 lib.rs
@@ -154,7 +156,6 @@ wpmobile.app
 patchstack.com
 amauri.io
 sa-2026-001-starling-home-hub.md
-vuldb.com
 hunt.io
 www.smartcompany.com.au
 www.rnz.co.nz
@@ -1517,9 +1518,9 @@ service.aliyun.com
 spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
