@@ -1,8 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-25T23:33:06.510Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-26T00:18:05.032Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
 vk.com
+www.redteam-pentesting.de
+blog.redteam-pentesting.de
 strongswan.org
 seatbelt.rs
 bwrap.rs
@@ -1385,9 +1387,9 @@ service.aliyun.com
 spf.eu.exclaimer.net
 aliexpress.com
 files.pythonhosted.org
-societegeneral-securedaccount.fr
-grcontestzackretsport.000webhostapp.com
 boutique-dofus.fr
+grcontestzackretsport.000webhostapp.com
+societegeneral-securedaccount.fr
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -9997,6 +9999,7 @@ slotpastimaxwin50jt.online
 nbpn.lastingonlineexperiences.de
 mm-lasertechnik.lastingonlineexperiences.de
 zhito.com
+www.docusnap.com
 byline.network
 www.moneyconcepts.com
 www.hygiena.com
