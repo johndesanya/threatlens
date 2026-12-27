@@ -1,9 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-27T02:42:13.982Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-27T10:02:58.641Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
 vuldb.com
+patchstack.com
+dl.min.io
+www.min.io
 wordpress.org
+www.darroisvilley.com
 mail2.akom.ru
 mail.akom.ru
 svn.sintek-nn.ru
@@ -88,6 +92,7 @@ mx.yandex.net
 service.aliyun.com
 web.com
 networksolutionsprivateregistration.com
+ovh.net
 salesforce.com
 vk.com
 extensionsforjoomla.com
@@ -384,7 +389,6 @@ strongswan.org
 seatbelt.rs
 bwrap.rs
 wpmobile.app
-patchstack.com
 amauri.io
 sa-2026-001-starling-home-hub.md
 hunt.io
@@ -650,7 +654,6 @@ wildwestdomains.com
 spf.ess.barracudanetworks.com
 mimecast.com
 secureserver.net
-ovh.net
 adp.com
 holy-band-7e3d.absolutelynotmalwaresite.workers.dev
 actlynotmalwaresite.ddns.net
