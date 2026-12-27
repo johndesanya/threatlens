@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-27T18:35:33.632Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-27T18:59:21.732Z - source: public vendor reports. Verify before blocking.
 csc.exe
 dxgibudget.exe
 icmhost.exe

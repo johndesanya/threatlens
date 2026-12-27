@@ -1,9 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-27T18:35:33.632Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-27T18:59:21.732Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-habrastorage.org
 vuldb.com
+habrastorage.org
 0xma1ware.github.io
 vk.com
 readme.md
@@ -15,6 +15,9 @@ dl.min.io
 www.min.io
 vietnam.vn
 wordpress.org
+smtp3-west01.prosites.com
+smtp1-west01.prosites.com
+customer.prosites.com
 d226960b.ess.barracudanetworks.com
 d226960a.ess.barracudanetworks.com
 www.onefield.io
@@ -260,6 +263,7 @@ mx.yandex.net
 mktomail.com
 spf.antispamcloud.com
 net-chinese.com.tw
+enom.com
 spf.mandrillapp.com
 psm.knowbe4.com
 service.aliyun.com
@@ -808,7 +812,6 @@ intacct.com
 spf.messagelabs.com
 activetrail.com
 hibox.hinet.net
-enom.com
 usb-smtp-inbound-2.mimecast.com
 usb-smtp-inbound-1.mimecast.com
 bluehost.com
