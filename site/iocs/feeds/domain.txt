@@ -1,9 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-27T18:00:09.470Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-27T18:35:33.632Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-vk.com
+habrastorage.org
 vuldb.com
+0xma1ware.github.io
+vk.com
 readme.md
 www.vulncheck.com
 itsourcecode.com
@@ -11,6 +13,7 @@ dshield.org
 patchstack.com
 dl.min.io
 www.min.io
+vietnam.vn
 wordpress.org
 d226960b.ess.barracudanetworks.com
 d226960a.ess.barracudanetworks.com
@@ -1228,7 +1231,6 @@ plugins.trac.wordpress.org
 downloads.wordpress.org
 webappick.com
 iphones.ru
-vietnam.vn
 web.ceva-access.com
 striebiggcatrans.com
 registrations-logistics.com
