@@ -1,14 +1,23 @@
-# ThreatLens IoC feed - generated 2026-12-27T11:56:18.614Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-27T18:00:09.470Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-itsourcecode.com
+vk.com
 vuldb.com
+readme.md
+www.vulncheck.com
+itsourcecode.com
 dshield.org
 patchstack.com
 dl.min.io
 www.min.io
 wordpress.org
+d226960b.ess.barracudanetworks.com
+d226960a.ess.barracudanetworks.com
+www.onefield.io
+onefield.io
+mx00.digitalize4.com
+aeonsemi.com
 vizientinc.com
 4zrfx1rid9.powerspf.com
 rayusradiology.com
@@ -271,16 +280,15 @@ sendgrid.net
 mimecast.com
 register.it
 zcsend.net
+mlsend.com
 godaddy.com
 secureserver.net
 ovh.net
 hostinger.com
 salesforce.com
 microsoftonline.com
-vk.com
 extensionsforjoomla.com
 shelf.nu
-www.vulncheck.com
 www.joomsky.com
 www.hikashop.com
 stackideas.com
@@ -544,7 +552,6 @@ support.gandi.net
 contact.gandi.net
 aliexpress.com
 zoho.com
-mlsend.com
 spotify.com
 nike.com
 netflix.com
@@ -2418,7 +2425,6 @@ bobibanking.com
 aruba.it
 americanexpress.com
 163.com
-readme.md
 onair.ru
 jpcertcc.github.io
 www.hudsonrock.com
