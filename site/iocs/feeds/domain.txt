@@ -1,13 +1,48 @@
-# ThreatLens IoC feed - generated 2026-12-27T11:24:47.286Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-27T11:56:18.614Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+itsourcecode.com
 vuldb.com
 dshield.org
 patchstack.com
 dl.min.io
 www.min.io
 wordpress.org
+vizientinc.com
+4zrfx1rid9.powerspf.com
+rayusradiology.com
+mx2.hc1913-11.iphmx.com
+mx1.hc1913-11.iphmx.com
+fdspfus.freshemail.io
+mxb-002d3801.gslb.pphosted.com
+mxa-002d3801.gslb.pphosted.com
+mx0b-002d3801.pphosted.com
+mx0a-002d3801.pphosted.com
+american-equity.com
+workingadvantage.com
+spfprd1.everbridge.net
+oktapreview.com
+nordstromrack.com
+nordstrom.net
+nordstrom.com
+mxb-00411f01.gslb.pphosted.com
+mxa-00411f01.gslb.pphosted.com
+maintenanceconnection.com
+iwcr.com
+interlightus.com
+helpscoutemail.com
+grubhub.com
+graybar.com
+getpinwheel.com
+envoy.com
+em6708.nordstrom.com
+coderpad.io
+cnddtid.com
+casic.com.cn
+capitolmarketingdeals.com
+boulevard.io
+alight.com
 www.citim.org
 w12.eudonet.com
 citim.org
@@ -177,14 +212,21 @@ goodoc.co.kr
 directsend.co.kr
 spf.maildirect.co.in
 spf.163.com
+getpostman.com
+docker.com
+myworkdayjobs.com
+aws.us1.spf.staffbase.com
 eu.transmail.net
 elasticemail.info
 one.store
 nic.ru
 cmail.ondemand.com
+spf.happyfox.com
+myworkday.com
 spf.au.exclaimer.net
 spf-ca.emailsignatures365.com
 spf.protection.partner.outlook.cn
+okta.com
 rdstation.com.br
 spf-westeu.emailsignatures365.com
 spf.mail.qq.com
@@ -201,7 +243,9 @@ eu-smtp-inbound-1.mimecast.com
 ispgateway.de
 spf-de.emailsignatures365.com
 maskeddetails.com
+mail.zendesk.com
 mx.yandex.net
+mktomail.com
 spf.antispamcloud.com
 net-chinese.com.tw
 spf.mandrillapp.com
@@ -232,6 +276,7 @@ secureserver.net
 ovh.net
 hostinger.com
 salesforce.com
+microsoftonline.com
 vk.com
 extensionsforjoomla.com
 shelf.nu
@@ -466,7 +511,6 @@ onthehub.com
 manuscriptcentral.com
 myunidays.com
 elsevier.com
-myworkdayjobs.com
 mx4.mtaroutes.com
 mx3.mtaroutes.com
 mx2.mtaroutes.com
@@ -491,7 +535,6 @@ squarespace.com
 websitewelcome.com
 strato.com
 logix.in
-mail.zendesk.com
 1api.net
 domain-contact.org
 mx3.zoho.com
@@ -505,7 +548,6 @@ mlsend.com
 spotify.com
 nike.com
 netflix.com
-microsoftonline.com
 publicdomainregistry.com
 www.rcesecurity.com
 okular.kde.org
@@ -538,7 +580,6 @@ techora.ru
 tajapps.com
 www.hitachi.co.jp
 bugzilla.redhat.com
-itsourcecode.com
 www.keyence.com
 salsa.debian.org
 archive.ubuntu.com
@@ -1207,6 +1248,7 @@ ulisting-2026-01-unauth-listing-deletion.md
 details.md
 metacpan.org
 gitlab.gnome.org
+c.com
 mycockpit.alphabet.com
 jato.com
 invoices.alphabet.com
@@ -1422,7 +1464,6 @@ componentsearchengine.com
 chownow.com
 alohaorderonline.com
 internetx.com
-okta.com
 spf.smtp2go.com
 vali.email
 spf-us.emailsignatures365.com
@@ -1746,7 +1787,6 @@ medcitytelehealth.asterdmhealthcare.com
 mailchimp.com
 itservicedesk.asterdmhealthcare.com
 hiswhitefield.asterdmhealthcare.com
-getpostman.com
 expo2020.ae
 etrack.me
 ecapex.asterdmhealthcare.com
@@ -1825,7 +1865,6 @@ estadosdecuenta.itsinfocom.com
 calidadopits.itsinfocom.com
 bms.itsinfocom.com
 bmc.itsinfocom.com
-myworkday.com
 transporeon.com
 successfactors.com
 sharefile.com
@@ -1992,7 +2031,6 @@ nexi.it
 git02.finconsgroup.com
 ftc.finconsgroup.com
 elearning.finconsgroup.com
-docker.com
 cvkdb.finconsgroup.com
 corriere.it
 convenzioniaziendali.it
@@ -2336,7 +2374,6 @@ createsend.com
 csc.com
 support.aws.com
 sap.com
-mktomail.com
 corehub.net
 spf.emailsignatures365.com
 knowbe4.com
@@ -2849,7 +2886,6 @@ cosentino.com
 contigomas.com
 connect.cosentino.com
 chaosgroup.com
-aws.us1.spf.staffbase.com
 apps.cosentino.com
 docusign.com
 u8059028.wl029.sendgrid.net
@@ -3853,7 +3889,6 @@ ftp.jiancai008.com
 spf.lianamailer.com
 bamboozled.com
 marketing.dynamics.com
-spf.happyfox.com
 mta.salesforce.com
 dc10.sapsf.com
 spf.ess.uk.barracudanetworks.com
