@@ -1,7 +1,9 @@
-# ThreatLens IoC feed - generated 2026-12-27T01:50:55.377Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-27T02:42:13.982Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vuldb.com
+wordpress.org
 mail2.akom.ru
 mail.akom.ru
 svn.sintek-nn.ru
@@ -79,9 +81,13 @@ mxbiz2.qq.com
 mxbiz1.qq.com
 yandex.net
 www.ibeam.hk
+eu-smtp-inbound-2.mimecast.com
+eu-smtp-inbound-1.mimecast.com
 spf-de.emailsignatures365.com
 mx.yandex.net
 service.aliyun.com
+web.com
+networksolutionsprivateregistration.com
 salesforce.com
 vk.com
 extensionsforjoomla.com
@@ -90,7 +96,6 @@ www.vulncheck.com
 www.joomsky.com
 www.hikashop.com
 stackideas.com
-vuldb.com
 frenchbreaches.com
 directormanage.site
 coolinfo.online
@@ -359,7 +364,6 @@ support.gandi.net
 contact.gandi.net
 amazonses.com
 aspmx2.googlemail.com
-web.com
 sendgrid.net
 aliexpress.com
 zoho.com
@@ -644,7 +648,6 @@ mx1-us1.ppe-hosted.com
 dispatch-us.ppe-hosted.com
 wildwestdomains.com
 spf.ess.barracudanetworks.com
-networksolutionsprivateregistration.com
 mimecast.com
 secureserver.net
 ovh.net
@@ -1076,7 +1079,6 @@ app.gps-trucking.com
 app.com
 target.id
 ulisting-2026-01-unauth-listing-deletion.md
-wordpress.org
 details.md
 metacpan.org
 gitlab.gnome.org
@@ -2563,8 +2565,6 @@ distribution.vueliopm.com
 wpcloud.com
 mailstore1.secureserver.net
 spf.us.exclaimer.net
-eu-smtp-inbound-2.mimecast.com
-eu-smtp-inbound-1.mimecast.com
 att.com
 odoo.com
 quintiles.com
