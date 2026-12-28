@@ -1,10 +1,15 @@
-# ThreatLens IoC feed - generated 2026-12-27T23:11:51.538Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-28T00:03:51.621Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+my.easypanel.io
+vuldb.com
+easypanel.io
+lists.openstack.org
+launchpad.net
+security.openstack.org
 powersyncpro.com
 b.tech
-vuldb.com
 www.sourcecodester.com
 plugins.trac.wordpress.org
 habrastorage.org
@@ -458,7 +463,6 @@ owasp.org
 genai.owasp.org
 www.ibm.com
 arxiv.org
-security.openstack.org
 www.translate5.net
 notcve.org
 www.bluekc.com
@@ -5526,7 +5530,6 @@ sport9green2026.com
 i5m.org
 cnd-lin-2026.com
 cdn2.info
-launchpad.net
 i.name
 26i.name
 update.info
