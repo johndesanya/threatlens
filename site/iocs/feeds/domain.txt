@@ -1,8 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-28T05:58:37.325Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-28T08:46:32.439Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+pwnforums.st
+darkforums.ru
+exploit.in
 vuldb.com
+wpscan.com
+windmill.md
 leed-v1.16.0-unauthenticated-plugin-install-rce.md
 www.bizwell.net
 www.thinkm.co.kr
@@ -1688,7 +1693,6 @@ movabletype.org
 one.one.one.one
 www.samba.org
 bugzilla.samba.org
-wpscan.com
 c-4-unauthenticated-file-upload.md
 c-5-stacked-sql-injection.md
 seacms-ipoints.md
@@ -2130,10 +2134,7 @@ bluerobotics.com
 billa.squale.ch
 anni.si
 aj-luxurywatch.com
-pwnforums.st
-darkforums.ru
 breached.st
-exploit.in
 screenconnect.com
 2fwget.sh
 wget.sh
@@ -9104,6 +9105,7 @@ madisonhonda.com
 dotarai.co.th
 gabonmeca.com
 secnews.gr
+ecosystem.by
 360.cn
 ua.news
 tac.vpnla.org
