@@ -1,9 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-28T21:04:28.721Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-28T21:37:13.570Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+console.redhat.com
+ghcr.io
+files.pythonhosted.org
 vk.com
 www.openssh.org
+knowledge.hitachivantara.com
 itorrents.org
 wa.me
 veriloone.com
@@ -50,6 +54,7 @@ www.namoeditor.co.kr
 01-github-token-audience.md
 util.rs
 mistral.rs
+netorg7035472.onmicrosoft.com
 www.rosewd.com
 rosewd.com
 cluster6a.us.messagelabs.com
@@ -189,13 +194,16 @@ autodesk.com
 ford.com
 spf.hostmar.com
 everbridge.net
+elasticemail.com
 johndeere.com
 ge.com
 outboundmail.blackbaud.net
 e2ma.net
 att.com
 spf.messagelabs.com
+hover.com
 psm.knowbe4.com
+easydmarc.pro
 us.ppe-hosted.com
 servers.mcsv.net
 codeberg.org
@@ -245,6 +253,7 @@ aruba.it
 163.com
 salesforce.com
 microsoftonline.com
+tucows.com
 my.easypanel.io
 easypanel.io
 lists.openstack.org
@@ -917,7 +926,6 @@ concursolutions.com
 tiktok.com
 spf.mtaroutes.com
 asos.com
-elasticemail.com
 spf.ess.in.barracudanetworks.com
 oraclecloud.com
 one.zoho.com
@@ -1437,7 +1445,6 @@ www.openwall.com
 dnic.jewellaprivacy.com
 directnic.com
 grafana.com
-easydmarc.pro
 spf.sendinblue.com
 mx3.mail.ovh.net
 mx2.mail.ovh.net
@@ -1835,7 +1842,6 @@ alohaorderonline.com
 internetx.com
 spf.smtp2go.com
 vali.email
-tucows.com
 customercare.evidian.com
 share.note.youdao.com
 paste.rs
@@ -2244,9 +2250,7 @@ name.com
 qualtrics.com
 messagegears.net
 paubox.com
-hover.com
 contactprivacy.com
-files.pythonhosted.org
 patchwork.kernel.org
 lore.kernel.org
 docs.angularjs.org
@@ -5689,7 +5693,6 @@ www.suse.com
 ubuntu.com
 yourcompany.com
 888317.xyz
-ghcr.io
 xmr-eu1.nanopool.org
 un.info.np
 near-copper-alligator.myfilebase.com
@@ -6197,6 +6200,7 @@ pngcollection.servepics.com
 imagecraftworkspace.servepics.com
 181.md
 me.sap.com
+galaxy.ansible.com
 3799092.spf02.hubspotemail.net
 www.bestlawyers.com
 sso.bestlawyers.com
