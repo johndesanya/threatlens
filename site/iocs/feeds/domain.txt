@@ -1,7 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-28T16:16:34.787Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-28T21:04:28.721Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vk.com
+www.openssh.org
+itorrents.org
 wa.me
 veriloone.com
 urbexahub.com
@@ -28,7 +31,6 @@ vuldb.com
 hackmd.io
 motov.net
 www.wireshark.org
-vk.com
 pwnforums.st
 darkforums.ru
 exploit.in
@@ -48,6 +50,15 @@ www.namoeditor.co.kr
 01-github-token-audience.md
 util.rs
 mistral.rs
+www.rosewd.com
+rosewd.com
+cluster6a.us.messagelabs.com
+cluster6.us.messagelabs.com
+cluster2.us.messagelabs.com
+alkemeins.com
+franklinst.com
+asp-spf2.yardi.com
+asp-spf1.yardi.com
 enrollment.alliantplans.com
 enrollment-uat.alliantplans.com
 alliantplans.com
@@ -183,9 +194,14 @@ ge.com
 outboundmail.blackbaud.net
 e2ma.net
 att.com
+spf.messagelabs.com
+psm.knowbe4.com
+us.ppe-hosted.com
+servers.mcsv.net
 codeberg.org
 aspmx3.googlemail.com
 spf.constantcontact.com
+spf-us.emailsignatures365.com
 amazonses.com
 aspmx2.googlemail.com
 web.com
@@ -638,7 +654,6 @@ net-chinese.com.tw
 trustpilotservice.com
 enom.com
 spf.mandrillapp.com
-psm.knowbe4.com
 service.aliyun.com
 relay.mailchannels.net
 spf.mailjet.com
@@ -1163,14 +1178,12 @@ agenturserver.de
 bullhornmail.com
 easydns.com
 intacct.com
-spf.messagelabs.com
 activetrail.com
 hibox.hinet.net
 usb-smtp-inbound-2.mimecast.com
 usb-smtp-inbound-1.mimecast.com
 bluehost.com
 exabytes.my
-servers.mcsv.net
 aspmx5.googlemail.com
 aspmx4.googlemail.com
 mailcontrol.com
@@ -1822,7 +1835,6 @@ alohaorderonline.com
 internetx.com
 spf.smtp2go.com
 vali.email
-spf-us.emailsignatures365.com
 tucows.com
 customercare.evidian.com
 share.note.youdao.com
@@ -4234,7 +4246,6 @@ cdmon.com
 spf.zohomail360.com
 dispatch-eu.ppe-hosted.com
 shops.shopify.com
-us.ppe-hosted.com
 d.spf.service-now.com
 inkyphishfence.com
 dreamscapenetworks.com
@@ -9468,7 +9479,6 @@ remark42.com
 dify-sandbox-hardcoded-default-api-key.md
 lists.mindrot.org
 users.email
-www.openssh.org
 news.ycombinator.com
 marc.info
 hachyderm.io
@@ -12304,7 +12314,6 @@ kg.com
 help.galkynysh.net
 devon.com
 azure.uzrailwaystax.com
-itorrents.org
 deadhub.org
 api.mainnet.solana.com
 e83cedb076.nxcli.io
