@@ -1,9 +1,23 @@
-# ThreatLens IoC feed - generated 2026-12-28T00:03:51.621Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-28T05:58:37.325Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-my.easypanel.io
 vuldb.com
+leed-v1.16.0-unauthenticated-plugin-install-rce.md
+www.bizwell.net
+www.thinkm.co.kr
+www.jiransecurity.com
+www.namoeditor.co.kr
+02-repo-token-owner-fallback.md
+03-ip-bound-login-attempts.md
+04-xff-client-ip-spoofing.md
+07-ineffective-poll-throttling.md
+06-unvalidated-s3-migration.md
+05-ssrf-filter-bypass.md
+01-github-token-audience.md
+util.rs
+mistral.rs
+my.easypanel.io
 easypanel.io
 lists.openstack.org
 launchpad.net
@@ -6189,6 +6203,7 @@ www.apereo.org
 www.libreoffice.org
 osv.dev
 cli.pipedream.com
+teratermproject.github.io
 valneva.com
 xk5x5evtb6gcfyuthutliyyms62ha3f3.mime.halozyme.com
 q4press.com
