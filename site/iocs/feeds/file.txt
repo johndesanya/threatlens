@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-29T04:24:35.013Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-29T04:45:50.325Z - source: public vendor reports. Verify before blocking.
 start_xwiki_debug.bat
 start_xwiki.bat
 winsqlite3.dll
