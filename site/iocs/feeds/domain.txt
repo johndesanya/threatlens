@@ -1,12 +1,30 @@
-# ThreatLens IoC feed - generated 2026-12-29T10:46:53.772Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-29T12:59:46.859Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+itch.io
+www.onyphe.io
+oast.me
+cwiki.apache.org
+ysoserial.net
+www.ibm.com
+asp.net
+jira.xwiki.org
+www.phoca.cz
 vk.com
+bugzilla.redhat.com
+access.redhat.com
 verifications.io
 018-server-side-remote-auth.md
 www.vulncheck.com
 rootfs.rs
+mail.resource-1.com
+hostpapa.com
+uniferia.crue.org
+master.uniferia.crue.org
+master-uniferia.crue.org
+grado-uniferia.crue.org
+eventos.crue.org
 typhongroup.net
 trihealth.com
 signupgenius.com
@@ -54,14 +72,19 @@ heart.org
 b2clogin.com
 perkspot.com
 webex.com
+www.crue.org
 spf-westeu.emailsignatures365.com
 emsd1.com
+spf.sendinblue.com
 amazonses.com
+web.com
 netflix.com
 microsoftonline.com
+tucows.com
 console.redhat.com
 ghcr.io
 files.pythonhosted.org
+etvturkiye.com
 www.openssh.org
 knowledge.hitachivantara.com
 itorrents.org
@@ -79,13 +102,11 @@ glintlybase.com
 app.hunt.io
 www.systancia.com
 advisories.orangecyberdefense.com
-jira.xwiki.org
 invoiceninja.com
 www.templaza.com
 templaza.com
 norrnext.com
 web-tolk.ru
-asp.net
 vb.net
 vuldb.com
 hackmd.io
@@ -331,7 +352,6 @@ aspmx3.googlemail.com
 spf.constantcontact.com
 spf-us.emailsignatures365.com
 aspmx2.googlemail.com
-web.com
 networksolutionsprivateregistration.com
 wp.pl
 secop.gov.co
@@ -371,7 +391,6 @@ bobibanking.com
 aruba.it
 163.com
 salesforce.com
-tucows.com
 my.easypanel.io
 easypanel.io
 lists.openstack.org
@@ -807,7 +826,6 @@ coolinfo.online
 lib.rs
 owasp.org
 genai.owasp.org
-www.ibm.com
 arxiv.org
 www.translate5.net
 notcve.org
@@ -1084,7 +1102,6 @@ www.dlink.com
 techora.ru
 tajapps.com
 www.hitachi.co.jp
-bugzilla.redhat.com
 www.keyence.com
 salsa.debian.org
 archive.ubuntu.com
@@ -1321,7 +1338,6 @@ dispatch-us.ppe-hosted.com
 adp.com
 holy-band-7e3d.absolutelynotmalwaresite.workers.dev
 actlynotmalwaresite.ddns.net
-access.redhat.com
 packages.adoptium.net
 ci.adoptium.net
 api.adoptopenjdk.net
@@ -1350,7 +1366,6 @@ successcommunity.nextgen.com
 www.fujifilm.com
 www.digi-cleaning.com
 jvn.jp
-itch.io
 social.anoxinon.de
 socket.io
 ess.barracudanetworks.com
@@ -1555,7 +1570,6 @@ pardot.com
 www.openwall.com
 dnic.jewellaprivacy.com
 grafana.com
-spf.sendinblue.com
 mx3.mail.ovh.net
 mx2.mail.ovh.net
 mx1.mail.ovh.net
@@ -7367,10 +7381,8 @@ raxeni.site
 firano.site
 mcp.socradar.com
 support.hcl-software.com
-cwiki.apache.org
 upgrade.sh
 i246.sh
-www.phoca.cz
 www.certvde.com
 www.kommersant.ru
 www.ict-online.ru
@@ -7417,7 +7429,6 @@ amerifreightsystems-com.p10.spamhero.com
 zys-suedwollegroup.com
 zjgys.com.cn
 zjgys-com-cn.mail.protection.partner.outlook.cn
-www.crue.org
 www.convertech.com
 d155356b.ess.barracudanetworks.com
 d155356a.ess.barracudanetworks.com
@@ -7693,7 +7704,6 @@ cors.bwa.workers.dev
 urlquery.net
 httpbin.org
 cheatsheetseries.owasp.org
-ysoserial.net
 xghfyxdvb7rz4exwnbj51fm2etkk8awz.oastify.com
 x0.at
 bun.sh
