@@ -1,14 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-29T12:59:46.859Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-29T13:45:42.685Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+asp.net
 itch.io
 www.onyphe.io
 oast.me
 cwiki.apache.org
 ysoserial.net
 www.ibm.com
-asp.net
 jira.xwiki.org
 www.phoca.cz
 vk.com
@@ -18,6 +18,7 @@ verifications.io
 018-server-side-remote-auth.md
 www.vulncheck.com
 rootfs.rs
+www.firstpreschurch.com
 mail.resource-1.com
 hostpapa.com
 uniferia.crue.org
