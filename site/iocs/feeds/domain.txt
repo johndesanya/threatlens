@@ -1,8 +1,17 @@
-# ThreatLens IoC feed - generated 2026-12-29T19:52:32.687Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-29T20:57:33.118Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vk.com
+h00die-gr3y.github.io
+docs.community.firstwave.com
+openssl-library.org
+www.vulncheck.com
+massassign.md
 vuldb.com
+community.rocketsoftware.com
+plugins.svn.wordpress.org
+wordpress.org
 bugzilla.redhat.com
 itch.io
 voided.to
@@ -23,12 +32,26 @@ ysoserial.net
 www.ibm.com
 jira.xwiki.org
 www.phoca.cz
-vk.com
 access.redhat.com
 verifications.io
 018-server-side-remote-auth.md
-www.vulncheck.com
 rootfs.rs
+www.vertexinc.com
+winmarkcapital.ondemand.vertexinc.com
+vpn.vertexinc.com
+vertexinc.com
+ve.app.vertexinc.com
+university.vertexinc.com
+parabol.co
+oswc.ondemand.vertexinc.com
+mylearning.vertexinc.com
+my.vertexinc.com
+mathesongas.na1.ondemand.vertexinc.com
+ingevity.ondemand.vertexinc.com
+ftp.vertexinc.com
+community.vertexinc.com
+ableton.com
+pairdomains.com
 watsons.com.tw
 vyond.com
 voxy.com
@@ -282,6 +305,7 @@ icats.standard-insurance.com
 fxhome.com
 cdasiaonline.com
 apps.standard-insurance.com
+oktapreview.com
 keyence.eu
 telecom.pt
 ni.com
@@ -328,6 +352,7 @@ mx4.mail.ovh.net
 outboundmail.blackbaud.net
 dc12.successfactors.com
 customers.clickdimensions.com
+stspg-customer.com
 intacct.com
 att.com
 sap.com
@@ -339,8 +364,10 @@ psm.knowbe4.com
 spf.sendinblue.com
 mx3.mail.ovh.net
 mx.ovh.com
+aspmx.pardot.com
 spf.mailjet.com
 markmonitor.com
+docebosaas.com
 mx2-us1.ppe-hosted.com
 mx1-us1.ppe-hosted.com
 dispatch-us.ppe-hosted.com
@@ -671,7 +698,6 @@ patchstack.com
 dl.min.io
 www.min.io
 vietnam.vn
-wordpress.org
 www.lausanne.ch
 webhorticole.ch
 swissquote.ch
@@ -823,7 +849,6 @@ mx0a-002d3801.pphosted.com
 american-equity.com
 workingadvantage.com
 spfprd1.everbridge.net
-oktapreview.com
 nordstromrack.com
 nordstrom.net
 nordstrom.com
@@ -1576,7 +1601,6 @@ exabytes.my
 aspmx5.googlemail.com
 aspmx4.googlemail.com
 mailcontrol.com
-aspmx.pardot.com
 withheldforprivacy.com
 spf.efwd.registrar-servers.com
 namecheap.com
@@ -1819,7 +1843,6 @@ dnic.jewellaprivacy.com
 grafana.com
 mx2.mail.ovh.net
 mx1.mail.ovh.net
-docebosaas.com
 spf.myconnectwise.net
 email-od.com
 www.papercut.com
@@ -3164,7 +3187,6 @@ ns2.bdm.microsoftonline.com
 ns1.bdm.microsoftonline.com
 sdmarc.net
 dayforcehcm.com
-stspg-customer.com
 airtrace.ch
 syslog.sbs
 tunnel-watchdog.sh
@@ -5574,7 +5596,6 @@ cegedim-hds.fr
 campus-elearning.net
 9195169.spf04.hubspotemail.net
 s.com
-plugins.svn.wordpress.org
 user.rs
 router.rs
 docs.mogh.tech
