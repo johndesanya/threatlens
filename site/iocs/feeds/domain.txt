@@ -1,10 +1,43 @@
-# ThreatLens IoC feed - generated 2026-12-29T04:45:50.325Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-29T10:46:53.772Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vk.com
+verifications.io
 018-server-side-remote-auth.md
 www.vulncheck.com
 rootfs.rs
+typhongroup.net
+trihealth.com
+signupgenius.com
+pfsmtp.trihealth.com
+mychart.trihealth.com
+mx0b-0011cd01.pphosted.com
+mx0a-0011cd01.pphosted.com
+high5test.com
+hibbett.com
+fsth.trihealth.com
+fs.trihealth.com
+extmail.trihealth.com
+email.trihealth.com
+edocs.trihealth.com
+companycollege.com
+cernerhealth.com
+brainly.com
+agtsmtp.trihealth.com
+www.ccdrc.pt
+wa01.ccdrc.pt
+vpn.ccdrc.pt
+teletrabalho.ccdrc.pt
+pocentro.ccdrc.pt
+perfil.ccdrc.pt
+mail.ccdrc.pt
+inventario.ccdrc.pt
+iapmei.pt
+futurelearn.com
+formularioincentro.ccdrc.pt
+www.citychain.com.sg
+mail.citychain.com.sg
 www.standard-insurance.com
 web.standard-insurance.com
 statefieldsschool.net
@@ -16,12 +49,19 @@ icats.standard-insurance.com
 fxhome.com
 cdasiaonline.com
 apps.standard-insurance.com
+telecom.pt
+heart.org
+b2clogin.com
+perkspot.com
+webex.com
+spf-westeu.emailsignatures365.com
 emsd1.com
+amazonses.com
 netflix.com
+microsoftonline.com
 console.redhat.com
 ghcr.io
 files.pythonhosted.org
-vk.com
 www.openssh.org
 knowledge.hitachivantara.com
 itorrents.org
@@ -265,7 +305,6 @@ turbo-smtp.com
 myworkday.com
 gympass.com
 clubdebeneficios.com
-webex.com
 autodesk.com
 smtp.com
 ford.com
@@ -291,7 +330,6 @@ codeberg.org
 aspmx3.googlemail.com
 spf.constantcontact.com
 spf-us.emailsignatures365.com
-amazonses.com
 aspmx2.googlemail.com
 web.com
 networksolutionsprivateregistration.com
@@ -333,7 +371,6 @@ bobibanking.com
 aruba.it
 163.com
 salesforce.com
-microsoftonline.com
 tucows.com
 my.easypanel.io
 easypanel.io
@@ -716,7 +753,6 @@ p.o-w-o.info
 spf.protection.partner.outlook.cn
 okta.com
 rdstation.com.br
-spf-westeu.emailsignatures365.com
 general.transactional-mail-a.com
 spf.mail.qq.com
 mxbiz2.qq.com
@@ -995,7 +1031,6 @@ mx2.mtaroutes.com
 mx1.mtaroutes.com
 mathworks.com
 openenglish.com
-b2clogin.com
 evernote.com
 wix.com
 dhl.com
@@ -1717,7 +1752,6 @@ get-carrot.com
 www.my.fidelidade.pt
 www.empresasmy.fidelidade.pt
 venca.pt
-telecom.pt
 sts.fidelidade.pt
 standardandpoors.com
 spatial.io
@@ -1896,7 +1930,6 @@ www.doordash.com
 wheniwork.com
 snapfinger.com
 salata.com
-perkspot.com
 panerabread.com
 pandaexpress.com
 olo.com
@@ -1945,6 +1978,7 @@ event.id
 rule.name
 container.name
 container.id
+mega.nz
 trust.posit.co
 docs.posit.co
 nfit-2026-001-360-s5-usb-command-injection.md
@@ -2719,7 +2753,6 @@ matrixnet.einstein.br
 manusis4.com
 linktelwifi.com.br
 learning.einstein.br
-heart.org
 fiori.einstein.br
 exames.einstein.br
 ensino.einstein.br
@@ -5821,7 +5854,6 @@ www.sunhillo.com
 inductiveautomation.com
 docs.cirrus-link.com
 www.cyberpower.com
-mega.nz
 sergifdhs.com
 panel.fefea22134.net
 optimism.blockscout.com
