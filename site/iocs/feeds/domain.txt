@@ -1,19 +1,24 @@
-# ThreatLens IoC feed - generated 2026-12-30T01:51:02.279Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T02:58:29.147Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+www.twcert.org.tw
 vuldb.com
+www.foxit.com
+sqlite.org
+www.vulncheck.com
+plugins.trac.wordpress.org
+wordpress.org
 update.sh
 vk.com
 h00die-gr3y.github.io
 docs.community.firstwave.com
 openssl-library.org
-www.vulncheck.com
 massassign.md
 community.rocketsoftware.com
 plugins.svn.wordpress.org
-wordpress.org
 bugzilla.redhat.com
+dshield.org
 itch.io
 voided.to
 leaked.cx
@@ -709,12 +714,10 @@ security.openstack.org
 powersyncpro.com
 b.tech
 www.sourcecodester.com
-plugins.trac.wordpress.org
 habrastorage.org
 0xma1ware.github.io
 readme.md
 itsourcecode.com
-dshield.org
 patchstack.com
 dl.min.io
 www.min.io
@@ -1640,7 +1643,6 @@ dnslog.cn
 login.microsoftonline.com
 www.aeon.fun
 main.rs
-sqlite.org
 odbc.postgresql.org
 www.dell.com
 download.grommunio.com
@@ -2318,7 +2320,6 @@ forum.mango-os.com
 c-3-qr-login-bypass.md
 lemon.io
 www.totolink.net
-www.twcert.org.tw
 aka.ms
 openequella.github.io
 www.tsbtrans.com
@@ -7563,7 +7564,6 @@ cirg.org
 www.wsj.com
 ura.ru
 www.autodesk.com
-www.foxit.com
 consumer.huawei.com
 frontend-pagination-order-by-injection.md
 backend-pagination-order-by-injection.md
