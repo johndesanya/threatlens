@@ -1,11 +1,16 @@
-# ThreatLens IoC feed - generated 2026-12-30T10:32:38.458Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T12:12:37.936Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-leaked.cx
-nosefart-bankswitch-oob.md
-vuldb.com
+420.in
 bugzilla.redhat.com
+vuldb.com
+libayemu-vtx-lha5-heap-overflow.md
+www.zkteco.com
+leaked.cx
+community.ui.com
+access.redhat.com
+nosefart-bankswitch-oob.md
 bugs.debian.org
 karlobag.eu
 vk.com
@@ -79,6 +84,19 @@ domain-contact.org
 amazonses.com
 salesforce.com
 microsoftonline.com
+vehicle.mpwt.gov.kh
+techinspection.mpwt.gov.kh
+gdtsys.mpwt.gov.kh
+driverlicense.mpwt.gov.kh
+www.adp.interior.gov.kh
+oms.interior.gov.kh
+mail.interior.gov.kh
+dms.interior.gov.kh
+adp.interior.gov.kh
+mpwt.gov.kh
+moveciti.com
+interior.gov.kh
+zb57415559.zmverify.zoho.com
 www.bcbsil.com
 taskrabbit.com
 start.gg
@@ -250,12 +268,22 @@ coursera.org
 webex.com
 anpdm.com
 okta.com
+mx2.hostinger.com
+mx1.hostinger.com
+mail.hostinger.com
 spf.mandrillapp.com
 mailgun.org
 comlaude.com
 anonymised.email
+withheldforprivacy.com
+namecheap.com
+zohomail.com
+mx3.zoho.com
+mx2.zoho.com
+mx.zoho.com
 spf.exclaimer.net
 mimecast.com
+hostinger.com
 update.sh
 h00die-gr3y.github.io
 docs.community.firstwave.com
@@ -282,7 +310,6 @@ ysoserial.net
 www.ibm.com
 jira.xwiki.org
 www.phoca.cz
-access.redhat.com
 verifications.io
 018-server-side-remote-auth.md
 rootfs.rs
@@ -929,7 +956,6 @@ njoyn.com
 nike.com
 icicibank.com
 icai.org
-hostinger.com
 firstmail.ltd
 ebay.com
 buenosaires.gob.ar
@@ -1590,9 +1616,6 @@ one.zoho.com
 squarespace.com
 strato.com
 logix.in
-mx3.zoho.com
-mx2.zoho.com
-mx.zoho.com
 aliexpress.com
 zoho.com
 publicdomainregistry.com
@@ -1846,9 +1869,7 @@ exabytes.my
 aspmx5.googlemail.com
 aspmx4.googlemail.com
 mailcontrol.com
-withheldforprivacy.com
 spf.efwd.registrar-servers.com
-namecheap.com
 eforward5.registrar-servers.com
 eforward4.registrar-servers.com
 eforward3.registrar-servers.com
@@ -7802,11 +7823,9 @@ mx004.netsol.xion.oxcs.net
 mx003.netsol.xion.oxcs.net
 mx002.netsol.xion.oxcs.net
 mx001.netsol.xion.oxcs.net
-zohomail.com
 admin.baldur.dk
 scanning.top
 replacement.at
-420.in
 ts5025.cc
 s95.cn
 esou.bond
@@ -8484,7 +8503,6 @@ ny-bankruptcy.com
 vegelywelding.net
 mx.vegelywelding.net.cust.a.hostedemail.com
 hostedemail.com
-mail.hostinger.com
 calif.io
 block-gh-path-leak.sh
 block-fragile-refs.sh
@@ -10768,8 +10786,6 @@ mail.betopialimited.com
 betopiagroup.com
 malmsten.com
 zinkanenterprises.com
-mx2.hostinger.com
-mx1.hostinger.com
 belmontresorts.com
 pureperfection.com
 atlasstamping.com
@@ -10892,7 +10908,6 @@ cloud.getdbt.com
 icepi.cx
 www.idrive.com
 support.servicenow.com
-community.ui.com
 vtk.org
 cve-2026-107055.md
 cve-2026-107056.md
@@ -14217,6 +14232,7 @@ passkeydeploy.com
 deploypasskey.com
 addoktapasskey.com
 passkeyportalsetup.com
+firstcambodia.com.kh
 find-postman.ddesdokww.workers.dev
 portalpasskey.com
 passkeyportal.com
@@ -14242,6 +14258,7 @@ www.yahoo-cdn.it.com
 sjl-legal.com
 shaftgaft.click
 itgsolutions.com
+www.holidaypalace.com
 react.dev
 donalurdesconfeitos.site
 sevci.org
