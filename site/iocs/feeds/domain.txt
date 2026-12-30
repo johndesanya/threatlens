@@ -1,14 +1,15 @@
-# ThreatLens IoC feed - generated 2026-12-29T21:23:17.016Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T01:51:02.279Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vuldb.com
+update.sh
 vk.com
 h00die-gr3y.github.io
 docs.community.firstwave.com
 openssl-library.org
 www.vulncheck.com
 massassign.md
-vuldb.com
 community.rocketsoftware.com
 plugins.svn.wordpress.org
 wordpress.org
@@ -36,6 +37,23 @@ access.redhat.com
 verifications.io
 018-server-side-remote-auth.md
 rootfs.rs
+studiodechiara.eu
+relay.bswift.com
+files.gpdgroup.com
+e.sparkpost.com
+www.store.mccabes.com
+secure.mccabes.com
+mx4.mailsift.com
+mx30.mailsift.com
+mx20.mailsift.com
+mail.mccabes.com
+spf.betrend.com
+mccabes.com
+do-reg.jp
+active-w.net
+in.arubabusiness.it
+gpdgroup.com
+arubabusiness.it
 www.vertexinc.com
 winmarkcapital.ondemand.vertexinc.com
 vpn.vertexinc.com
@@ -364,6 +382,7 @@ psm.knowbe4.com
 spf.sendinblue.com
 mx3.mail.ovh.net
 mx.ovh.com
+aspmx3.googlemail.com
 aspmx.pardot.com
 spf.mailjet.com
 markmonitor.com
@@ -374,9 +393,13 @@ dispatch-us.ppe-hosted.com
 support.gandi.net
 contact.gandi.net
 amazonses.com
+aspmx2.googlemail.com
 web.com
 networksolutionsprivateregistration.com
+us-smtp-inbound-2.mimecast.com
+us-smtp-inbound-1.mimecast.com
 sendgrid.net
+mimecast.com
 godaddy.com
 secureserver.net
 ovh.net
@@ -645,10 +668,8 @@ easydmarc.pro
 us.ppe-hosted.com
 servers.mcsv.net
 codeberg.org
-aspmx3.googlemail.com
 spf.constantcontact.com
 spf-us.emailsignatures365.com
-aspmx2.googlemail.com
 wp.pl
 secop.gov.co
 santander.com.br
@@ -698,6 +719,7 @@ patchstack.com
 dl.min.io
 www.min.io
 vietnam.vn
+mail.careernet.co.kr
 www.lausanne.ch
 webhorticole.ch
 swissquote.ch
@@ -1090,9 +1112,6 @@ spf.has.pphosted.com
 wildwestdomains.com
 spf.eu.exclaimer.net
 spf.ess.barracudanetworks.com
-us-smtp-inbound-2.mimecast.com
-us-smtp-inbound-1.mimecast.com
-mimecast.com
 register.it
 zcsend.net
 mlsend.com
@@ -9255,7 +9274,6 @@ panaxetec.co.kr
 panaxenergy.co.kr
 efasco.co.kr
 justsendtext.xyz
-update.sh
 ci-umshcm.sh
 ci-cdvnwh.sh
 ci-a4oytg.sh
