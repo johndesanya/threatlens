@@ -1,13 +1,17 @@
-# ThreatLens IoC feed - generated 2026-12-30T12:12:37.936Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T12:59:29.837Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+leaked.cx
+www.vulncheck.com
+passenger.app
+w1.fi
+git.w1.fi
 420.in
 bugzilla.redhat.com
 vuldb.com
 libayemu-vtx-lha5-heap-overflow.md
 www.zkteco.com
-leaked.cx
 community.ui.com
 access.redhat.com
 nosefart-bankswitch-oob.md
@@ -18,7 +22,6 @@ app.notion.com
 www.twcert.org.tw
 www.foxit.com
 sqlite.org
-www.vulncheck.com
 plugins.trac.wordpress.org
 wordpress.org
 www.azblue.com
@@ -6277,7 +6280,6 @@ localaiphotoshop.com
 docushare.b-cdn.net
 host.services
 bugs.launchpad.net
-git.w1.fi
 sport9green2026.com
 i5m.org
 cnd-lin-2026.com
