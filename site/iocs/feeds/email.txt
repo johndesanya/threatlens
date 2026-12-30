@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-30T23:36:24.622Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T23:40:00.640Z - source: public vendor reports. Verify before blocking.
 hello@toloclub.hk
 cyberwire@n2k.com
 press@finitestate.io
