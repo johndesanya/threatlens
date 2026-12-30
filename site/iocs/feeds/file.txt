@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-30T02:58:29.147Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T03:36:50.006Z - source: public vendor reports. Verify before blocking.
 w3wp.exe
 start_xwiki_debug.bat
 start_xwiki.bat

@@ -1,9 +1,10 @@
-# ThreatLens IoC feed - generated 2026-12-30T02:58:29.147Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T03:36:50.006Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-www.twcert.org.tw
+app.notion.com
 vuldb.com
+www.twcert.org.tw
 www.foxit.com
 sqlite.org
 www.vulncheck.com
@@ -10449,7 +10450,6 @@ gcloud-auth.pl
 20router.md
 deepveindrilling.com
 20wn701ae.md
-app.notion.com
 virtualine.net
 wl-wn530hg4b.md
 report.md
