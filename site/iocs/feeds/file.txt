@@ -1,4 +1,8 @@
-# ThreatLens IoC feed - generated 2026-12-30T12:59:29.837Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-30T23:36:24.622Z - source: public vendor reports. Verify before blocking.
+wmbupd.msi
+netpatch.msi
+DefenderUpdate.bat
+pythonw.exe
 w3wp.exe
 start_xwiki_debug.bat
 start_xwiki.bat
@@ -135,7 +139,6 @@ NisSrv.exe
 MsMpEng.exe
 MpDefenderCoreService.exe
 MBAMService.exe
-pythonw.exe
 Reset-ExchangeAspNetKeys.ps1
 http.sys
 JULIUS_scan_novm.bat
