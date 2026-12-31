@@ -1,12 +1,35 @@
-# ThreatLens IoC feed - generated 2026-12-31T03:46:34.963Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T10:33:41.742Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+serial.experiments.network
 vuldb.com
+lz4.org
 www.vulncheck.com
 www.tenda.com.cn
 bugzilla.redhat.com
 vk.com
+tdk.com
+spf-00549402.pphosted.com
+smartenergy-support.com
+sick.com
+samsungsemi.com
+rexx-systems.com
+renesas.com
+render.com.br
+onsemi.jp
+mytdk.tdk.com
+myardorenglish.com
+mxb-00549401.gslb.pphosted.com
+mxa-00549401.gslb.pphosted.com
+musashi-engineering.co.jp
+multiclub.cz
+jma-webexhibition.com
+jma-onlineservice.com
+invensense.tdk.com
+inotes.tdk-electronics.tdk.com
+fs.tdk-electronics.tdk.com
+era.tdk-electronics.tdk.com
 www.pbcgov.org
 wf.com
 webmail.pbcgov.org
@@ -26,10 +49,21 @@ cbtnuggets.com
 brassring.com
 apps.pbcgov.org
 accessgovernment.net
+collabserv.com
+eplan.com
+cognex.com
+ni.com
 shutterfly.com
+eloqua.com
+siemens.com
 dell.com
+csod.com
+ti.com
+st.com
+ultipro.com
 spf.has.pphosted.com
 web.com
+microsoftonline.com
 www.totolink.net
 www.sourcecodester.com
 cert-portal.siemens.com
@@ -106,7 +140,6 @@ empyreanbenefits.com
 mark-i.jp
 demandware.store
 zendesk.com
-csod.com
 concursolutions.com
 smtp.txmsv.com
 autodesk.com
@@ -115,7 +148,7 @@ force.com
 domain-contact.org
 amazonses.com
 salesforce.com
-microsoftonline.com
+suesse-schachtel.de
 send.edlio.com
 www.exodus.com
 mysih.co
@@ -487,7 +520,6 @@ login.w3.ibm.com
 login.ibm.com
 idaas.iam.ibm.com
 ibmmobiledemo.com
-collabserv.com
 cloud.ibm.com
 challenge-ibm.ibm.com
 xilinx.com
@@ -699,7 +731,6 @@ apps.standard-insurance.com
 oktapreview.com
 keyence.eu
 telecom.pt
-ni.com
 workfront.com
 grammarly.com
 researchgate.net
@@ -718,8 +749,6 @@ awspartner.com
 b2clogin.com
 hotels.com
 trello.com
-ti.com
-st.com
 nxp.com
 104.com.tw
 perkspot.com
@@ -972,7 +1001,6 @@ heise.de
 fs.fronius.com
 fronius.com
 evocall.net
-eplan.com
 deepl.com
 cytric.net
 collaboard.app
@@ -1602,7 +1630,6 @@ www.cognex.com
 support.cognex.com
 partner.cognex.com
 login.cognex.com
-cognex.com
 cmbdn.cognex.com
 zb74385237.zmverify.zoho.com
 www.pjbc.gob.mx
@@ -2931,7 +2958,6 @@ onelogin.com
 ntfy.sh
 sparkpostmail.com
 emailus.freshservice.com
-ultipro.com
 name.com
 messagegears.net
 paubox.com
@@ -5084,7 +5110,6 @@ www.pelotongroup.com
 showlogin.cc
 passtrixmain.cc
 geeves.pelotongroup.com
-eloqua.com
 elephant.pelotongroup.com
 ap.rp.oracleemaildelivery.com
 uslawshield.com
@@ -5483,7 +5508,6 @@ takealot.com
 sts.sasol.com
 smg.sasol.com
 signinghub.co.za
-siemens.com
 showmax.com
 sasolburgactiongroup.co.za
 sasol.com
