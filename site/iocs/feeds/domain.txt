@@ -1,9 +1,12 @@
-# ThreatLens IoC feed - generated 2026-12-31T10:33:41.742Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T12:40:58.479Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-serial.experiments.network
+my.feishu.cn
 vuldb.com
+serial.experiments.network
+inhandgo.com
+20injection.md
 lz4.org
 www.vulncheck.com
 www.tenda.com.cn
@@ -2627,7 +2630,6 @@ nfit-2026-001-360-s5-usb-command-injection.md
 www.gl-inet.com
 yazio.com
 booking.com
-my.feishu.cn
 patient-management-system.md
 code-projects.org
 airnox.app
@@ -8316,7 +8318,6 @@ mx10.antispam.mailspamprotection.com
 07-uptime-kuma-apikey-idor.md
 surveyking.md
 invokere.com
-20injection.md
 www.joomla.org
 developer.joomla.org
 masterdarky.com
