@@ -1,11 +1,11 @@
-# ThreatLens IoC feed - generated 2026-12-31T01:38:12.555Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T02:59:58.706Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-bugzilla.redhat.com
-vuldb.com
-vk.com
 www.tenda.com.cn
+vuldb.com
+bugzilla.redhat.com
+vk.com
 www.totolink.net
 www.sourcecodester.com
 cert-portal.siemens.com
