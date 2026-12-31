@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-30T23:40:00.640Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T01:38:12.555Z - source: public vendor reports. Verify before blocking.
 wmbupd.msi
 netpatch.msi
 DefenderUpdate.bat

@@ -1,11 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-30T23:40:00.640Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T01:38:12.555Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+bugzilla.redhat.com
 vuldb.com
+vk.com
+www.tenda.com.cn
+www.totolink.net
 www.sourcecodester.com
 cert-portal.siemens.com
-bugzilla.redhat.com
 princesscruises.com
 princesscruises-booking.com
 leaked.cx
@@ -14,6 +17,7 @@ passenger.app
 w1.fi
 git.w1.fi
 420.in
+secnews.gr
 libayemu-vtx-lha5-heap-overflow.md
 www.zkteco.com
 community.ui.com
@@ -21,7 +25,6 @@ access.redhat.com
 nosefart-bankswitch-oob.md
 bugs.debian.org
 karlobag.eu
-vk.com
 app.notion.com
 www.twcert.org.tw
 www.foxit.com
@@ -2611,7 +2614,6 @@ c-2-loginto-privilege-escalation.md
 forum.mango-os.com
 c-3-qr-login-bypass.md
 lemon.io
-www.totolink.net
 aka.ms
 openequella.github.io
 www.tsbtrans.com
@@ -4344,7 +4346,6 @@ docs.directadmin.com
 resy.com
 joomlatools.com
 domain.sh
-www.tenda.com.cn
 process.parent.name
 user.name
 aps.net
@@ -9860,7 +9861,6 @@ netorg4320750.onmicrosoft.com
 madisonhonda.com
 dotarai.co.th
 gabonmeca.com
-secnews.gr
 ecosystem.by
 360.cn
 ua.news
@@ -13980,11 +13980,6 @@ pkg.name
 solthere.net
 ce953a0eb08246617b7f849486c4b26a7af37e9d2e8f0e13b3ae1bf0da8a70a.xyz
 sms-sme.com
-ssl.blsouqs.com
-ftabnews.com
-contacts.ftabnews.com
-cert.hypersnet.com
-about.blsouqs.com
 passkeymfa.com
 hubpasskey.com
 myssopasskey.com
