@@ -1,8 +1,20 @@
-# ThreatLens IoC feed - generated 2026-12-31T13:18:32.975Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T19:46:11.165Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+www.hckrt.com
+mall-2026-01-jwt-alg-none-auth-bypass.md
 vuldb.com
+fluentauth-2026-01-magic-link-xmlrpc-skips-totp.md
+www.tenda.com.cn
+www.totolink.net
+mall-2026-02-cart-client-price.md
+www.vulncheck.com
+joomboost.com
+rolandd.com
+princesscruises.com
+princesscruises-booking.com
+vk.com
 1drv.ms
 mattermost.com
 wpmobile.app
@@ -13,10 +25,17 @@ serial.experiments.network
 inhandgo.com
 20injection.md
 lz4.org
-www.vulncheck.com
-www.tenda.com.cn
 bugzilla.redhat.com
-vk.com
+mail200.itopplus.com
+itopplus.com
+rpc-mainnet.matic.quiknode.pro
+reservedljsu1.my
+public.stackup.sh
+polygon.rpc.hypersync.xyz
+legsotier.us
+enter-pverif-code.info
+medsimple.com
+app.medsimple.com
 www.profileproducts.com.au
 profileproducts.com.au
 post.dearsystems.com
@@ -73,15 +92,15 @@ csod.com
 ti.com
 st.com
 ultipro.com
+gdpr-masked.com
 spf.has.pphosted.com
 web.com
 sendgrid.net
+godaddy.com
 microsoftonline.com
-www.totolink.net
+publicdomainregistry.com
 www.sourcecodester.com
 cert-portal.siemens.com
-princesscruises.com
-princesscruises-booking.com
 leaked.cx
 passenger.app
 w1.fi
@@ -425,7 +444,6 @@ us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 spf.exclaimer.net
 mimecast.com
-godaddy.com
 netflix.com
 hostinger.com
 update.sh
@@ -833,6 +851,7 @@ templaza.com
 norrnext.com
 web-tolk.ru
 vb.net
+marketscreener.com
 hackmd.io
 motov.net
 www.wireshark.org
@@ -1740,7 +1759,6 @@ strato.com
 logix.in
 aliexpress.com
 zoho.com
-publicdomainregistry.com
 www.rcesecurity.com
 okular.kde.org
 invent.kde.org
@@ -1974,7 +1992,6 @@ thaicloudsolutions.com
 spf-1.csloxinfo.com
 antispamawn.thaicloudsolutions.com
 embluemail.com
-gdpr-masked.com
 thnic.co.th
 spf.em.secureserver.net
 agenturserver.de
