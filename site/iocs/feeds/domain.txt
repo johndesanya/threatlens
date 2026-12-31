@@ -1,10 +1,13 @@
-# ThreatLens IoC feed - generated 2026-12-31T20:41:39.346Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T20:59:17.589Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vuldb.com
+www.sourcecodester.com
+metacpan.org
+www.dlink.com
 www.hckrt.com
 mall-2026-01-jwt-alg-none-auth-bypass.md
-vuldb.com
 fluentauth-2026-01-magic-link-xmlrpc-skips-totp.md
 www.tenda.com.cn
 www.totolink.net
@@ -100,7 +103,6 @@ sendgrid.net
 godaddy.com
 microsoftonline.com
 publicdomainregistry.com
-www.sourcecodester.com
 cert-portal.siemens.com
 leaked.cx
 passenger.app
@@ -1784,7 +1786,6 @@ coros.com
 ljp0nz9nvq4p.jp.larksuite.com
 agentthreatrule.org
 www.beyondtrust.com
-www.dlink.com
 techora.ru
 tajapps.com
 www.hitachi.co.jp
@@ -2408,7 +2409,6 @@ app.com
 target.id
 ulisting-2026-01-unauth-listing-deletion.md
 details.md
-metacpan.org
 gitlab.gnome.org
 c.com
 mycockpit.alphabet.com
