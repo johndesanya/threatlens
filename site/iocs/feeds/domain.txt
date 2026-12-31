@@ -1,18 +1,41 @@
-# ThreatLens IoC feed - generated 2026-12-31T02:59:58.706Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T03:46:34.963Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-www.tenda.com.cn
 vuldb.com
+www.vulncheck.com
+www.tenda.com.cn
 bugzilla.redhat.com
 vk.com
+www.pbcgov.org
+wf.com
+webmail.pbcgov.org
+targetsolutions.com
+socialu.com
+pbcteams.pbcgov.org
+pbcgov.org
+pbcclouddrive.pbcgov.org
+palm-beach.fl.us
+mybenefits.pbcgov.org
+mx0b-0007d602.pphosted.com
+mx0a-0007d602.pphosted.com
+faxcore.pbcgov.org
+enroll.pbcgov.org
+designlabonline.net
+cbtnuggets.com
+brassring.com
+apps.pbcgov.org
+accessgovernment.net
+shutterfly.com
+dell.com
+spf.has.pphosted.com
+web.com
 www.totolink.net
 www.sourcecodester.com
 cert-portal.siemens.com
 princesscruises.com
 princesscruises-booking.com
 leaked.cx
-www.vulncheck.com
 passenger.app
 w1.fi
 git.w1.fi
@@ -54,7 +77,6 @@ connect.bcbsmt.com
 bcbsmt.com
 account.bcbsmt.com
 qemailserver.com
-spf.has.pphosted.com
 zb17688842.zmverify.zoho.com
 timsprs.fujifilm.com
 saiglobal.com
@@ -318,7 +340,6 @@ lenovo.com
 auth0.com
 stubhub.com
 udemy.com
-dell.com
 coursera.org
 webex.com
 mg-spf.greenhouse.io
@@ -352,7 +373,6 @@ mx3.zoho.com
 mx2.zoho.com
 mx.zoho.com
 aspmx2.googlemail.com
-web.com
 spf.ess.barracudanetworks.com
 networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
@@ -4961,7 +4981,6 @@ tradeshift.com
 support.gocitywide.com
 supplyworks.com
 sts1.crm.gocitywide.com
-shutterfly.com
 servicechannel.com
 postmates.com
 ops.gocitywide.com
