@@ -1,9 +1,14 @@
-# ThreatLens IoC feed - generated 2026-12-31T12:40:58.479Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T13:18:32.975Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
-my.feishu.cn
 vuldb.com
+1drv.ms
+mattermost.com
+wpmobile.app
+patchstack.com
+amauri.io
+my.feishu.cn
 serial.experiments.network
 inhandgo.com
 20injection.md
@@ -12,6 +17,10 @@ www.vulncheck.com
 www.tenda.com.cn
 bugzilla.redhat.com
 vk.com
+www.profileproducts.com.au
+profileproducts.com.au
+post.dearsystems.com
+20368198.spf10.hubspotemail.net
 tdk.com
 spf-00549402.pphosted.com
 smartenergy-support.com
@@ -66,6 +75,7 @@ st.com
 ultipro.com
 spf.has.pphosted.com
 web.com
+sendgrid.net
 microsoftonline.com
 www.totolink.net
 www.sourcecodester.com
@@ -414,7 +424,6 @@ networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 spf.exclaimer.net
-sendgrid.net
 mimecast.com
 godaddy.com
 netflix.com
@@ -448,6 +457,7 @@ www.phoca.cz
 verifications.io
 018-server-side-remote-auth.md
 rootfs.rs
+blendresorts.com
 studiodechiara.eu
 relay.bswift.com
 files.gpdgroup.com
@@ -1091,7 +1101,6 @@ habrastorage.org
 0xma1ware.github.io
 readme.md
 itsourcecode.com
-patchstack.com
 dl.min.io
 www.min.io
 vietnam.vn
@@ -1741,8 +1750,6 @@ cedarnews.net
 strongswan.org
 seatbelt.rs
 bwrap.rs
-wpmobile.app
-amauri.io
 sa-2026-001-starling-home-hub.md
 hunt.io
 www.smartcompany.com.au
@@ -6823,7 +6830,6 @@ vhost.vn
 trustifi.com
 spf.registeredsite.com
 pavietnam.vn
-mattermost.com
 edgepilot.com
 mail.tm
 curl.se
@@ -12620,7 +12626,6 @@ fileswiftonline.cloud
 driftshare.co
 cloudsyncpulse.com
 cirrushare.co
-1drv.ms
 invoiceplane.com
 suitecrm.com
 meta.name
@@ -14021,8 +14026,6 @@ cdns3.51quickfox.com
 51quickfox.com
 51quickfox.cn
 pkg.name
-solthere.net
-ce953a0eb08246617b7f849486c4b26a7af37e9d2e8f0e13b3ae1bf0da8a70a.xyz
 sms-sme.com
 passkeymfa.com
 hubpasskey.com

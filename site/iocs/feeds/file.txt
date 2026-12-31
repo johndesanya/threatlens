@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-31T12:40:58.479Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T13:18:32.975Z - source: public vendor reports. Verify before blocking.
 wmbupd.msi
 netpatch.msi
 DefenderUpdate.bat
@@ -1310,10 +1310,6 @@ Client.dll
 Client.FDMTPFrame.dll
 Binance.exe
 Assist.dll
-xeno.exe
-instance.exe
-decompiler.jar
-decompiler.exe
 PSEXESVC.exe
 cdp.dll
 svehost.exe
