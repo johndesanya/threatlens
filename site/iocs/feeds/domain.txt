@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2026-12-31T19:46:11.165Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2026-12-31T20:41:39.346Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
@@ -15,6 +15,7 @@ rolandd.com
 princesscruises.com
 princesscruises-booking.com
 vk.com
+dshield.org
 1drv.ms
 mattermost.com
 wpmobile.app
@@ -453,7 +454,6 @@ openssl-library.org
 massassign.md
 community.rocketsoftware.com
 plugins.svn.wordpress.org
-dshield.org
 itch.io
 voided.to
 usuario.mdfiscal.com
