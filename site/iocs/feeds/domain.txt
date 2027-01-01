@@ -1,7 +1,10 @@
-# ThreatLens IoC feed - generated 2027-01-01T19:45:26.313Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-01T21:00:16.825Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+www.wordfence.com
+plugins.trac.wordpress.org
+vuldb.com
 www.vulncheck.com
 www.hckrt.com
 executor.rs
@@ -134,6 +137,17 @@ db401.pphosted.com
 clinicalviewer.cabrini.com.au
 citrix.cabrini.com.au
 adfs.cabrini.com.au
+parcoursup.fr
+netlify.app
+gam3aanazuliltahyabashmohandssia.you2.pl
+afnic.fr
+www.rupp.edu.kh
+smis.cs.fs.rupp.edu.kh
+lms.rupp.edu.kh
+hotspot.rupp.edu.kh
+elearning.rupp.edu.kh
+ecard.rupp.edu.kh
+cjbar.rupp.edu.kh
 wix-domains.com
 www.posteitaliane.it
 webmail.posteitaliane.it
@@ -295,6 +309,7 @@ smtp.upheads.no
 portal2.klinikkhausken.no
 portal.klinikkhausken.no
 amail.no
+rupp.edu.kh
 elmobadara.com
 straphaelsindore.in
 nrhmcommunityaction.org
@@ -363,7 +378,6 @@ tim.it
 postecert.it
 ovh.net
 school-management-system-1.0-reportico-hardcoded-password-rce.md
-vuldb.com
 www.sourcecodester.com
 www.linksys.com
 employee-payslip-generator-1.2.0-unauthenticated-rce.md
@@ -480,7 +494,6 @@ app.notion.com
 www.twcert.org.tw
 www.foxit.com
 sqlite.org
-plugins.trac.wordpress.org
 wordpress.org
 www.azblue.com
 virtualblue.azblue.com
@@ -2689,7 +2702,6 @@ path.name
 nokazoo.dev
 match.group
 trycloudflare.com
-www.wordfence.com
 downloads.wordpress.org
 webappick.com
 iphones.ru
