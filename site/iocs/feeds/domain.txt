@@ -1,7 +1,11 @@
-# ThreatLens IoC feed - generated 2027-01-01T03:06:46.966Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-01T03:53:00.034Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+www.vulncheck.com
+fs.rs
+mcp.rs
+mod.rs
 www.shopwedo.com
 shopwedo.com
 mailer.babygoodies.eu
@@ -122,7 +126,6 @@ fluentauth-2026-01-magic-link-xmlrpc-skips-totp.md
 www.tenda.com.cn
 www.totolink.net
 mall-2026-02-cart-client-price.md
-www.vulncheck.com
 joomboost.com
 rolandd.com
 princesscruises.com
@@ -10394,7 +10397,6 @@ insightjs.org
 handlers.rs
 auth.rs
 correlator.rs
-mod.rs
 www.spip.net
 blog.spip.net
 www.koreatimes.co.kr
