@@ -1,7 +1,11 @@
-# ThreatLens IoC feed - generated 2027-01-01T13:08:04.374Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-01T13:50:13.014Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+d0wnp0ur.com
+www.nvidbroadcast.com
+hostanalytics.cc
+furni-works.cc
 vietnam.vn
 system-utility.blackpearlevents.com.ng
 ntfy.sh
