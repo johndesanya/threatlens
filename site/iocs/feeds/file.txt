@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2027-01-01T13:50:13.014Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-01T19:45:26.313Z - source: public vendor reports. Verify before blocking.
 versio_standart_4.12.04.exe
 putty.exe
 DotNetZip.dll
