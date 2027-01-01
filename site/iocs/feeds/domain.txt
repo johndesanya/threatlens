@@ -1,7 +1,8 @@
-# ThreatLens IoC feed - generated 2027-01-01T10:55:53.684Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-01T13:08:04.374Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vietnam.vn
 system-utility.blackpearlevents.com.ng
 ntfy.sh
 dcrimbh62edsk9d8b9e0os7fbosxgc3nn.oast.pro
@@ -125,6 +126,21 @@ db401.pphosted.com
 clinicalviewer.cabrini.com.au
 citrix.cabrini.com.au
 adfs.cabrini.com.au
+ytiwebaccess02.yti.com
+ytiassistinternal.yti.com
+ytiassistcustomer.yti.com
+yti.com
+us.cloud-sec-av.com
+lynx.yti.com
+cap.yti.com
+zcsend.in
+wbt.rishabh.co.in
+vendorconnect.rishabh.co.in
+rishabh.co.in
+rconnect.rishabh.co.in
+etc.rishabh.co.in
+crmprd.rishabh.co.in
+attendance.rishabh.co.in
 crlgad.clm.com
 clm.com
 llca419.apihealthcare.com
@@ -215,6 +231,7 @@ veritas.com
 bookster.ro
 doordash.com
 concursolutions.com
+zeptomail.net.in
 eu.messagegears.net
 spf.tmes.trendmicro.eu
 pardot.com
@@ -231,6 +248,7 @@ us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
 sendgrid.net
 mimecast.com
+godaddy.com
 school-management-system-1.0-reportico-hardcoded-password-rce.md
 vuldb.com
 www.sourcecodester.com
@@ -331,7 +349,6 @@ st.com
 ultipro.com
 gdpr-masked.com
 spf.has.pphosted.com
-godaddy.com
 publicdomainregistry.com
 cert-portal.siemens.com
 leaked.cx
@@ -1325,7 +1342,6 @@ readme.md
 itsourcecode.com
 dl.min.io
 www.min.io
-vietnam.vn
 mail.careernet.co.kr
 www.lausanne.ch
 webhorticole.ch
@@ -7718,7 +7734,6 @@ sci-bono.com
 mail.sci-bono.com
 starwood-furniture.com
 mail.starwood-furniture.com
-zeptomail.net.in
 tv9.com
 mx02-tv9.logix.in
 mx01-tv9.logix.in
