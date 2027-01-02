@@ -1,11 +1,42 @@
-# ThreatLens IoC feed - generated 2027-01-02T03:34:57.757Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-02T10:10:23.076Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+vuldb.com
+vietnam.vn
+2027-workflow-readonly-runusage-hook-token-leak.md
+securitylab.ru
+www.vulncheck.com
+wiki.znc.in
 vk.com
+www.marinemax.com
+vpn.marinemax.com
+virtualboatshow.marinemax.com
+securecafe.com
+remote.marinemax.com
+my.marinemax.com
+intercom.com
+hubspot.com
+fs.marinemax.com
+boatcloud.com
+agilecrm.com
+1698227.spf08.hubspotemail.net
+marinemax.com
+boatyard.com
+y.co
+sanlorenzoyacht.com
+email.prnewswire.com
+q4press.com
+concursolutions.com
+mail.zohoanalytics.com
+peacocktv.com
+gcd.com
+docebosaas.com
+sendgrid.net
+mimecast.com
+microsoftonline.com
 concert-hall-race-condition-overbooking.md
 code-projects.org
-vuldb.com
 concert-hall-sqli-bookedseats.md
 concert-hall-pii-disclosure.md
 concert-hall-sqli-hallid.md
@@ -13,7 +44,6 @@ www.dlink.com
 www.litespeedtech.com
 www.wordfence.com
 plugins.trac.wordpress.org
-www.vulncheck.com
 www.hckrt.com
 executor.rs
 config.rs
@@ -22,12 +52,12 @@ d0wnp0ur.com
 www.nvidbroadcast.com
 hostanalytics.cc
 furni-works.cc
-vietnam.vn
 system-utility.blackpearlevents.com.ng
 ntfy.sh
 dcrimbh62edsk9d8b9e0os7fbosxgc3nn.oast.pro
 d2db8ccvzt3wqkv8rdu7t9wcmiq5sfy3u.oast.pro
 ixbt.com
+monde.fr
 www.cyrusimap.org
 cyrusimap.org
 docs.pexip.com
@@ -87,7 +117,6 @@ imss.gob.mx
 samsung.com
 icims.com
 monday.com
-microsoftonline.com
 webconnect.dachser.com
 volkswagen.com
 trp.com.ar
@@ -224,7 +253,6 @@ seccosistemi.it
 sddpf.org.cn
 mainware.co.za
 turbouniverse.net
-summmmer.com
 gryphana.com
 www.crystalclaire.com
 showroom.crystalclaire.com
@@ -336,9 +364,8 @@ smtp.upheads.no
 portal2.klinikkhausken.no
 portal.klinikkhausken.no
 amail.no
-y.co
+summmmer.com
 sportbet.ru
-sanlorenzoyacht.com
 rupp.edu.kh
 elmobadara.com
 straphaelsindore.in
@@ -365,7 +392,6 @@ mx2.zoho.eu
 mx.zoho.eu
 bookster.ro
 doordash.com
-concursolutions.com
 webex.com
 autodesk.com
 zeptomail.net.in
@@ -406,8 +432,6 @@ web.com
 networksolutionsprivateregistration.com
 us-smtp-inbound-2.mimecast.com
 us-smtp-inbound-1.mimecast.com
-sendgrid.net
-mimecast.com
 godaddy.com
 tim.it
 postecert.it
@@ -1189,7 +1213,6 @@ spf.sendinblue.com
 mx3.mail.ovh.net
 aspmx.pardot.com
 markmonitor.com
-docebosaas.com
 secureserver.net
 intel.com
 ibm.com
@@ -4807,7 +4830,6 @@ debug.allllowef.space
 xj39k2update.pythonanywhere.com
 eozlys11waso3oz.m.pipedream.net
 bins.sh
-securitylab.ru
 1news.co.nz
 www.grupoprilux.com
 spf.ess.de.barracudanetworks.com
@@ -5534,7 +5556,6 @@ relias.com
 homedepot.com
 saber.sa
 rp.oracleemaildelivery.com
-mail.zohoanalytics.com
 zgateway.zuora.com
 email.freshservice.com
 whoisblind.com
@@ -5904,7 +5925,6 @@ mxb-00360801.gslb.pphosted.com
 mxa-00360801.gslb.pphosted.com
 mx0b-00360801.pphosted.com
 mx0a-00360801.pphosted.com
-email.prnewswire.com
 us1-smtp-mx2.titanhq.com
 us1-smtp-mx1.titanhq.com
 zapsr.sk
@@ -7061,7 +7081,6 @@ muras-co-uk.p20.mxthunder.net
 muras-co-uk.p10.mxthunder.com
 jangomail.com
 activegate-ss.jp
-gcd.com
 downloads.apache.org
 amadeus.com
 h.com
@@ -7378,7 +7397,6 @@ cli.pipedream.com
 teratermproject.github.io
 valneva.com
 xk5x5evtb6gcfyuthutliyyms62ha3f3.mime.halozyme.com
-q4press.com
 yousign.app
 uponline.ro
 turbomed.de
@@ -9444,7 +9462,6 @@ www.equifax.com
 www.alaskaair.com
 typeform.com
 signin.my.equifax.com
-peacocktv.com
 my.equifax.com
 mixpanel.com
 ledger.com
@@ -10366,7 +10383,6 @@ xcai.pro
 api.deepseek.com
 pluginus.net
 www.wpdownloadmanager.com
-monde.fr
 xknet.mx
 by.zivor.co.il
 www.roxfarma.com
