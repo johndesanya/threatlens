@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2027-01-01T21:25:02.386Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-02T01:56:10.340Z - source: public vendor reports. Verify before blocking.
 hello@toloclub.hk
 cyberwire@n2k.com
 press@finitestate.io
@@ -119,7 +119,6 @@ security@rust-lang.org
 bounce@chamber-ua.org
 me@jaredwray.com
 mrlapis@exploit.im
-t0x@atk.cc
 zmul1@buildandconsulting.com
 hostingclient@pinmx.net
 garrysmithme@pinmx.net
