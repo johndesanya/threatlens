@@ -1,8 +1,11 @@
-# ThreatLens IoC feed - generated 2027-01-02T11:44:21.127Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-02T12:27:33.131Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
+2026-opendcim-powerport-delete-missing-authorization.md
 vuldb.com
+2026-opendcim-uploadifive-path-traversal-file-deletion.md
+patchstack.com
 vietnam.vn
 2027-workflow-readonly-runusage-hook-token-leak.md
 securitylab.ru
@@ -76,6 +79,8 @@ okta.com
 peacocktv.com
 ultipro.com
 gcd.com
+usb-smtp-inbound-2.mimecast.com
+usb-smtp-inbound-1.mimecast.com
 mailgun.org
 docebosaas.com
 us-smtp-inbound-2.mimecast.com
@@ -498,7 +503,6 @@ dshield.org
 1drv.ms
 mattermost.com
 wpmobile.app
-patchstack.com
 amauri.io
 my.feishu.cn
 serial.experiments.network
@@ -2415,8 +2419,6 @@ bullhornmail.com
 easydns.com
 activetrail.com
 hibox.hinet.net
-usb-smtp-inbound-2.mimecast.com
-usb-smtp-inbound-1.mimecast.com
 bluehost.com
 exabytes.my
 aspmx5.googlemail.com
