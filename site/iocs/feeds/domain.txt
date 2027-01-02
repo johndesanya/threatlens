@@ -1,4 +1,4 @@
-# ThreatLens IoC feed - generated 2027-01-02T10:10:23.076Z - source: public vendor reports. Verify before blocking.
+# ThreatLens IoC feed - generated 2027-01-02T11:44:21.127Z - source: public vendor reports. Verify before blocking.
 pgm.letunnel.com
 idr.com.cn
 down5.upimtoken.com
@@ -9,6 +9,40 @@ securitylab.ru
 www.vulncheck.com
 wiki.znc.in
 vk.com
+totalexpert.net
+supercalc.io
+securemail.movement.com
+processunity.net
+myvalutrac.com
+movementmortgagetools.com
+movement.com
+mbshighway.com
+listreports.com
+id.me
+hub.movement.com
+homebotapp.com
+gohighlevel.com
+genworth.com
+figure.com
+compensafe.com
+businesscatalyst.com
+asuid.movement.com
+apply.movement.com
+webmail.unisco.com
+voyagecontrol.com
+unifi.unisco.com
+syssmtp.unisco.com
+sso.unisco.com
+release.unisco.com
+myassettag.com
+mail.unisco.com
+mail.dospartner.com
+lenovo.unisco.com
+lbct.com
+im.unisco.com
+freightapp.com
+dospartner.com
+bnp.unisco.com
 www.marinemax.com
 vpn.marinemax.com
 virtualboatshow.marinemax.com
@@ -21,19 +55,35 @@ fs.marinemax.com
 boatcloud.com
 agilecrm.com
 1698227.spf08.hubspotemail.net
+fieldprint.com
 marinemax.com
 boatyard.com
 y.co
 sanlorenzoyacht.com
+signupgenius.com
+ticketsatwork.com
+smartsheet.com
+docusign.com
 email.prnewswire.com
+tideworks.com
+etslink.com
 q4press.com
+zendesk.com
 concursolutions.com
+autodesk.com
 mail.zohoanalytics.com
+okta.com
 peacocktv.com
+ultipro.com
 gcd.com
+mailgun.org
 docebosaas.com
+us-smtp-inbound-2.mimecast.com
+us-smtp-inbound-1.mimecast.com
 sendgrid.net
 mimecast.com
+mlsend.com
+godaddy.com
 microsoftonline.com
 concert-hall-race-condition-overbooking.md
 code-projects.org
@@ -147,7 +197,6 @@ customeriberia.dachser.com
 ctxlogonemeau.dach041.dachser.com
 corporico.fr
 cytric.net
-ticketsatwork.com
 amazon.es
 vmware.com
 adp.com
@@ -339,7 +388,6 @@ lockton.com
 itportal.br.lockton.com
 inovti.com.br
 freeroom.io
-fieldprint.com
 edgegen.uk.lockton.com
 edgegen-uat.uk.lockton.com
 ecp.uk.lockton.com
@@ -393,7 +441,6 @@ mx.zoho.eu
 bookster.ro
 doordash.com
 webex.com
-autodesk.com
 zeptomail.net.in
 eu.messagegears.net
 route3.mx.cloudflare.net
@@ -419,7 +466,6 @@ mx1.qiye.aliyun.com
 spf.zixsmbhosted.com
 mx.ovh.com
 relay.mailchannels.net
-mailgun.org
 withheldforprivacy.com
 namecheap.com
 mx2-us1.ppe-hosted.com
@@ -430,9 +476,6 @@ contact.gandi.net
 amazonses.com
 web.com
 networksolutionsprivateregistration.com
-us-smtp-inbound-2.mimecast.com
-us-smtp-inbound-1.mimecast.com
-godaddy.com
 tim.it
 postecert.it
 ovh.net
@@ -530,7 +573,6 @@ dell.com
 csod.com
 ti.com
 st.com
-ultipro.com
 gdpr-masked.com
 spf.has.pphosted.com
 publicdomainregistry.com
@@ -603,7 +645,6 @@ account-fb.fujifilm.com
 empyreanbenefits.com
 mark-i.jp
 demandware.store
-zendesk.com
 smtp.txmsv.com
 force.com
 1api.net
@@ -830,7 +871,6 @@ auth0.com
 stubhub.com
 coursera.org
 anpdm.com
-okta.com
 domainpeople.com
 networksolutions.com
 mailstream-west.mxrecord.io
@@ -1125,7 +1165,6 @@ grado-uniferia.crue.org
 eventos.crue.org
 typhongroup.net
 trihealth.com
-signupgenius.com
 pfsmtp.trihealth.com
 mychart.trihealth.com
 mx0b-0011cd01.pphosted.com
@@ -1894,7 +1933,6 @@ spf.zoho.com
 wildwestdomains.com
 spf.eu.exclaimer.net
 zcsend.net
-mlsend.com
 extensionsforjoomla.com
 shelf.nu
 www.joomsky.com
@@ -4305,7 +4343,6 @@ contigomas.com
 connect.cosentino.com
 chaosgroup.com
 apps.cosentino.com
-docusign.com
 u8059028.wl029.sendgrid.net
 biocatch.com
 authservice-bansheetest.us.v2.customers.biocatch.com
@@ -5188,7 +5225,6 @@ spf-00018501.pphosted.com
 mxb-00018501.gslb.pphosted.com
 mxa-00018501.gslb.pphosted.com
 caspiomail.com
-smartsheet.com
 ftp.cphcorp.com
 etap.com
 earthsciences.nz
@@ -6417,7 +6453,6 @@ spf.progent.com
 mail.santaclarapueblo.org
 d218203b.ess.barracudanetworks.com
 d218203a.ess.barracudanetworks.com
-tideworks.com
 ticketmaster.com
 techsmith.com
 sonyentertainmentnetwork.com
@@ -6427,7 +6462,6 @@ partnersonline.com
 newegg.com
 gamestop.com
 expedia.com
-etslink.com
 d230518b.ess.barracudanetworks.com
 d230518a.ess.barracudanetworks.com
 cbssports.com
